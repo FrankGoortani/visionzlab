@@ -156,8 +156,9 @@ def calendar(days, title="Schedule", sub="", **kw):
 # ---- the case -----------------------------------------------------------------------------------
 
 def case(slug, title, tagline, flow, stages, docs=(), area="", persona=("Sam Rivera", ""), next=None,  # noqa: A002
-         outcome=None, unit=None, tags=()):
-    """flow: (starts with, the assistant, a person, ends with)."""
+         outcome=None, unit=None, tags=(), dates=None):
+    """flow: (starts with, the assistant, a person, ends with).
+    dates: "shift" or "fixed" overrides the automatic choice (see dates.py)."""
     c = dict(slug=slug, title=title, tagline=tagline, area=area,
              flow=dict(zip(("start", "agent", "person", "end"), flow)),
              persona=dict(name=persona[0], role=persona[1]), docs=list(docs), stages=list(stages), tags=list(tags))
@@ -167,6 +168,8 @@ def case(slug, title, tagline, flow, stages, docs=(), area="", persona=("Sam Riv
         c["outcome"] = outcome
     if unit:
         c["unit"] = unit
+    if dates:
+        c["dates"] = dates
     return c
 
 

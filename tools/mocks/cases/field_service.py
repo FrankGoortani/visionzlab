@@ -278,7 +278,7 @@ CASES = [
                "Lane history and contract rates come from your dispatch system.",
                "The dispatcher sets every spot rate and accepts every load.",
                "Customs entries are filed by the customs broker; the assistant prepares the packet."],
-         tags=["trucking", "rate quote", "load tender", "customs", "dispatch"]),
+         dates="shift", tags=["trucking", "rate quote", "load tender", "customs", "dispatch"]),
 
     # ------------------------------------------------------------------------------------------------
     case("con-doc-control", "Subcontractor and permit document tracker",

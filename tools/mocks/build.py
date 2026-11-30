@@ -26,6 +26,7 @@ sys.path.insert(0, str(HERE))
 
 sys.dont_write_bytecode = True
 import cases  # noqa: E402
+import dates  # noqa: E402
 
 PRODUCT = "Assistant"
 ROBOTS = '<meta name="robots" content="noindex, nofollow, noarchive">'
@@ -128,13 +129,18 @@ def validate(c, ind):
         e(f"banned text {m.group(0)!r} (brand, people or an unsupported claim)")
     if re.search(r"https?://", blob):
         e("no URLs in demo data (use 'example' text instead)")
+    if c.get("dates") not in (None, "shift", "fixed"):
+        e("dates must be 'shift' or 'fixed'")
+    wrong = dates.weekday_errors(c)
+    if wrong:
+        e(f"weekday doesn't match the date: {sorted(set(wrong))}")
     if err:
         raise SystemExit(f"[{ind['id']}/{where}] " + "; ".join(err))
 
 
 def page(c, ind, kit_v):
     e = html.escape
-    data = dict(c, brand=dict(name=ind["brand"], product=PRODUCT, mark=ind["brand"][:1].upper()))
+    data = dict(c, brand=dict(name=ind["brand"], product=PRODUCT, mark=ind["brand"][:1].upper()), dates=dates.mode(c))
     data.pop("tags", None)
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     accent = ind.get("accent")

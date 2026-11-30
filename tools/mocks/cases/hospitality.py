@@ -139,7 +139,7 @@ CASES = [
                "Availability comes from your room inventory and function diary, read only.",
                "The sales manager sets every rate, minimum and concession, and sends every proposal.",
                "Holds are placed in your sales system only when the sales manager says so."],
-         tags=["group sales", "rfp", "wedding", "room block", "meeting space", "proposal"]),
+         dates="shift", tags=["group sales", "rfp", "wedding", "room block", "meeting space", "proposal"]),
 
     case("hotel-guest-reviews", "Guest review responses and themes",
          "Online reviews and post-stay survey comments come in every day. The assistant sorts them by theme, drafts a "

@@ -385,5 +385,5 @@ CASES = [
                "Renewal periods come from your compliance policy; order requirements come from each client order.",
                "The compliance lead decides who can be placed and sends every reminder.",
                "Work authorization is tracked by type and expiry date only."],
-         tags=["compliance", "certifications", "safety training", "expiry", "staffing", "workers"]),
+         dates="shift", tags=["compliance", "certifications", "safety training", "expiry", "staffing", "workers"]),
 ]

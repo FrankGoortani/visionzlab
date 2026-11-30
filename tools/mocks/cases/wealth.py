@@ -245,7 +245,7 @@ CASES = [
                "The note carries a timestamp for every line, so the advisor can check it quickly.",
                "Questions that need advice are passed to the advisor, never answered by the assistant.",
                "The advisor edits and sends every email and signs off every file note."],
-         tags=["meeting notes", "file note", "advisor", "follow-up email", "tasks", "transcript"]),
+         dates="shift", tags=["meeting notes", "file note", "advisor", "follow-up email", "tasks", "transcript"]),
 
     # 3 ------------------------------------------------------------------------------------------
     case("wealth-account-opening", "New account paperwork",

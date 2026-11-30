@@ -797,5 +797,5 @@ CASES = [
                "Reminders follow your firm's own wording and schedule, friendly first and firmer later.",
                "Staff read and send every reminder; nothing goes out automatically.",
                "Tax questions from clients go to their accountant, never answered by the assistant."],
-         tags=["tax season", "document chase", "reminders", "missing documents", "client list", "accounting firm"]),
+         dates="fixed", tags=["tax season", "document chase", "reminders", "missing documents", "client list", "accounting firm"]),
 ]

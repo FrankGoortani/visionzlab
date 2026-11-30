@@ -344,12 +344,12 @@ CASES = [
                      kpis=[(4, "Accounts"), ("$14,205.00", "Past due"), (2, "Reminders drafted", "ok"), (2, "Held or replied", "check")]),
              review("Review and send", "Adjust the tone, then send. Nothing leaves without you.", yes="Send reminder",
                     reasons=["Not yet: give them a week", "Call instead", "Credit manager handles this", "Wrong contact"]),
-             calendar([("Thu 20 Nov", [("Call Elmwood about the tile (customer service)", "check")]),
-                       ("Fri 21 Nov", [("Pinecrest payment date due", "bad"), ("Confirm Harbourview EFT applied", "check")]),
-                       ("Tue 25 Nov", [("Northgate: check payment run", "info")]),
-                       ("Mon 1 Dec", [("Next ageing review", "info")])],
+             calendar([("Thu 19 Nov", [("Call Elmwood about the tile (customer service)", "check")]),
+                       ("Fri 20 Nov", [("Pinecrest payment date due", "bad"), ("Confirm Harbourview EFT applied", "check")]),
+                       ("Tue 24 Nov", [("Northgate: check payment run", "info")]),
+                       ("Mon 30 Nov", [("Next ageing review", "info")])],
                       "Follow-up schedule", "Proposed follow-ups. A person moves or deletes any of them."),
-             report("Collections summary · week of 17 November", [
+             report("Collections summary · week of 16 November", [
                  Sec("Past due by bucket", chart=Chart("Past due", ["1-30 days", "31-60 days", "61-90 days"], [3090, 5655, 5460],
                                                       prefix="$", tones=["ok", "check", "bad"])),
                  Sec("Accounts", table=Tbl(None, ["Customer", "Open", "Action", "Owner"],
@@ -438,7 +438,7 @@ CASES = [
                  R("INV-71188 · Valleyway Co-op", [("Amount", "$1,150.00"), ("Status", "Open, pricing decision")], "Open", "check"),
                  R("DED-88460 · Fieldstone Grocers", [("Amount", "$2,400.00"), ("Status", "Waiting on sales")], "Open", "check")],
                  sub="Codes and statuses as the analyst decided them.", cta="Update the AR system"),
-             report("Deductions summary · week of 17 November", [
+             report("Deductions summary · week of 16 November", [
                  Sec("This week", p="Four deductions, $6,002.00. One cleared to a promotion, one disputed, two waiting on a decision."),
                  Sec("By type", chart=Chart("Amount", ["Promotion", "Display", "Price", "Shortage"], [1840, 2400, 1150, 612], prefix="$",
                                             tones=["ok", "check", "check", "bad"])),
@@ -702,7 +702,7 @@ CASES = [
                  R("Change order request · Brightway · unit 204", [("Amount", "$1,450.00"), ("Owner", "PM")], "Request created", "info"),
                  R("Valley Ready-Mix 77310", [("Amount", "$5,267.50"), ("Waiting on", "Site supers to confirm the job")], "Held", "check")],
                  sub="Amounts before HST. Tax is handled as your accountant set it up.", cta="Post approved costs"),
-             report("Job cost update · week of 17 November", [
+             report("Job cost update · week of 16 November", [
                  Sec("This week", p="Four invoices, $32,757.50 before HST. $24,800.00 posted to job 2611 after PM approval; the rest waits on a person."),
                  Sec("By job", table=Tbl(None, ["Job", "Posted", "Waiting", "Note"],
                                          ["2611 Birchwood Commons", "$24,800.00", "$1,450.00", "Change order request"],

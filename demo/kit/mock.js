@@ -2,34 +2,41 @@
    Nothing leaves the browser: a dropped file is never read, only its name is shown. */
 (() => {
 'use strict';
-/* Dates move with the calendar (#108). The cases are written as if today were Tue 24 Nov 2026 (ANCHOR). A date from
-   14 days before to 28 days after ANCHOR moves forward by the whole weeks since then, so weekday names stay right.
-   Dates further out are period markers (month-ends, year-ends, expiries, past events) and stay as written.
-   Formats: 24 Nov, 24 Nov 2026, Nov 24, Nov 24, 2026, 2026-11-24. ?nodateshift shows the dates as written. */
+/* Dates move with the calendar (#108; tools/mocks/dates.py has the rules). Cases are written as if today were
+   Tue 24 Nov 2026 (ANCHOR). Every date in a case moves forward by the whole weeks since then, rounded to the nearest
+   week, so weekday names and the day counts between dates stay right. A case tied to a calendar period (month-end
+   statements, year ends) is built with "dates":"fixed" and doesn't move. ?nodateshift shows the dates as written.
+   Formats: 24 Nov, 24 November, 24 Nov 2026, Nov 24, Nov 24, 2026, 2026-11-24. */
 const DAY = 864e5, ANCHOR = Date.UTC(2026, 10, 24);
-const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], MO = MON.join('|');
-const WEEKS = /[?&]nodateshift\b/.test(location.search) ? 0 : Math.max(0, Math.floor((Date.now() - ANCHOR) / (7 * DAY)));
-const yearOf = (m, d) => {  // a date written without a year is taken in the year that puts it nearest ANCHOR
-  const y = new Date(ANCHOR).getUTCFullYear();
-  return [y - 1, y, y + 1].reduce((b, c) => Math.abs(Date.UTC(c, m, d) - ANCHOR) < Math.abs(Date.UTC(b, m, d) - ANCHOR) ? c : b);
-};
-const moved = (y, m, d) => {
-  const t = Date.UTC(y, m, d);
-  return t >= ANCHOR - 14 * DAY && t <= ANCHOR + 28 * DAY ? new Date(t + WEEKS * 7 * DAY) : null;
+const FULL = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const MON = FULL.map(m => m.slice(0, 3)), MO = [...FULL, ...MON].join('|');
+const names = s => FULL.includes(s) ? FULL : MON;  // the list a month name was written from
+const month = s => names(s).indexOf(s);
+const weeksSince = now => /[?&]nodateshift\b/.test(location.search) ? 0 : Math.max(0, Math.round((now - ANCHOR) / (7 * DAY)));
+const WD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+// A date written without a year is taken in the year that puts it nearest ANCHOR, among the years where it falls on
+// the weekday written before it, if any ("Sat 12 June" is 2027). The year matters when a shift crosses 29 Feb.
+const yearOf = (m, d, wd) => {
+  const y = new Date(ANCHOR).getUTCFullYear(), ys = [y - 1, y, y + 1];
+  const fit = wd ? ys.filter(c => WD[new Date(Date.UTC(c, m, d)).getUTCDay()] === wd) : [];
+  return (fit.length ? fit : ys).reduce((b, c) => Math.abs(Date.UTC(c, m, d) - ANCHOR) < Math.abs(Date.UTC(b, m, d) - ANCHOR) ? c : b);
 };
 const DATE_RX = new RegExp(`\\b(?:(\\d{4})-(\\d{2})-(\\d{2})|(\\d{1,2}) (${MO})(?: (\\d{4}))?|(?<!\\d )(${MO}) (\\d{1,2})(?![\\d:])(?:, (\\d{4}))?)\\b`, 'g');
-const shiftDate = s => s.replace(DATE_RX, (x, iy, im, id, d1, m1, y1, m2, d2, y2) => {
-  if (iy) { const n = moved(+iy, im - 1, +id); return n ? n.toISOString().slice(0, 10) : x; }
-  const [d, m, y] = d1 ? [+d1, MON.indexOf(m1), y1] : [+d2, MON.indexOf(m2), y2];
-  const n = moved(y ? +y : yearOf(m, d), m, d);
-  if (!n) return x;
-  const dd = n.getUTCDate(), mm = MON[n.getUTCMonth()], yy = y ? n.getUTCFullYear() : '';
+const shiftDate = (s, weeks) => s.replace(DATE_RX, (x, iy, im, id, d1, m1, y1, m2, d2, y2, at) => {
+  const add = t => new Date(t + weeks * 7 * DAY);
+  if (iy) return add(Date.UTC(+iy, im - 1, +id)).toISOString().slice(0, 10);
+  const [d, mn, y] = d1 ? [+d1, m1, y1] : [+d2, m2, y2], m = month(mn);
+  const wd = (s.slice(Math.max(0, at - 11), at).match(/\b(Sun|Mon|Tue|Wed|Thu|Fri|Sat)[a-z]*,? $/) || [])[1];
+  const n = add(Date.UTC(y ? +y : yearOf(m, d, wd), m, d));
+  const dd = n.getUTCDate(), mm = names(mn)[n.getUTCMonth()], yy = y ? n.getUTCFullYear() : '';
   return d1 ? `${dd} ${mm}${yy ? ' ' + yy : ''}` : `${mm} ${dd}${yy ? ', ' + yy : ''}`;
 });
-const shiftDates = o => Array.isArray(o) ? o.map(shiftDates)
-  : o && typeof o === 'object' ? Object.fromEntries(Object.entries(o).map(([k, v]) => [k, shiftDates(v)]))
-  : typeof o === 'string' && WEEKS ? shiftDate(o) : o;
-const C = shiftDates(JSON.parse(document.getElementById('case').textContent));
+const shiftDates = (o, weeks) => Array.isArray(o) ? o.map(v => shiftDates(v, weeks))
+  : o && typeof o === 'object' ? Object.fromEntries(Object.entries(o).map(([k, v]) => [k, shiftDates(v, weeks)]))
+  : typeof o === 'string' ? shiftDate(o, weeks) : o;
+const RAW = JSON.parse(document.getElementById('case').textContent);
+const WEEKS = RAW.dates === 'fixed' ? 0 : weeksSince(Date.now());
+const C = WEEKS ? shiftDates(RAW, WEEKS) : RAW;
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));

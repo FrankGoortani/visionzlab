@@ -413,5 +413,5 @@ CASES = [
                "Recovery rules are abstracted once per lease and reused every year.",
                "The controller decides every open item and approves every statement.",
                "Statements go to tenants only when a person sends them."],
-         tags=["cam", "operating costs", "reconciliation", "commercial", "controller", "recoveries"]),
+         dates="fixed", tags=["cam", "operating costs", "reconciliation", "commercial", "controller", "recoveries"]),
 ]

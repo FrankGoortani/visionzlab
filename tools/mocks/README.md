@@ -31,6 +31,7 @@ Add `?fast` to a demo URL to skip the animations.
 | Path | What |
 |---|---|
 | `kit/mock.js`, `kit/mock.css` | The runtime: one component per stage type, plus the shell. Brand colours are CSS variables |
+| `dates.py` | Which cases move with the calendar, and the build's weekday check (see Dates below) |
 | `mk.py` | Authoring helpers (`case`, `D`, `F`, `Tbl`, `Draft`, stage helpers, archetypes) and the stage reference |
 | `cases/<industry>.py` | One file per industry: `INDUSTRY = dict(name, brand, accent?, order)` and `CASES = [...]` |
 | `build.py` | Loads every case, validates it, writes pages and the gallery, and checks the output |
@@ -58,6 +59,16 @@ A case is **documents** plus an ordered list of **stages**:
    appear in the system of record), `report` (a generated document with KPIs, tables, bar charts and sources,
    which can be printed or downloaded), `ask` (answers with citations), `feed` (monitored changes), `calendar`.
 5. The runtime adds the Outcome stage, which shows the decisions made and the audit trail.
+
+## Dates
+
+Write a case as if today were **Tue 24 Nov 2026**. At view time `mock.js` moves every date in the case forward by
+the whole weeks since then, rounded to the nearest week. Weekday names and the day counts between dates stay right,
+so a "need by Friday" request always reads a few days ahead. A case tied to a calendar period can't move: "1 to
+31 Oct" would become "1 to 21 Nov". That covers statements, year ends, a price list effective 1 Jan and the like,
+and such a case is frozen as a whole. `dates.py` freezes a case automatically when it has a month-end or 1 Jan date
+written without a weekday in front. `case(..., dates="shift" | "fixed")` overrides that. Anything written next to a
+weekday ("Mon 30 Nov") must be the right weekday, or the build fails. `?nodateshift` shows the dates as written.
 
 ## Content rules (the build enforces the ones it can)
 

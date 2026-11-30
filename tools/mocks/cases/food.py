@@ -893,7 +893,7 @@ CASES += [
                "The threshold for commentary is your own close policy.",
                "The controller reviews every explanation and signs off.",
                "Explanations link to the invoices behind them for the auditors."],
-         tags=["month end", "close", "variance", "commentary", "controller"]),
+         dates="fixed", tags=["month end", "close", "variance", "commentary", "controller"]),
 
     # 15 -----------------------------------------------------------------------------------------
     case("food-hst-checks", "HST checks on supplier invoices",
