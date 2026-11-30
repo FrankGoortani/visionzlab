@@ -4600,7 +4600,7 @@ Your documents are used for one thing: doing your work.
 
 ## People stay in charge
 
-- A person approves every action that matters. Nothing is filed, sent, deleted or changed without someone saying yes.
+- Your team approves the decisions that matter. You choose which steps wait for someone to say yes, such as sending, paying or deleting. Anything it does on its own stays within what you agreed, and it is logged.
 
 - When unsure, it asks. Anything the system isn't confident about is set aside for a person. It is never guessed.
 

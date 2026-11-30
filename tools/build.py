@@ -1105,8 +1105,9 @@ DATA_TRUST = {
           ("Kept only as long as needed", "Working copies are deleted or returned when the engagement ends, as "
            "agreed with you in writing.")]),
         ("People stay in charge", None,
-         [("A person approves every action that matters", "Nothing is filed, sent, deleted or changed without "
-           "someone saying yes."),
+         [("Your team approves the decisions that matter", "You choose which steps wait for someone to say yes, "
+           "such as sending, paying or deleting. Anything it does on its own stays within what you agreed, and "
+           "it is logged."),
           ("When unsure, it asks", "Anything the system isn't confident about is set aside for a person. It is "
            "never guessed."),
           ("Every step is logged", "What came in, what the system proposed, who approved or changed it, and when. "
