@@ -2725,7 +2725,7 @@ def build_experience():
     trust = "".join(f'<div class="card card-static"><span class="num">0{i + 1}</span><h3>{e(a)}</h3><p>{e(b)}</p></div>'
                     for i, (a, b) in enumerate(TRUST))
     main = f"""
-{hero("What our team has built", "VisionzLab is a new practice, so this page is about the people. Our team "
+{hero("What our team has built", "VisionzLab's AI practice is new, so this page is about the people. Our team "
       "spent more than twenty years building production software for large enterprises and "
       "startups, the last four of them building production AI systems.", "experience", "Our experience",
       slug=slug, img="build", alt="Isometric illustration of an AI system being assembled", accent="has built",

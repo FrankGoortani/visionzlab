@@ -3696,7 +3696,7 @@ Our experience
 
 # What our team has built
 
-VisionzLab is a new practice, so this page is about the people. Our team spent more than twenty years building production software for large enterprises and startups, the last four of them building production AI systems.
+VisionzLab's AI practice is new, so this page is about the people. Our team spent more than twenty years building production software for large enterprises and startups, the last four of them building production AI systems.
 
 Book a free discovery call Meet our founder
 
