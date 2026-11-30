@@ -3696,15 +3696,15 @@ Our experience
 
 # What our team has built
 
-VisionzLab is a new practice, so this page is about the people. Before VisionzLab, our team spent more than twenty years building production software for large enterprises and startups, the last four of them building production AI systems.
+VisionzLab is a new practice, so this page is about the people. Our team spent more than twenty years building production software for large enterprises and startups, the last four of them building production AI systems.
 
 Book a free discovery call Meet our founder
 
-Before VisionzLab
+At other companies
 
 ## Experience behind the work
 
-Five examples from roles our founder held before VisionzLab. Most of the organisations appear on our homepage and on his page.
+Five examples from roles our founder held at other companies, at the level of his public record. Most of the organisations appear on our homepage and on his page.
 
 AI decision engine · Global technology platform
 
@@ -3828,7 +3828,7 @@ We run AI assistants in our own day-to-day work, and a person approves everythin
 
 Q: Is this VisionzLab's client work?
 
-No. It's our team's background, from roles held before VisionzLab. VisionzLab's own case studies will be added here as engagements complete.
+No. It's our team's background, from roles held at other companies. VisionzLab's own case studies will be added here as engagements complete.
 
 Q: Do you have client references?
 

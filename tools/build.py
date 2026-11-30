@@ -974,7 +974,7 @@ ASAL = {
 TEAM = [FRANK, ASAL]
 
 # Experience page (tracker 3.3). VisionzLab has no client work of its own yet, so every card is the team's
-# background from roles held before VisionzLab, at the level of Frank's public record on goortani.com. The
+# background from roles held at other companies, at the level of Frank's public record on goortani.com. The
 # positioning rule still applies: no employer or client is named here (they're on the homepage ribbon and the
 # team page), no internal system names, no metrics beyond the public record, nothing in legal or clinics.
 EXPERIENCE_SLUG = "experience/"
@@ -1040,7 +1040,7 @@ TRUST = [
      "that goes out."),
 ]
 FAQ_EXPERIENCE = [
-    ("Is this VisionzLab's client work?", "No. It's our team's background, from roles held before VisionzLab. "
+    ("Is this VisionzLab's client work?", "No. It's our team's background, from roles held at other companies. "
      "VisionzLab's own case studies will be added here as engagements complete."),
     ("Do you have client references?", "Not yet, and we'd rather say so than borrow someone else's. The Discovery "
      "Sprint is how you test us: a working prototype on your own work, and a clear go/no-go, before a bigger "
@@ -2713,7 +2713,7 @@ def build_about():
 
 def build_experience():
     slug = EXPERIENCE_SLUG
-    desc = ("The experience behind VisionzLab: AI systems and software our team built before VisionzLab, "
+    desc = ("The experience behind VisionzLab: AI systems and software our team built at other companies, "
             "and how we earn trust before we have case studies of our own.")
     labels = [("work", "The work"), ("built", "What was built"), ("outcome", "The outcome")]
     cards = "".join(
@@ -2723,14 +2723,14 @@ def build_experience():
     trust = "".join(f'<div class="card card-static"><span class="num">0{i + 1}</span><h3>{e(a)}</h3><p>{e(b)}</p></div>'
                     for i, (a, b) in enumerate(TRUST))
     main = f"""
-{hero("What our team has built", "VisionzLab is a new practice, so this page is about the people. Before "
-      "VisionzLab, our team spent more than twenty years building production software for large enterprises and "
+{hero("What our team has built", "VisionzLab is a new practice, so this page is about the people. Our team "
+      "spent more than twenty years building production software for large enterprises and "
       "startups, the last four of them building production AI systems.", "experience", "Our experience",
       slug=slug, img="build", alt="Isometric illustration of an AI system being assembled", accent="has built",
       second=(FRANK["slug"], "Meet our founder"))}
 <section class="section tone-lime"><div class="wrap">
-  {section_head("Before VisionzLab", "Experience behind the work", f"{NUM_WORDS[len(EXPERIENCE)]} examples from roles our founder held before "
-                "VisionzLab. Most of the organisations appear on our homepage and on his page.",
+  {section_head("At other companies", "Experience behind the work", f"{NUM_WORDS[len(EXPERIENCE)]} examples from roles our founder held at other "
+                "companies, at the level of his public record. Most of the organisations appear on our homepage and on his page.",
                 accent="the work")}
   <div class="cards cards-2">{cards}</div>
 </div></section>
@@ -3479,7 +3479,7 @@ def main():
     out += [(p["slug"], build_play(p), p["title"], p["description"]) for p in PLAYS]
     out += [("about/", build_about(), "About", "Who we are and how we work.")]
     out += [(EXPERIENCE_SLUG, build_experience(), "Our team's experience",
-             "What our team built before VisionzLab, and how we earn trust before we have case studies of our own.")]
+             "What our team built at other companies, and how we earn trust before we have case studies of our own.")]
     out += [(m["slug"], build_person(m), f"{m['name']}, {m['role']}", m["description"]) for m in TEAM]
     out += [(GUIDES_SLUG, build_guides(), "Guides", "Plain-English guides on where AI agents and automation fit.")]
     out += [(g["slug"], build_guide(g), g["title"], g["description"]) for g in GUIDES]
