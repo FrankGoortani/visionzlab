@@ -187,8 +187,10 @@ K.upload = st => {
 };
 
 K.process = st => {
+  // A document's items are its table lines when it has a table, otherwise its extracted fields (#108: the log must match the lines shown in steps 1 and 3).
+  const docItems = d => (d.table?.r || []).length || (d.fields || []).length;
   const steps = st.steps || [['Reading each document', 'Text, tables and scans'], ['Pulling out the details', 'Against your field list'], ['Checking against your rules', 'Prices, terms, records'], ['Preparing drafts for review', 'Nothing is sent or saved']];
-  const counters = st.counters || [['Documents', C.docs.length], ['Items checked', C.docs.reduce((a, d) => a + (d.fields || []).length + (d.table?.r || []).length, 0)], ['Need a person', C.docs.filter(d => docTone(d) !== 'ok').length]];
+  const counters = st.counters || [['Documents', C.docs.length], ['Items checked', C.docs.reduce((a, d) => a + docItems(d), 0)], ['Need a person', C.docs.filter(d => docTone(d) !== 'ok').length]];
   const body = `<div class="counters">${counters.map((c, i) => `<div class="kpi"><b data-c="${i}">0</b><small>${esc(c[0])}</small></div>`).join('')}</div>
     <div class="progress"><i id="pb"></i></div>
     <div class="pipe">${steps.map((s, i) => `<div class="pstep" data-i="${i}"><span class="dot"></span><div><b>${esc(s[0])}</b><small>${esc(s[1] || '')}</small></div></div>`).join('')}</div>
@@ -201,7 +203,7 @@ K.process = st => {
   const L = (t, c) => { S.log.push([t, c]); if (S.i === idx) line(t, c); };
   (async () => {
     const perDoc = C.docs.map(d => {
-      const low = (d.fields || []).filter(lowField).length, n = (d.fields || []).length + (d.table?.r || []).length, tone = docTone(d);
+      const low = (d.fields || []).filter(lowField).length, n = docItems(d), tone = docTone(d);
       return [`${d.name}: ${n} items, ${low ? low + ' uncertain, ' : ''}${(d.flags || []).length} flagged`, tone === 'ok' ? 'g' : 'y'];
     });
     const extra = st.log || [];
