@@ -2,7 +2,34 @@
    Nothing leaves the browser: a dropped file is never read, only its name is shown. */
 (() => {
 'use strict';
-const C = JSON.parse(document.getElementById('case').textContent);
+/* Dates move with the calendar (#108). The cases are written as if today were Tue 24 Nov 2026 (ANCHOR). A date from
+   14 days before to 28 days after ANCHOR moves forward by the whole weeks since then, so weekday names stay right.
+   Dates further out are period markers (month-ends, year-ends, expiries, past events) and stay as written.
+   Formats: 24 Nov, 24 Nov 2026, Nov 24, Nov 24, 2026, 2026-11-24. ?nodateshift shows the dates as written. */
+const DAY = 864e5, ANCHOR = Date.UTC(2026, 10, 24);
+const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], MO = MON.join('|');
+const WEEKS = /[?&]nodateshift\b/.test(location.search) ? 0 : Math.max(0, Math.floor((Date.now() - ANCHOR) / (7 * DAY)));
+const yearOf = (m, d) => {  // a date written without a year is taken in the year that puts it nearest ANCHOR
+  const y = new Date(ANCHOR).getUTCFullYear();
+  return [y - 1, y, y + 1].reduce((b, c) => Math.abs(Date.UTC(c, m, d) - ANCHOR) < Math.abs(Date.UTC(b, m, d) - ANCHOR) ? c : b);
+};
+const moved = (y, m, d) => {
+  const t = Date.UTC(y, m, d);
+  return t >= ANCHOR - 14 * DAY && t <= ANCHOR + 28 * DAY ? new Date(t + WEEKS * 7 * DAY) : null;
+};
+const DATE_RX = new RegExp(`\\b(?:(\\d{4})-(\\d{2})-(\\d{2})|(\\d{1,2}) (${MO})(?: (\\d{4}))?|(?<!\\d )(${MO}) (\\d{1,2})(?![\\d:])(?:, (\\d{4}))?)\\b`, 'g');
+const shiftDate = s => s.replace(DATE_RX, (x, iy, im, id, d1, m1, y1, m2, d2, y2) => {
+  if (iy) { const n = moved(+iy, im - 1, +id); return n ? n.toISOString().slice(0, 10) : x; }
+  const [d, m, y] = d1 ? [+d1, MON.indexOf(m1), y1] : [+d2, MON.indexOf(m2), y2];
+  const n = moved(y ? +y : yearOf(m, d), m, d);
+  if (!n) return x;
+  const dd = n.getUTCDate(), mm = MON[n.getUTCMonth()], yy = y ? n.getUTCFullYear() : '';
+  return d1 ? `${dd} ${mm}${yy ? ' ' + yy : ''}` : `${mm} ${dd}${yy ? ', ' + yy : ''}`;
+});
+const shiftDates = o => Array.isArray(o) ? o.map(shiftDates)
+  : o && typeof o === 'object' ? Object.fromEntries(Object.entries(o).map(([k, v]) => [k, shiftDates(v)]))
+  : typeof o === 'string' && WEEKS ? shiftDate(o) : o;
+const C = shiftDates(JSON.parse(document.getElementById('case').textContent));
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));

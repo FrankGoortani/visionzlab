@@ -16,12 +16,12 @@ CASES = [
              D("RFQ - Lakeshore Mechanical.eml", "email", from_="buyer@lakeshore-mech.example", to="quotes@acme.example",
                subject="RFQ: valves and copper for the Hartley job", meta="3 lines · today 08:14",
                label="Lakeshore Mechanical", sub="Email · 3 lines",
-               body="Hi team,\n\nPlease quote the following for the Hartley job:\n\n- [[40]] x [[3/4 in ball valve, brass|Line 1]]\n- [[120 ft]] [[1 in type L copper|Line 2]]\n- [[6]] x [[pressure gauge 0-100|Line 3]]\n\nNeed delivery by [[Friday 13 Nov|Need by]].\n\nThanks,\nR. Ortiz\nLakeshore Mechanical",
+               body="Hi team,\n\nPlease quote the following for the Hartley job:\n\n- [[40]] x [[3/4 in ball valve, brass|Line 1]]\n- [[120 ft]] [[1 in type L copper|Line 2]]\n- [[6]] x [[pressure gauge 0-100|Line 3]]\n\nNeed delivery by [[Friday 27 Nov|Need by]].\n\nThanks,\nR. Ortiz\nLakeshore Mechanical",
                fields=[F("Customer", "Lakeshore Mechanical (account 20418)", "Sender domain, CRM match"),
                        F("Line 1", "BV-075-BR · 3/4 in ball valve, brass", "Catalogue match", 0.98),
                        F("Line 2", "CP-100-L · 1 in type L copper", "Catalogue match", 0.96),
                        F("Line 3", "?PG-100-25 or PG-100-40", "Two catalogue items fit", 0.52),
-                       F("Need by", "Fri 13 Nov", "Email text", 0.95)],
+                       F("Need by", "Fri 27 Nov", "Email text", 0.95)],
                table=Tbl("Priced lines", ["Line", "Item", "Qty", "Unit price", "Ext."],
                          ["1", "BV-075-BR", "40", "$18.40", "$736.00", "ok"],
                          ["2", "CP-100-L", "120 ft", "$9.10/ft", "$1,092.00", "ok"],
@@ -34,12 +34,12 @@ CASES = [
                            alt=["Hi R.,\n\nQuick question before we finalise: which face size do you need on the 0-100 gauges, "
                                 "[[2.5 in or 4 in]]? Everything else is ready to quote for Friday delivery.\n\nDana"])),
              D("RFQ-7741 Ridgeway Controls.pdf", "pdf", meta="PDF · 1 page", label="Ridgeway Controls", sub="PDF · 2 lines",
-               body="RIDGEWAY CONTROLS INC.\nREQUEST FOR QUOTATION  No. [[7741|RFQ number]]\nDate: 10 Nov 2026\n\n"
+               body="RIDGEWAY CONTROLS INC.\nREQUEST FOR QUOTATION  No. [[7741|RFQ number]]\nDate: 24 Nov 2026\n\n"
                     "Item 1   [[Solenoid valve 24V, 1/2 in|Line 1]]     Qty [[12]]\nItem 2   Part no. [[RW-9921|Line 2]]               Qty [[4]]\n\n"
-                    "Terms: per our standing agreement\nReply by: [[12 Nov 2026|Reply by]]",
+                    "Terms: per our standing agreement\nReply by: [[26 Nov 2026|Reply by]]",
                fields=[F("RFQ number", "7741", "Header"), F("Line 1", "SV-050-24 · solenoid valve 24V 1/2 in", "Catalogue match", 0.97),
                        F("Line 2", "?No cross-reference for RW-9921", "Customer part number", 0.2),
-                       F("Reply by", "12 Nov 2026", "Header")],
+                       F("Reply by", "26 Nov 2026", "Header")],
                table=Tbl("Priced lines", ["Line", "Item", "Qty", "Unit price", "Ext."],
                          ["1", "SV-050-24", "12", "$61.00", "$732.00", "ok"],
                          ["2", "RW-9921", "4", "—", "—", "bad"]),
