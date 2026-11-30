@@ -80,7 +80,8 @@
         // Carry ?ref= from the landing URL into every contact link so the lead
         // source survives to the booking form (lead-source rules, section 3).
         var params = new URLSearchParams(location.search);
-        var inbound = params.get('ref');
+        // vzl_ref= is the HubSpot field's own name; some shared links use it instead of ref=.
+        var inbound = params.get('ref') || params.get('vzl_ref');
         // Social and newsletter links carry UTM tags instead (career/_analytics/UTM.md):
         // ?utm_source=linkedin&utm_campaign=order-entry becomes ref "utm-linkedin-order-entry".
         var utmSource = params.get('utm_source');

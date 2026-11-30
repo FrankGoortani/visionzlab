@@ -75,14 +75,20 @@
 </div></section>
 <script>
       (function () {
-        // Lead source: #ref= from a site button, else ?ref= from an email or ad link, else what the
-        // visitor arrived with earlier in the visit. HubSpot fills the hidden vzl_ref field from ?vzl_ref=.
+        // Lead source: #ref= from a site button; else what this URL arrived with (?ref=, UTM tags turned into
+        // "utm-<source>-<campaign>" as on every other page, or ?vzl_ref= itself); else what the visitor arrived
+        // with earlier in the visit. This runs before the footer tracker, so it reads the URL itself.
+        // HubSpot fills the hidden vzl_ref field from ?vzl_ref=. replaceState drops the hash, so on a reload
+        // the ?vzl_ref= written here is read back unchanged.
         var q = new URLSearchParams(location.search);
         var h = new URLSearchParams(location.hash.slice(1));
         var stored = null;
         try { stored = sessionStorage.getItem('vz_ref'); } catch (_) {}
-        var ref = h.get('ref') || q.get('ref') || stored || 'direct';
-        if (q.get('ref') && h.get('ref')) ref = q.get('ref') + '~' + h.get('ref');
+        var utm = q.get('utm_source') && ['utm', q.get('utm_source'),
+          q.get('utm_campaign') || q.get('utm_content') || q.get('utm_medium')].filter(Boolean).join('-').slice(0, 80);
+        var inbound = q.get('ref') || utm;
+        var ref = h.get('ref') ? (inbound ? inbound + '~' + h.get('ref') : h.get('ref'))
+          : q.get('vzl_ref') || inbound || stored || 'direct';
         q.set('vzl_ref', ref);
         history.replaceState(null, '', location.pathname + '?' + q.toString());
         var s = document.createElement('script');
@@ -167,7 +173,8 @@
         // Carry ?ref= from the landing URL into every contact link so the lead
         // source survives to the booking form (lead-source rules, section 3).
         var params = new URLSearchParams(location.search);
-        var inbound = params.get('ref');
+        // vzl_ref= is the HubSpot field's own name; some shared links use it instead of ref=.
+        var inbound = params.get('ref') || params.get('vzl_ref');
         // Social and newsletter links carry UTM tags instead (career/_analytics/UTM.md):
         // ?utm_source=linkedin&utm_campaign=order-entry becomes ref "utm-linkedin-order-entry".
         var utmSource = params.get('utm_source');
