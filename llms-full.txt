@@ -24,6 +24,22 @@ We build AI-assisted workflows for documents, quotes, orders and follow-up — w
 
 Book a free discovery call Take the free 4S check
 
+Incoming RFQ Concept example · invented data
+
+Please quote: 40 x 3/4 in ball valve, brass 120 ft 1 in type L copper 6 x pressure gauge 0-100 Need by Friday.
+
+Requested Catalogue match Status
+
+3/4 in ball valve, brass BV-075-BR OK
+
+1 in type L copper CP-100-L OK
+
+Pressure gauge 0-100 Two possible: PG-100-25, PG-100-40 Check
+
+For a person: Gauge face size is missing, so the line can't be matched.
+
+See how quote intake works →
+
 - 2–4 weeks to a working prototype
 
 - 1 workflow to start with
@@ -82,8 +98,6 @@ An AI agent that reads the documents your team re-keys, and puts the data where 
 
 Concept demo · invented data
 
-01 / 06
-
 See all use cases
 
 Start here
@@ -91,8 +105,6 @@ Start here
 ## The Discovery Sprint
 
 A short, paid sprint on one of your workflows. In 2–4 weeks you get a working prototype, a costed build plan and a clear go/no-go — before you commit to anything bigger.
-
-02 / 06
 
 How the sprint works
 
@@ -144,8 +156,6 @@ Before you fill an operations or engineering role, find out which parts AI can t
 
 →
 
-03 / 06
-
 Talk to us about your business
 
 Our approach · the 4S
@@ -180,8 +190,6 @@ Give it an owner and a schedule: regular checks, fixes and updates, with people 
 
 →
 
-04 / 06
-
 Compare the five services → Take the 4S check
 
 Security Review
@@ -190,8 +198,6 @@ Security Review
 
 We find the gaps attackers try first, explain them in plain English and help you close them, with a senior engineer checking every finding. A fixed-scope review of your internet-facing systems, email, cloud settings and the AI tools your team already uses.
 
-05 / 06
-
 How the security review works
 
 About VisionzLab
@@ -199,8 +205,6 @@ About VisionzLab
 ## An AI studio for businesses without an AI team
 
 VisionzLab is an AI studio based in Ontario, Canada, working with small and mid-sized businesses across Canada and the US. We teach teams to run their own agents, build agents with them, or build and run them for you, always with your people approving the decisions that matter.
-
-06 / 06
 
 Read our guides → About VisionzLab
 

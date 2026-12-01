@@ -1781,7 +1781,7 @@ def headline(text, accent=None):
 
 
 def hero(h1, lead, ref, eyebrow=None, cta="Book a free discovery call", slug="", img=None, alt="",
-         accent=None, tone="paper", second=None, stats=None, task=None):
+         accent=None, tone="paper", second=None, stats=None, task=None, visual=None):
     """task=(href, label): tool and index pages lead with their own action (D11). The task link becomes the
     filled primary, the discovery call drops to a ghost button, and the hero is compact so content shows."""
     eb = f'<p class="eyebrow">{e(eyebrow)}</p>' if eyebrow else ""
@@ -1794,8 +1794,9 @@ def hero(h1, lead, ref, eyebrow=None, cta="Book a free discovery call", slug="",
     else:
         actions = f"{contact(ref, cta)}{sec}"
     tone = f"{tone} hero-compact" if task else tone
-    visual = f'<div class="frame">{art(slug, img, alt, eager=True)}</div>' if img else ""
-    cls = "hero-split" if img else "hero-solo"
+    if visual is None:
+        visual = f'<div class="frame">{art(slug, img, alt, eager=True)}</div>' if img else ""
+    cls = "hero-split" if visual else "hero-solo"
     side = visual
     if stats:
         # Plain text, not animated counters: crawlers and AI answer engines read the number as written.
@@ -1817,15 +1818,13 @@ def sec_head_split(eyebrow, title, side, accent=None):
             f'<p class="side">{e(side)}</p></div>')
 
 
-def sec_foot(i, total, label, href=None, ref=None, slug="", second=None):
-    """Section closing row: where you are on the page on the left, this section's own next step on the right.
-    href links within the site; ref makes it a tracked contact link instead."""
-    ticks = "".join('<i class="on"></i>' if n == i else "<i></i>" for n in range(1, total + 1))
+def sec_foot(label, href=None, ref=None, slug="", second=None):
+    """Section closing row: this section's own next step. href links within the site; ref makes it a tracked
+    contact link instead. (The 01 / 06 position counters were dropped in the 2026-12-01 refine pass.)"""
     body = f'<span>{e(label)}</span><b class="go-box" aria-hidden="true">→</b>'
     go = contact(ref, cls="go", inner=body) if ref else f'<a class="go" href="{rel(slug, href)}">{body}</a>'
     sec = f'<a class="link" href="{rel(slug, second[0])}">{e(second[1])}</a>' if second else ""
-    return (f'<div class="sec-foot"><div class="sec-pos"><span class="ticks-bar" aria-hidden="true">{ticks}</span>'
-            f'<span class="sec-num">{i:02d} / {total:02d}</span></div><div class="sec-go">{sec}{go}</div></div>')
+    return f'<div class="sec-foot"><div class="sec-go">{sec}{go}</div></div>'
 
 
 # Homepage proof grid: screens from the concept mocks in the asal repo (foundation/visionzlab/demos), run once and
@@ -1841,6 +1840,17 @@ PROOF = [
 ]
 
 
+# Phones get a tight crop of each screen, cut from the desktop screen, so its text renders at about 12-14 px instead
+# of 5 px (2026-12-01 refine pass). File public/proof/<shot>-phone.webp, size in px.
+PROOF_PHONE = {"quote-rfq-intake": (400, 153), "order-entry": (400, 260), "document-intake": (470, 205)}
+
+
+def proof_phone(slug, shot):
+    w, h = PROOF_PHONE[shot]
+    return (f'<source media="(max-width: 640px)" srcset="{rel(slug, f"public/proof/{shot}-phone.webp")}" '
+            f'width="{w}" height="{h}" />')
+
+
 def proof_bento(slug):
     by_slug = {u["slug"]: u for u in USE_CASES}
     tiles = []
@@ -1849,15 +1859,43 @@ def proof_bento(slug):
         tiles.append(
             f'<a class="tile tile-{size}" href="{rel(slug, s)}"><div class="tile-copy"><span class="tag">Use case</span>'
             f'<h3>{e(u["nav"])}</h3><p>{e(u["lead"])}</p></div>'
-            f'<div class="tile-shot"><img src="{rel(slug, f"public/proof/{shot}.webp")}" alt="{e(alt)}" width="1200" '
-            f'height="750" loading="lazy" decoding="async" /><span class="tile-cap">Concept demo · invented data</span>'
-            f'</div></a>')
+            f'<div class="tile-shot"><picture>{proof_phone(slug, shot)}'
+            f'<img src="{rel(slug, f"public/proof/{shot}.webp")}" alt="{e(alt)}" width="1200" height="750" '
+            'loading="lazy" decoding="async" /></picture>'
+            f'<span class="tile-cap">Concept demo · invented data</span></div></a>')
     fast = (f'<a class="tile tile-small tile-fast" href="{rel(slug, "discovery-sprint/")}"><span class="tag">We move fast'
             '</span><p class="fast-num">2–4<small> weeks</small></p><p>From the start of a Discovery Sprint to a '
             'working prototype on your own documents, with a costed build plan and a clear go/no‑go.</p>'
             '<span class="arrow">→</span></a>')
     # Row 1: big, small. Row 2: small, big — so the grid alternates like a page spread.
     return f'<div class="bento">{tiles[0]}{tiles[1]}{fast}{tiles[2]}</div>'
+
+
+def hero_demo(slug, case="use-cases/quote-rfq-intake/"):
+    """Homepage hero: a readable concept example as real text (2026-12-01 refine pass). The critique found the
+    screenshots unreadable at hero and phone widths. Data comes from the use case's own `sample`, so the hero and
+    the use-case page show the same invented RFQ."""
+    u = next(x for x in USE_CASES if x["slug"] == case)
+    s = u["sample"]
+    ask = s["in"][2].partition("\n")[2]  # drop the From: line; the panel title names the sender
+
+    def code(x):
+        # Catalogue codes (e.g. AB-1234) are wrapped so they never break mid-code
+        return re.sub(r"\b[A-Z]{2}-[\w-]+", lambda m: f'<span class="code">{m.group(0)}</span>', e(x))
+
+    rows = "".join(f'<tr><td>{e(r[0])}</td><td>{code(r[1])}</td>'
+                   f'<td><span class="st st-{r[-1]}">{SAMPLE_STATUS[r[-1]]}</span></td></tr>' for r in s["rows"])
+    cols = "".join(f'<th scope="col">{c}</th>' for c in ("Requested", "Catalogue match", "Status"))
+    cap = ('<figcaption class="hero-demo-top"><span class="tag">Incoming RFQ</span>'
+           '<span class="demo-pill">Concept example · invented data</span></figcaption>')
+    return f"""<div class="frame hero-demo-frame"><figure class="hero-demo">
+  {cap}
+  <pre>{e(ask)}</pre>
+  <div class="tbl"><table><thead><tr>{cols}</tr></thead>
+  <tbody>{rows}</tbody></table></div>
+  <p class="hero-demo-flag"><strong>For a person:</strong> {e(s["flags"][0])}</p>
+  <p class="hero-demo-foot"><a class="link" href="{rel(slug, case)}">See how quote intake works →</a></p>
+</figure></div>"""
 
 
 def approach_4s(slug):
@@ -1915,20 +1953,20 @@ def build_home():
 {hero("AI that takes work off your team's plate.",
       "We build AI-assisted workflows for documents, quotes, orders and follow-up — with your team "
       "approving the decisions that matter.", "home", "AI agents & automation",
-      img="hero", alt="Isometric illustration of an AI agent handling documents, email, calendar and reports",
-      accent="off your team's plate.", second=(MATURITY_SLUG + "#check", "Take the free 4S check"),
+      visual=hero_demo(slug), accent="off your team's plate.",
+      second=(MATURITY_SLUG + "#check", "Take the free 4S check"),
       stats=[("2–4 weeks", "to a working prototype"), ("1 workflow", "to start with"),
              ("Free", "first discovery session")])}
 {clients()}
 </div>
-{finder(slug)}
+{finder(slug, accent="")}
 
 <section class="section tone-paper" id="proof"><div class="wrap">
   {sec_head_split("Concept demos", "Start with one practical workflow.",
                   "Three workflows we build often, shown as concept demos with invented data. In each one the "
-                  "assistant prepares the work and a person approves it.", accent="practical workflow.")}
+                  "assistant prepares the work and a person approves it.", accent="")}
   {proof_bento(slug)}
-  {sec_foot(1, 6, "See all use cases", href="use-cases/")}
+  {sec_foot("See all use cases", href="use-cases/")}
 </div></section>
 <section class="section tone-lime"><div class="wrap">
   <div class="split">
@@ -1937,40 +1975,40 @@ def build_home():
   <p class="big">A short, paid sprint on one of your workflows. In 2–4 weeks you get a working prototype, a costed
   build plan and a clear go/no-go — before you commit to anything bigger.</p></div>
   </div>
-  {sec_foot(2, 6, "How the sprint works", href="discovery-sprint/")}
+  {sec_foot("How the sprint works", href="discovery-sprint/")}
 </div></section>
 <section class="section tone-paper"><div class="wrap">
   {sec_head_split("Who we help", "Built for businesses without an AI team.",
                   "Businesses where the same paperwork lands every day: quotes, orders, renewals and month-end. "
-                  "Pick yours to see the workflows we'd start with.", accent="without an AI team.")}
+                  "Pick yours to see the workflows we'd start with.", accent="")}
   {rows(slug, [(p["slug"], p["nav"], p["lead"]) for p in PLAYS])}
-  {sec_foot(3, 6, "Talk to us about your business", ref="home-who")}
+  {sec_foot("Talk to us about your business", ref="home-who")}
 </div></section>
 <section class="section tone-lime" id="approach"><div class="wrap">
   {sec_head_split("Our approach · the 4S", "Four stages, one workflow at a time.",
                   "We place each workflow at one of four stages, then pick the step that moves it to the next. "
                   "The 4S check tells you where yours is: eight questions, about two minutes.",
-                  accent="one workflow at a time.")}
+                  accent="")}
   {approach_4s(slug)}
-  {sec_foot(4, 6, "Take the 4S check", href=MATURITY_SLUG + "#check", second=("services/", "Compare the five services →"))}
+  {sec_foot("Take the 4S check", href=MATURITY_SLUG + "#check", second=("services/", "Compare the five services →"))}
 </div></section>
 <section class="section tone-paper"><div class="wrap">
   <div class="split">
-  <div><p class="eyebrow">Security Review</p><h2>Worried about <span class="hl">AI-powered attacks?</span></h2>
+  <div><p class="eyebrow">Security Review</p><h2>Worried about AI-powered attacks?</h2>
   <p class="big">{e(SECURITY["lead"])} A fixed-scope review of your internet-facing systems, email, cloud
   settings and the AI tools your team already uses.</p></div>
   <div class="frame">{art(slug, SECURITY["art"], SECURITY["alt"])}</div>
   </div>
-  {sec_foot(5, 6, "How the security review works", href=SECURITY["slug"])}
+  {sec_foot("How the security review works", href=SECURITY["slug"])}
 </div></section>
 <section class="section tone-lime"><div class="wrap">
   <div class="split">
-  <div><p class="eyebrow">About {BRAND}</p><h2>An AI studio for businesses <span class="hl">without an AI team</span></h2></div>
+  <div><p class="eyebrow">About {BRAND}</p><h2>An AI studio for businesses without an AI team</h2></div>
   <div><p class="big">{BRAND} is an AI studio based in Ontario, Canada, working with small and mid-sized businesses
   across Canada and the US. We teach teams to run their own agents, build agents with them, or build and run them
   for you, always with your people approving the decisions that matter.</p></div>
   </div>
-  {sec_foot(6, 6, "About " + BRAND, href="about/", second=(GUIDES_SLUG, "Read our guides →"))}
+  {sec_foot("About " + BRAND, href="about/", second=(GUIDES_SLUG, "Read our guides →"))}
 </div></section>
 <section class="section"><div class="wrap">{faq_html(FAQ_HOME)}</div></section>
 {cta_band("home-band")}"""
@@ -2997,14 +3035,14 @@ FINDER_JS = """      (function () {
       })();"""
 
 
-def finder(slug, tone="paper"):
+def finder(slug, tone="paper", accent="your team's time?"):
     data = [{"u": rel(slug, s), "n": page_title(s)[0], "l": page_title(s)[1], "k": k} for s, k in FINDER.items()]
     blob = json.dumps(data).replace("</", "<\\/")
     chips = "".join(f'<button type="button" class="chip" data-example>{e(x)}</button>' for x in FINDER_EXAMPLES)
     return f"""<section class="section tone-{tone}" id="finder"><div class="wrap narrow">
   {section_head("Workflow finder", "What's taking your team's time?",
                 "Describe the task in a few words. We'll point you to the closest thing we build. Nothing you type "
-                "leaves your browser.", accent="your team's time?")}
+                "leaves your browser.", accent=accent)}
   <form class="panel finder" role="search" aria-label="Workflow finder">
     <label for="finder-q-{slug.count('/')}" class="tag">The work you'd like off your plate</label>
     <div class="finder-row"><input id="finder-q-{slug.count('/')}" type="text" maxlength="200" autocomplete="off"
