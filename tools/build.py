@@ -1164,7 +1164,7 @@ HOME_CONTROL = [
      "What came in, what the system proposed, who approved or changed it, and when."),
     ("Your data is never used for training", "No training", "No training on your data",
      "Your documents are used to do your work, not to train any AI model."),
-    ("Your data stays private", "Your accounts where possible", "Your accounts, your keys",
+    ("Your data stays private", "Your accounts where possible", "Your accounts where possible",
      "We prefer to build inside accounts you own, and you can switch our access off at any time."),
 ]
 GUIDES_PUBLISHED = "2026-10-31"

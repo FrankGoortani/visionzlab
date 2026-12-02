@@ -108,7 +108,7 @@ How we protect your data →
 
 - No training on your data. Your documents are used to do your work, not to train any AI model.
 
-- Your accounts, your keys. We prefer to build inside accounts you own, and you can switch our access off at any time.
+- Your accounts where possible. We prefer to build inside accounts you own, and you can switch our access off at any time.
 
 See all use cases
 
