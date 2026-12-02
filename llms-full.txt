@@ -98,6 +98,18 @@ An AI agent that reads the documents your team re-keys, and puts the data where 
 
 Concept demo · invented data
 
+### How you stay in control
+
+How we protect your data →
+
+- You approve what matters. You choose which steps wait for someone to say yes, such as sending, paying or deleting.
+
+- Every step is logged. What came in, what the system proposed, who approved or changed it, and when.
+
+- No training on your data. Your documents are used to do your work, not to train any AI model.
+
+- Your accounts, your keys. We prefer to build inside accounts you own, and you can switch our access off at any time.
+
 See all use cases
 
 Start here

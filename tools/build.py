@@ -1153,6 +1153,20 @@ DATA_TRUST = {
          "cloud account in a Canadian region."),
     ],
 }
+
+# Homepage data-and-control strip (added 2026-12-02, 27 Nov critique P2). Each entry points at a DATA_TRUST
+# (section, item) so the strip can't promise more than the security page; the build fails if either is renamed.
+# (section, item, shown title, short text taken from that item)
+HOME_CONTROL = [
+    ("People stay in charge", "Your team approves the decisions that matter", "You approve what matters",
+     "You choose which steps wait for someone to say yes, such as sending, paying or deleting."),
+    ("People stay in charge", "Every step is logged", "Every step is logged",
+     "What came in, what the system proposed, who approved or changed it, and when."),
+    ("Your data is never used for training", "No training", "No training on your data",
+     "Your documents are used to do your work, not to train any AI model."),
+    ("Your data stays private", "Your accounts where possible", "Your accounts, your keys",
+     "We prefer to build inside accounts you own, and you can switch our access off at any time."),
+]
 GUIDES_PUBLISHED = "2026-10-31"
 
 # Evergreen answers to questions owners search for. Each section is (heading, paragraphs, bullets).
@@ -1898,6 +1912,17 @@ def hero_demo(slug, case="use-cases/quote-rfq-intake/"):
 </figure></div>"""
 
 
+def control_strip(slug):
+    """Homepage strip: how data and decisions stay under the client's control, sourced from DATA_TRUST."""
+    items = {(sec, a) for sec, _, lis in DATA_TRUST["sections"] for a, _ in lis}
+    missing = [(sec, a) for sec, a, _, _ in HOME_CONTROL if (sec, a) not in items]
+    assert not missing, f"HOME_CONTROL points at DATA_TRUST items that don't exist: {missing}"
+    lis = "".join(f"<li><strong>{e(t)}.</strong><span>{e(d)}</span></li>" for _, _, t, d in HOME_CONTROL)
+    return (f'<div class="control-strip"><div class="control-head"><h3>How you stay in control</h3>'
+            f'<a class="link" href="{rel(slug, DATA_TRUST_SLUG)}">How we protect your data →</a></div>'
+            f'<ul>{lis}</ul></div>')
+
+
 def approach_4s(slug):
     cards = "".join(
         f'<a class="card pillar" href="{rel(slug, s["link"])}"><span class="pillar-num">0{n}</span>'
@@ -1966,6 +1991,7 @@ def build_home():
                   "Three workflows we build often, shown as concept demos with invented data. In each one the "
                   "assistant prepares the work and a person approves it.", accent="")}
   {proof_bento(slug)}
+  {control_strip(slug)}
   {sec_foot("See all use cases", href="use-cases/")}
 </div></section>
 <section class="section tone-lime"><div class="wrap">
