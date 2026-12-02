@@ -224,7 +224,7 @@ Connect it to the system where the work ends up, and roll it out to the people w
 
 ### Will it keep working?
 
-Give it an owner and a schedule: regular checks, fixes and updates, with people approving what matters.
+Give it an owner and a schedule: regular checks, fixes and updates, with people approving what matters. If the owner is on your team, they learn by doing: watch us build one, build the next with us, run the one after that.
 
 →
 
@@ -520,7 +520,7 @@ S4 Will it keep working?
 
 You're here if: It's in daily use and connected. What's missing is an owner: someone who fixes and updates it when things change, checks what it produces, and keeps clear rules on what it may do alone.
 
-What helps next: Give it an owner and a schedule: regular checks, fixes and updates, with people approving what matters.
+What helps next: Give it an owner and a schedule: regular checks, fixes and updates, with people approving what matters. If the owner is on your team, they learn by doing: watch us build one, build the next with us, run the one after that.
 
 See AI Employee →
 
@@ -617,6 +617,16 @@ Need more? See Agent Setup →
 - Workshop A half-day or full-day session where your team builds, with us beside them.
 
 - Coach Short check-ins while your team rolls agents out to real work.
+
+## How your team takes over
+
+The person on your team who knows the work learns by doing.
+
+- Watch us build one We build the first workflow with that person beside us, so nothing is a black box.
+
+- Build the next one with us They shape the second one with us, and we check it before it goes live.
+
+- Run the one after that yourselves Your team spots the next workflow, sets it up and keeps it running.
 
 ## Questions
 
@@ -715,6 +725,16 @@ Need more? See AI Development →
 - Set up together We configure it with your team in the room, so nothing is a black box.
 
 - Hand over You run it. We stay on call for a short window to tune it.
+
+## How your team takes over
+
+The person on your team who knows the work learns by doing.
+
+- Watch us build one We build the first workflow with that person beside us, so nothing is a black box.
+
+- Build the next one with us They shape the second one with us, and we check it before it goes live.
+
+- Run the one after that yourselves Your team spots the next workflow, sets it up and keeps it running.
 
 ## Questions
 

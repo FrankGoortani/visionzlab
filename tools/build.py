@@ -127,9 +127,20 @@ PRICING_SUMMARY = ("The first discovery session is free. The Discovery Sprint is
                    "Builds are fixed-price for a fixed scope; managed AI employees and AI teams are monthly. "
                    "We don't publish rates: we quote a defined first step after the discovery session.")
 
+# How a client's own person grows into running their agents (Frank, 2026-12-02: "Apprenticeship line"). Our own
+# watch-one, build-one, run-one shape; deliberately not a named multi-verb framework. Shown on tiers with
+# "apprentice": True and in the 4S Sustain stage.
+APPRENTICE_LEAD = "The person on your team who knows the work learns by doing."
+APPRENTICE = [
+    ("Watch us build one", "We build the first workflow with that person beside us, so nothing is a black box."),
+    ("Build the next one with us", "They shape the second one with us, and we check it before it goes live."),
+    ("Run the one after that yourselves", "Your team spots the next workflow, sets it up and keeps it running."),
+]
+
 TIERS = [
     {
         "slug": "services/ai-training/", "priced": "Quoted for the agreed sessions before work starts.", "art": "teach",
+        "apprentice": True,
         "tier": "Teach",
         "nav": "AI Training",
         "title": "AI Agent Training for Small Businesses",
@@ -159,6 +170,7 @@ TIERS = [
     },
     {
         "slug": "services/ai-agent-setup/", "priced": "Quoted for the agreed scope before work starts.", "art": "setup",
+        "apprentice": True,
         "tier": "Guided setup",
         "nav": "Agent Setup",
         "title": "AI Agent Setup Service",
@@ -908,7 +920,9 @@ STAGES = [
         "code": "S4", "name": "Sustain", "question": "Will it keep working?",
         "here": "It's in daily use and connected. What's missing is an owner: someone who fixes and updates it when "
                 "things change, checks what it produces, and keeps clear rules on what it may do alone.",
-        "next": "Give it an owner and a schedule: regular checks, fixes and updates, with people approving what matters.",
+        "next": "Give it an owner and a schedule: regular checks, fixes and updates, with people approving what matters. "
+                "If the owner is on your team, they learn by doing: watch us build one, build the next with us, run the "
+                "one after that.",
         "link": "services/ai-employee/",
         "checks": ["Someone is responsible for fixing it, updating it and checking what it produces.",
                    "It's written down what it may do on its own, what needs a person's approval, and what "
@@ -2194,13 +2208,17 @@ def build_tier(i):
         lis = "".join(f"<li>{e(x)}</li>" for x in t["trust"])
         trust = (f'<h2>Your data</h2><ul class="ticks">{lis}</ul><p><a class="link" '
                  f'href="{rel(slug, DATA_TRUST_SLUG)}">How we protect your data →</a></p>')
+    grow = ""
+    if t.get("apprentice"):
+        lis = "".join(f'<li><strong>{e(a)}</strong><span>{e(b)}</span></li>' for a, b in APPRENTICE)
+        grow = f'<h2>How your team takes over</h2><p>{e(APPRENTICE_LEAD)}</p><ol class="steps">{lis}</ol>'
     ref = slug.split("/")[1]
     main = f"""
 {hero(t["title"], t["lead"], ref, f'Service 0{i + 1} · {t["tier"]}', slug=slug, img=t["art"],
       alt=f'Isometric illustration for {t["nav"]}')}
 <section class="section tone-lime"><div class="wrap split">
   <div class="panel"><h2>Who it's for</h2><p class="big">{e(t["for"])}</p><h2>What you get</h2><ul class="ticks">{get}</ul><h2>How it's priced</h2><p class="big">{e(t["priced"])}</p>{trust}{nxt}</div>
-  <div class="panel"><h2>How it works</h2><ol class="steps">{how}</ol></div>
+  <div class="panel"><h2>How it works</h2><ol class="steps">{how}</ol>{grow}</div>
 </div></section>
 <section class="section"><div class="wrap">{faq_html(t["faq"])}</div></section>
 <section class="section tone-lime"><div class="wrap">{section_head("All services", "Five ways to work with us", accent="work with us")}{ladder(slug, highlight=slug)}</div></section>
