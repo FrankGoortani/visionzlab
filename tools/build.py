@@ -1069,8 +1069,8 @@ DATA_TRUST_SLUG = "security-and-privacy/"
 DATA_TRUST = {
     "title": "How We Protect Your Data in AI Systems",
     "h1": "How we protect your data",
-    "description": ("Approved AI models only, your data never used for training, nothing public, a person approves "
-                    "every step. How VisionzLab keeps client data safe."),
+    "description": ("Approved AI models only, your data never used for training, nothing public, your team approves "
+                    "what matters. How VisionzLab keeps client data safe."),
     "lead": ("When you let an AI system work on your documents, the first question is the right one: where does my "
              "data go, and who can see it? Here is our answer for every system we build."),
     "sections": [
