@@ -1971,6 +1971,111 @@ def rows(slug, items):
 # --------------------------------------------------------------------------
 
 
+# Homepage film (added 2026-12-03): click to play, nothing loads until then (preload="none"). Captions are burned
+# into the video, and the transcript sits under the player. The end card is an HTML overlay with a real link,
+# shown on "ended", because a button drawn into the video can't be clicked. umami gets film_play and
+# film_progress (25/50/75/100); bookings carry ref home-film / home-film-end.
+FILM = {
+    "src": "public/film/what-we-do.mp4",
+    "poster": "public/film/what-we-do-poster.jpg",
+    "length": "1:20",
+    "iso": "PT1M20S",
+    "uploaded": "2026-12-03",
+    "name": "What VisionzLab does, in 80 seconds",
+    "description": ("One quote request, start to finish: the assistant drafts, a person approves, and a project "
+                    "starts with one workflow and a free discovery call."),
+    "transcript": [
+        "Every day, your team retypes the same quotes, orders and renewals. Sound familiar? It's slow, it's "
+        "draining, and it's not what you hired great people to do.",
+        "Here's the good news. We build AI that takes that work off their plate, for businesses without an AI "
+        "team.",
+        "Picture a quote request landing in your inbox. The assistant reads the email, matches each line to your "
+        "catalogue, and drafts the quote for you. Not sure about something? It doesn't guess: it sets it aside "
+        "for a person. Your team approves what matters, and every step is logged. You stay in control.",
+        "And here's the best part. You don't start with a big project. You start with one workflow. A free "
+        "discovery call picks it. Then, in two to four weeks, a Discovery Sprint gives you a working prototype "
+        "and a clear go or no-go, before you commit to anything bigger. No big bet, no guesswork.",
+        "If it's a go, we build it into your systems, and your team takes over. Watch us build one. Build the "
+        "next with us. Run the one after that.",
+        "Your data stays private. It runs in your accounts where possible, and it's never used for training.",
+        "So let's find it together. Book your free discovery call today, and we'll find the one workflow worth "
+        "starting with.",
+    ],
+}
+
+
+def film_ld():
+    return {"@type": "VideoObject", "name": FILM["name"], "description": FILM["description"],
+            "thumbnailUrl": f'{SITE}/{FILM["poster"]}', "contentUrl": f'{SITE}/{FILM["src"]}',
+            "uploadDate": FILM["uploaded"], "duration": FILM["iso"], "inLanguage": "en",
+            "transcript": " ".join(FILM["transcript"])}
+
+
+FILM_JS = """      (function () {
+        var box = document.querySelector('[data-film]');
+        if (!box) return;
+        var v = box.querySelector('video'), play = box.querySelector('.film-play');
+        var end = box.querySelector('.film-end'), again = box.querySelector('.film-again');
+        var sent = {};
+        function track(name, data) {
+          if (window.umami && typeof window.umami.track === 'function') {
+            try { window.umami.track(name, data || {}); } catch (_) {}
+          }
+        }
+        function start() {
+          end.hidden = true; play.hidden = true; v.controls = true;
+          var p = v.play(); if (p && p.catch) p.catch(function () {});
+        }
+        play.addEventListener('click', function () {
+          if (!sent.play) { sent.play = 1; track('film_play', { location: 'home' }); }
+          start();
+        });
+        again.addEventListener('click', function () { v.currentTime = 0; start(); });
+        v.addEventListener('timeupdate', function () {
+          if (!v.duration) return;
+          [25, 50, 75].forEach(function (q) {
+            if (!sent[q] && v.currentTime / v.duration >= q / 100) {
+              sent[q] = 1; track('film_progress', { percent: String(q) });
+            }
+          });
+        });
+        v.addEventListener('ended', function () {
+          if (!sent[100]) { sent[100] = 1; track('film_progress', { percent: '100' }); }
+          if (document.fullscreenElement && document.exitFullscreen) document.exitFullscreen().catch(function () {});
+          if (v.webkitDisplayingFullscreen && v.webkitExitFullscreen) v.webkitExitFullscreen();
+          v.controls = false; end.hidden = false;
+          var link = end.querySelector('a'); if (link) link.focus({ preventScroll: true });
+        });
+      })();"""
+
+
+def film(slug):
+    paras = "".join(f"<p>{e(p)}</p>" for p in FILM["transcript"])
+    return f"""<section class="section tone-paper" id="film"><div class="wrap">
+  {sec_head_split("Watch · " + FILM["length"], "What we do, in 80 seconds.",
+                  "One quote request, start to finish: what the assistant drafts, what it hands to a person, and "
+                  "how a project starts with one workflow.", accent="in 80 seconds.")}
+  <div class="film" data-film>
+    <video src="{rel(slug, FILM["src"])}" poster="{rel(slug, FILM["poster"])}" preload="none" playsinline
+      width="1920" height="1080" aria-label="{e(FILM["name"])}"></video>
+    <button class="film-play" type="button" aria-label="Play the film, {FILM["length"]}">
+      <span class="film-tri" aria-hidden="true"></span><span>What we do · {FILM["length"]}</span></button>
+    <div class="film-end" hidden>
+      <p class="film-end-h">Find the one workflow <span class="hl">worth starting with.</span></p>
+      {contact("home-film-end")}
+      <button class="film-again link" type="button">Watch again</button>
+    </div>
+  </div>
+  <div class="film-foot">
+    {contact("home-film")}
+    <details class="film-text"><summary>Read the transcript</summary>{paras}</details>
+  </div>
+</div></section>
+<script>
+{FILM_JS}
+</script>"""
+
+
 def build_home():
     slug = ""
     main = f"""
@@ -1984,6 +2089,7 @@ def build_home():
              ("Free", "first discovery session")])}
 {clients()}
 </div>
+{film(slug)}
 {finder(slug, accent="")}
 
 <section class="section tone-paper" id="proof"><div class="wrap">
@@ -2039,7 +2145,7 @@ def build_home():
 <section class="section"><div class="wrap">{faq_html(FAQ_HOME)}</div></section>
 {cta_band("home-band")}"""
     return page(slug, "AI Agents & Automation for Small Businesses",
-                ORG["description"], main, ld=[faq_ld(FAQ_HOME)], ref="home")
+                ORG["description"], main, ld=[faq_ld(FAQ_HOME), film_ld()], ref="home")
 
 
 def build_services():
