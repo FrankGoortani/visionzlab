@@ -74,7 +74,7 @@ Your data stays private. It runs in your accounts where possible, and it's never
 
 So let's find it together. Book your free discovery call today, and we'll find the one workflow worth starting with.
 
-Captions are burned in. The narration is AI-generated (ElevenLabs); the visuals were built in code with HyperFrames. The quote example uses invented data.
+Captions are burned in. The narration, music and illustrations are AI-generated; the animation was built in code. The quote example uses invented data.
 
 Workflow finder
 
