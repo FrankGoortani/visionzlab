@@ -2070,6 +2070,7 @@ def film(slug):
     {contact("home-film")}
     <details class="film-text"><summary>Read the transcript</summary>{paras}</details>
   </div>
+  <p class="film-note small muted">Captions are burned in. The narration is AI-generated (ElevenLabs); the visuals were built in code with HyperFrames. The quote example uses invented data.</p>
 </div></section>
 <script>
 {FILM_JS}

@@ -516,6 +516,7 @@ a.tile:hover { transform: translate(-4px, -4px); box-shadow: 6px 6px 0 var(--ink
   border: 0; border-bottom: 2.5px solid var(--lime); }
 .film-foot { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 16px 28px; margin-top: 22px; }
 .film-text { flex: 1 1 320px; max-width: 760px; }
+.film-note { margin: 14px 0 0; max-width: 760px; }
 .film-text summary { cursor: pointer; font-weight: 700; padding: 15px 0; }
 .film-text p { margin: 0 0 .8em; }
 @media (max-width: 560px) {
