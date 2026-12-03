@@ -667,6 +667,7 @@ MAP = {
     "re-commission-statement": _m(["finance"], ["draft", "match"], ["statements", "invoices"]),
     "re-agent-onboarding": _m(["people", "leadership"], ["check", "report", "schedule"], ["applications", "report-packs"]),
     "re-front-desk": _m(["service"], ["triage", "schedule"], ["shared-inbox"]),
+    "re-agent-request-desk": _m(["operations", "service"], ["triage", "check", "answer"], ["shared-inbox", "policies"]),
     "re-pm-report-rollup": _m(["leadership"], ["report", "check"], ["report-packs"]),
     # retail
     "retail-vendor-onboarding": _m(["purchasing"], ["extract", "check"], ["product-data"]),
