@@ -1051,7 +1051,10 @@ FAQ_EXPERIENCE = [
 
 # Retired URLs. GitHub Pages has no server redirects, so each old path gets a noindex page that points search
 # engines at the new canonical and forwards visitors. Kept out of the sitemap and llms.txt.
-REDIRECTS = {"team/asal-matinsadeghy/": ASAL["slug"]}
+# asal/ is the short address on Asal's printed and lock-screen QR (https://visionzlab.com/asal?src=qr); the redirect keeps
+# the query. Her card itself is imported by tools/import_asal_card.py, not generated here.
+ASAL_CARD_SLUG = ASAL["slug"] + "card/"
+REDIRECTS = {"team/asal-matinsadeghy/": ASAL["slug"], "asal/": ASAL_CARD_SLUG}
 
 # --------------------------------------------------------------------------
 # Resources: guides, free tools, privacy (added 2026-10-31)
@@ -3707,6 +3710,9 @@ def main():
         path = ROOT / slug / "index.html"
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(body)
+    card = (ROOT / ASAL_CARD_SLUG / "index.html").read_text()
+    if '<meta name="robots" content="noindex' not in card:
+        raise SystemExit(f"{ASAL_CARD_SLUG}index.html must be noindex: re-run tools/import_asal_card.py")
     for old, new in REDIRECTS.items():
         path = ROOT / old / "index.html"
         path.parent.mkdir(parents=True, exist_ok=True)

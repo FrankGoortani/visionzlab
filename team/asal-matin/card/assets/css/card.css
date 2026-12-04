@@ -1,0 +1,82 @@
+/* Asal Matin · digital card. VisionzLab house style: Inter, ink, lime, paper. Mobile first. */
+:root{
+  --ink:#16052d;--ink-2:#241046;--ink-3:#3a2463;
+  --lime:#e1ff3f;--paper:#fafaf7;--white:#fff;
+  --text:#16052d;--muted:#5b5270;--line:#e7e4ee;
+  --font:Inter,-apple-system,'Helvetica Neue',Arial,sans-serif;
+  --r:20px;--r-sm:14px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--text);font-family:var(--font);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;font-feature-settings:"ss01","cv11"}
+a{color:inherit}
+img{max-width:100%}
+.wrap{max-width:480px;margin:0 auto;padding:0 20px}
+.ic{width:20px;height:20px;flex:none}
+a:focus-visible{outline:3px solid var(--lime);outline-offset:3px;border-radius:8px}
+main a:focus-visible{outline-color:var(--ink)}
+
+/* ── hero ─────────────────────────────── */
+.hero{position:relative;overflow:hidden;background:var(--ink);color:var(--white);padding:18px 0 30px;border-radius:0 0 28px 28px}
+.hero::before{content:"";position:absolute;inset:-40% -30% auto auto;width:520px;height:520px;background:radial-gradient(closest-side,rgba(225,255,63,.16),rgba(225,255,63,0));pointer-events:none}
+.hero .wrap{position:relative}
+.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:26px}
+.brand{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:17px;letter-spacing:-.01em;text-decoration:none;min-height:44px}
+.mark{width:26px;height:26px;flex:none}
+.pron{font-size:12px;font-weight:600;letter-spacing:.04em;color:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:4px 10px}
+.who{display:flex;align-items:center;gap:18px;margin-bottom:18px}
+.photo{width:104px;height:104px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 3px var(--ink),0 0 0 5px var(--lime)}
+.hero h1{margin:0;font-size:34px;line-height:1.05;font-weight:800;letter-spacing:-.035em}
+.role{margin:8px 0 0;font-size:15px;line-height:1.35;font-weight:600;color:var(--lime)}
+.role span{display:block;margin-top:2px;color:rgba(255,255,255,.78);font-weight:500}
+.line{margin:0 0 22px;font-size:17px;line-height:1.5;color:rgba(255,255,255,.9);letter-spacing:-.01em}
+.save{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;border-radius:999px;background:var(--lime);color:var(--ink);font-weight:700;font-size:17px;text-decoration:none;letter-spacing:-.01em;box-shadow:0 10px 30px -12px rgba(225,255,63,.55);transition:transform .15s ease}
+.save:active{transform:scale(.98)}
+.save .ic{width:22px;height:22px}
+.acts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0 0}
+.acts a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:72px;border-radius:var(--r-sm);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);text-decoration:none;font-size:13px;font-weight:600;transition:background .15s ease}
+.acts a:hover{background:rgba(255,255,255,.13)}
+.acts .ic{width:22px;height:22px;color:var(--lime)}
+.num{display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:0 10px;margin:14px 0 0;font-size:14px;color:rgba(255,255,255,.65)}
+.num a{color:rgba(255,255,255,.85);text-decoration:none;display:inline-block;padding:10px 2px}
+
+/* ── sections ─────────────────────────── */
+.block{padding:36px 0 0}
+.eyebrow{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.block h2{margin:0 0 12px;font-size:28px;line-height:1.12;font-weight:800;letter-spacing:-.03em}
+.hl{background:linear-gradient(transparent 58%,var(--lime) 58%);padding:0 2px}
+.lead{margin:0 0 16px;font-size:16px;color:#3b3352}
+.ticks{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:10px}
+.ticks li{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.45}
+.ticks .ic{width:20px;height:20px;padding:3px;border-radius:50%;background:var(--ink);color:var(--lime);stroke-width:3;margin-top:1px}
+.cta{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;border-radius:999px;background:var(--ink);color:var(--white);font-weight:700;font-size:16px;text-decoration:none}
+.cta .ic{color:var(--lime)}
+.cta:hover{background:var(--ink-2)}
+
+.panel{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:24px 20px;box-shadow:0 1px 2px rgba(22,5,45,.04),0 12px 32px -18px rgba(22,5,45,.18)}
+.panel h2{font-size:22px;margin-bottom:8px}
+.panel p{margin:0 0 10px;font-size:15px;color:#3b3352}
+.panel .small{font-size:13px;color:var(--muted);margin-bottom:16px}
+.hs-form-frame{min-height:40px}
+.picktime{margin:18px 0 4px;padding:18px;border-radius:var(--r-sm);background:var(--paper)}
+.picktime h3{margin:0 0 12px;font-size:18px;letter-spacing:-.02em}
+.alt{margin:14px 0 0!important;padding-top:14px;border-top:1px solid var(--line);font-size:14px!important;text-align:center}
+.alt a,#hs-form-fallback a,noscript a{color:var(--ink);font-weight:600}
+
+.links .wrap{display:grid;gap:10px}
+.links a{display:flex;align-items:center;gap:14px;min-height:64px;padding:12px 16px;border-radius:var(--r-sm);background:var(--white);border:1px solid var(--line);text-decoration:none;transition:border-color .15s ease}
+.links a:hover{border-color:var(--ink)}
+.links a > .ic:first-child{width:38px;height:38px;padding:9px;border-radius:12px;background:var(--ink);color:var(--lime)}
+.links span{flex:1;display:flex;flex-direction:column;line-height:1.3}
+.links b{font-size:16px;font-weight:700;letter-spacing:-.01em}
+.links small{font-size:13px;color:var(--muted)}
+.links .go{color:var(--muted)}
+
+/* ── footer ───────────────────────────── */
+.foot{margin-top:40px;background:var(--ink);color:rgba(255,255,255,.8);text-align:center;padding:30px 0 calc(34px + env(safe-area-inset-bottom));font-size:14px}
+.foot .mark{width:30px;height:30px;margin-bottom:8px}
+.foot p{margin:0 0 6px}
+.honey{color:var(--lime);font-size:13px}
+
+@media (min-width:560px){.hero h1{font-size:40px}.photo{width:120px;height:120px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
