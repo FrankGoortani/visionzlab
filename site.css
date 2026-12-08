@@ -145,13 +145,15 @@ p { margin: 0 0 1em; }
 
 /* Cards */
 .cards { display: grid; gap: 20px; }
-/* Both grids fill the row with fewer cards. 3, 6 or 9 use-case cards go three across (no 4-4-1). */
+/* Both grids fill the row with fewer cards. Use-case cards go three across when four would leave a gap that three
+   doesn't (3, 6, 9) or one card alone on the last row (5, 17). A single finder result keeps a card's width. */
 .cards-tiers { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
 .cards-uc { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
 @media (min-width: 861px) {
-  .cards-uc:has(> :last-child:nth-child(3n):not(:nth-child(4n))) {
+  .cards-uc:has(> :last-child:is(:nth-child(4n + 5), :nth-child(3n):not(:nth-child(4n)))) {
     grid-template-columns: repeat(3, 1fr); }
 }
+.cards-uc > :only-child { max-width: 380px; }
 .card {
   position: relative; display: flex; flex-direction: column; text-decoration: none;
   background: var(--white); border: var(--stroke); padding: 22px; min-height: 100%;
