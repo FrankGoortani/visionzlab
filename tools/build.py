@@ -123,9 +123,9 @@ e = html.escape
 # Content
 # --------------------------------------------------------------------------
 
-PRICING_SUMMARY = ("The first discovery session is free. The Discovery Sprint is a fixed fee agreed before it starts. "
+PRICING_SUMMARY = ("The first discovery call is free. The Discovery Sprint is a fixed fee agreed before it starts. "
                    "Builds are fixed-price for a fixed scope; managed AI employees and AI teams are monthly. "
-                   "We don't publish rates: we quote a defined first step after the discovery session.")
+                   "We don't publish rates: we quote a defined first step after the discovery call.")
 
 # How a client's own person grows into running their agents (Frank, 2026-12-02: "Apprenticeship line"). Our own
 # watch-one, build-one, run-one shape; deliberately not a named multi-verb framework. Shown on tiers with
@@ -945,7 +945,9 @@ FAQ_SPRINT = [
      "and a go/no-go recommendation with the reasons."),
     ("What does the sprint cost?", "It's a fixed fee agreed before we start, based on the size of the workflow."),
     ("What if the answer is no-go?", "Then you've spent a few weeks, not a budget, finding out — and you keep the findings."),
-    ("Is there a free option?", "Yes. The first conversation is a free discovery session, with a short memo afterwards."),
+    ("Is there a free option?", "Yes. The first call is free, and so is the memo afterwards: up to one page "
+     "on the workflow we'd start with, and why. Solution design, the prototype, costing and the build plan are part "
+     "of the paid Discovery Sprint."),
 ]
 
 # The 4S check. Mirrors foundation/VISIONZLAB_4S_MATURITY_2026-10-14.md in the asal repo: change a stage or a
@@ -2256,7 +2258,7 @@ def build_services():
 </div></section>
 <section class="section tone-lime"><div class="wrap split">
   <div>{section_head("Pricing", "How pricing works", intro=PRICING_SUMMARY, accent="pricing")}</div>
-  <div class="panel"><ul class="ticks"><li><strong>Discovery session:</strong> free, with a short memo afterwards</li>
+  <div class="panel"><ul class="ticks"><li><strong>Discovery call:</strong> free, with a memo of up to one page on where to start, and why</li>
   <li><strong>Discovery Sprint:</strong> a fixed fee agreed before it starts</li>{"".join(
       f'<li><strong>{e(t["nav"])}:</strong> {e(t["priced"][0].lower() + t["priced"][1:].rstrip("."))}</li>' for t in TIERS + [SECURITY])}</ul></div>
 </div></section>
@@ -2881,8 +2883,8 @@ def build_sprint():
     slug = "discovery-sprint/"
     desc = ("A short, paid AI discovery sprint on one workflow: a working prototype, a costed build plan "
             "and a clear go/no-go in 2–4 weeks.")
-    steps = [("Free discovery call", "A 60–90 minute conversation about your work, followed by a short memo "
-              "with what we'd look at first."),
+    steps = [("Free discovery call", "A 60–90 minute conversation about your work, then a memo of up to one "
+              "page on the workflow we'd start with, and why. Both are free."),
              ("Sprint kickoff", "We agree one workflow, the success measure, and access to what we need."),
              ("Prototype", "We build a working prototype on your real process."),
              ("Plan and decision", "You get a costed build plan and our honest go/no-go recommendation.")]

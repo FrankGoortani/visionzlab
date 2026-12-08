@@ -6,7 +6,7 @@ VisionzLab (also written Visionz Lab, VisionZ Lab) is based in Ontario, Canada, 
 
 Who we serve: Businesses from owner-run firms up to about 1,000 people, usually without an in-house AI team, across Canada and the United States. We're based in Ontario and work online or on site.
 
-Pricing: The first discovery session is free. The Discovery Sprint is a fixed fee agreed before it starts. Builds are fixed-price for a fixed scope; managed AI employees and AI teams are monthly. We don't publish rates: we quote a defined first step after the discovery session.
+Pricing: The first discovery call is free. The Discovery Sprint is a fixed fee agreed before it starts. Builds are fixed-price for a fixed scope; managed AI employees and AI teams are monthly. We don't publish rates: we quote a defined first step after the discovery call.
 
 This file holds the full text of every page on https://visionzlab.com. The index is https://visionzlab.com/llms.txt.
 
@@ -346,9 +346,9 @@ Pricing
 
 ## How pricing works
 
-The first discovery session is free. The Discovery Sprint is a fixed fee agreed before it starts. Builds are fixed-price for a fixed scope; managed AI employees and AI teams are monthly. We don't publish rates: we quote a defined first step after the discovery session.
+The first discovery call is free. The Discovery Sprint is a fixed fee agreed before it starts. Builds are fixed-price for a fixed scope; managed AI employees and AI teams are monthly. We don't publish rates: we quote a defined first step after the discovery call.
 
-- Discovery session: free, with a short memo afterwards
+- Discovery call: free, with a memo of up to one page on where to start, and why
 
 - Discovery Sprint: a fixed fee agreed before it starts
 
@@ -402,7 +402,7 @@ Book a free discovery call Not sure? Take the 4S check
 
 ## How it works
 
-- Free discovery call A 60–90 minute conversation about your work, followed by a short memo with what we'd look at first.
+- Free discovery call A 60–90 minute conversation about your work, then a memo of up to one page on the workflow we'd start with, and why. Both are free.
 
 - Sprint kickoff We agree one workflow, the success measure, and access to what we need.
 
@@ -426,7 +426,7 @@ Then you've spent a few weeks, not a budget, finding out — and you keep the fi
 
 Q: Is there a free option?
 
-Yes. The first conversation is a free discovery session, with a short memo afterwards.
+Yes. The first call is free, and so is the memo afterwards: up to one page on the workflow we'd start with, and why. Solution design, the prototype, costing and the build plan are part of the paid Discovery Sprint.
 
 After the sprint
 
