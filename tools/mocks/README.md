@@ -11,7 +11,8 @@ is generated. Prospects can click through on their own or on a call.
 - **Indexed use-case pages:** every case also gets a VisionzLab page at `use-cases/<slug>/`, plus browse hubs by
   industry, business area, skill and type of work. `tools/build.py` (the site builder) generates them from the
   generic fields only (title, tagline, flow, process steps, send-back reasons, outputs, `next`) and fails the build
-  if a case's company or person names reach them. Facets live in `taxonomy.py`.
+  if a case's company or person names reach them, or if those fields quote the demo's figures (an amount, a date, a
+  count). Write the rule ("within your tolerance"), not the number. Facets live in `taxonomy.py`.
 - **White-label:** the shell is "Acme" + "Assistant". No VisionzLab name, no tracker, no external request.
   The build fails if any of these appear.
 

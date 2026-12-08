@@ -1139,7 +1139,7 @@ CASES = [
          stages=[
              upload("Add this month's bordereaux", "Each administrator's file plus the insurer's required schema."),
              process([("Reading each layout", "Column names, date formats, number formats"),
-                      ("Mapping to schema v3", "Every column to a required field"),
+                      ("Mapping to the insurer's schema", "Every column to a required field"),
                       ("Checking every row", "Missing values, dates, duplicates, tax"),
                       ("Building the checked bordereau", "One file in the insurer's format")],
                      log=[("Ridgeway dates read as day/month", "y", 0), ("P-2202 duplicates P-2201", "y", 2), ("8 rows mapped", "g", 1)]),

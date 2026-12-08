@@ -9,7 +9,7 @@ CASES = [
     # ---------------------------------------------------------------------------------------------
     case("dist-price-update", "Supplier price update",
          "A supplier sends next year's price file. The assistant compares every line with current costs, applies your "
-         "margin target per category, flags cost moves over 8%, and builds the upload file in your ERP's import layout. "
+         "margin target per category, flags cost moves over your limit, and builds the upload file in your ERP's import layout. "
          "The pricing manager approves it.",
          ("A supplier price file", "Compares costs, applies margin targets, flags big moves, builds the import file",
           "Approves the new prices", "A staged import file and an exceptions list"),
@@ -49,10 +49,10 @@ CASES = [
          ],
          stages=[
              upload("Price file and rules", "The supplier's email and file, plus your margin rules and the import layout."),
-             process([("Reading the price file", "412 lines, units of measure"),
+             process([("Reading the price file", "Every line, with units of measure"),
                       ("Matching to your items", "Item codes and current costs"),
                       ("Applying margin targets", "By category, rounded to the cent"),
-                      ("Flagging big moves", "Over 8%, discontinued, new, unit changes"),
+                      ("Flagging big moves", "Over your limit, discontinued, new, unit changes"),
                       ("Building the import file", "In the ERP's import layout")],
                      log=[("412 lines matched to items, 5 new codes", "g", 1), ("29 lines over the 8% rule", "y", 3),
                           ("HS-075: unit changed to 50 ft coil", "y", 3), ("Import file built: 405 rows", "g", 4)]),

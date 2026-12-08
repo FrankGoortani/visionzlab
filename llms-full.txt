@@ -2938,6 +2938,176 @@ Book a free discovery call
 
 ---
 
+# AI Document Chasing for Accounting Firms
+
+URL: https://visionzlab.com/use-cases/acct-year-end-chase/
+
+For accounting and bookkeeping firms
+
+# AI Document Chasing for Accounting Firms
+
+See what each client still owes you for year end, with a reminder drafted for your staff to read and send.
+
+Book a free discovery call Open the walkthrough
+
+Missing-documents checklist Concept example · invented data
+
+Sample client · personal return · 3 of 6 received
+
+On last year's file This year
+
+T4 slip Received
+
+T5 slip Received
+
+RRSP receipt, March to December Received
+
+RRSP receipt, first 60 days Not issued yet
+
+Donation receipt Missing
+
+T5008 slip May not apply
+
+For a person: Last year had one investment sale. Ask whether there was one this year.
+
+The short answer
+
+## How can an accounting firm chase clients for missing year-end documents with AI?
+
+An agent compares what each client has sent this year with last year's file, lists what's still missing and drafts a reminder that names those items. A staff member reads, edits and sends every reminder, and tax questions go to the accountant.
+
+The reminder
+
+## Drafted for you, sent by your staff
+
+Invented example. The wording, the timing and the number of reminders are yours to set.
+
+Friendly
+
+### First reminder
+
+Hi, Thanks for the documents you've sent so far. Compared with last year, we're still waiting on: - your donation receipt - a T5008, only if you sold investments this year - your first-60-days RRSP receipt, when it arrives You can upload them to the portal.
+
+Firmer
+
+### Second reminder
+
+Hi, A quick reminder: we still need your donation receipt and, if it applies, a T5008. Could you upload them this week so we can keep your return on schedule? If something doesn't apply, just tell us.
+
+Your staff
+
+### What stays with your people
+
+- Read and edit each reminder, then send it or hold it
+
+- Decide who gets a phone call instead
+
+- Take a client off the list when the document is already in
+
+- Pass every tax question to the client's accountant
+
+## What the agent does
+
+- Reads your client list and last year's files
+
+- Compares them with what has arrived this year, item by item
+
+- Marks what's missing, what isn't issued yet and what may not apply
+
+- Drafts a first and a second reminder in your firm's wording
+
+- Puts each reminder on a calendar that works back from your target date
+
+How we handle your data →
+
+Concept walkthrough
+
+## Click through it yourself
+
+A clickable walkthrough of this workflow with invented data and pre-written results. Nothing in it is connected to a real system, no AI runs, and nothing you add is uploaded.
+
+Open the walkthrough
+
+## Questions
+
+Q: Does it email our clients on its own?
+
+No. Each reminder is a draft in a staff member's task list. Someone at your firm reads it and sends it.
+
+Q: What if a client's situation changed since last year?
+
+Last year's file is the starting point, so something new this year won't be on the list. When a client mentions a change, such as a property sale, the agent flags it and the accountant decides what to ask for.
+
+Q: Will it work with our practice management software?
+
+Usually, if it can export your client list or has an API or an import. We check your own setup on the discovery call.
+
+Q: Does it work for US firms?
+
+Yes. The example uses Canadian slips. The checklist comes from your own files, so a US firm would see W-2s and 1099s instead.
+
+Q: Who can see our clients' documents?
+
+The agent gets only the accounts and permissions you give it. We agree what data is used, and who can see it, before any work starts.
+
+Browse
+
+## Related use cases
+
+Industry Accounting and bookkeeping firms
+
+Business area Finance and accounting Customer service
+
+What the AI does Checking against your rules Drafting replies and documents Scheduling and reminders
+
+Type of work Renewals and follow-up
+
+Core workflows
+
+### Renewals and follow-up
+
+The assistant reads the book of business, builds the renewal calendar and drafts the outreach, including what each client needs to gather.…
+
+→ Accounting and bookkeeping firms
+
+### Client document intake
+
+Clients upload slips, statements, combined PDFs and phone photos to the portal. The assistant splits, reads, names and files each one by…
+
+→ Accounting and bookkeeping firms
+
+### Trial balance first look
+
+The trial balance, GL detail and journal entry listing come in from the client. The assistant applies your firm's rules: movements above…
+
+→ Insurance and mortgage brokerage
+
+### Mortgage file document chase
+
+Clients send pay stubs, letters and statements by email and upload. The assistant checks each one against the lender's conditions, lists…
+
+→ Insurance and mortgage brokerage
+
+### Mortgage renewal pipeline
+
+From the book of maturity dates, the assistant builds a 120/90/60-day renewal calendar, checks consent before any email and drafts…
+
+→ Accounting and bookkeeping firms
+
+### Flexible client reporting
+
+A client asks for their monthly pack in their own layout. The assistant maps the client's ledger to that layout, builds each section…
+
+→
+
+## Not sure where to start?
+
+Book a free discovery call. We'll look at your work together and tell you plainly where AI would help — and where it wouldn't.
+
+Book a free discovery call
+
+---
+
 # AI Quote & Order Automation for Distributors
 
 URL: https://visionzlab.com/for/distributors-manufacturers/
@@ -3364,6 +3534,12 @@ Use cases
 
 Use case
 
+### Year-End Document Chase
+
+See what each client still owes you for year end, with a reminder drafted for your staff to read and send.
+
+→ Use case
+
 ### Document Intake
 
 An AI agent that reads the documents your team re-keys, and puts the data where it belongs.
@@ -3415,12 +3591,6 @@ A client asks for their monthly pack in their own layout. The assistant maps the
 ### Receipts to bank reconciliation
 
 A client's receipts and bank statement come in. The assistant matches receipts to bank lines, suggests categories from your rules, and…
-
-→ Accounting and bookkeeping firms
-
-### Year-end and tax-season document chase
-
-Before tax season, the assistant compares each client's file with last year's, builds a missing-documents list per client and stages…
 
 →
 

@@ -494,7 +494,8 @@ PLAYS = [
             "Client financial data is handled under clear privacy and security terms in every engagement.",
         ],
         "tiers": [0, 1, 3],
-        "uses": ["use-cases/document-intake/", "use-cases/financial-reporting/", "use-cases/inbox-triage/"],
+        "uses": ["use-cases/acct-year-end-chase/", "use-cases/document-intake/", "use-cases/financial-reporting/",
+                 "use-cases/inbox-triage/"],
         "faq": [("Can you check our firm's security too?", "Yes. Accounting firms hold exactly the data attackers "
                  "want. Our Security Review checks email and sign-in, cloud settings, client portals and backups, "
                  "and gives you a plain-English fix list. In the US it also helps you prepare the written "
@@ -869,6 +870,70 @@ USE_CASES = [
              "privacy and security terms in every engagement."),
             ("Does it replace our accountant?", "No. It takes the assembly work off your team so they can focus "
              "on judgment and advice."),
+        ],
+    },
+]
+
+# Library cases promoted to a hand-written landing page at the same URL (first one 2026-12-08, roadmap item 2), so a
+# case never competes with its own landing page. Not in USE_CASES: these stay out of the footer and featured lists.
+LANDINGS = [
+    {
+        "slug": "use-cases/acct-year-end-chase/",
+        "question": ("How can an accounting firm chase clients for missing year-end documents with AI?",
+                     "An agent compares what each client has sent this year with last year's file, lists what's still "
+                     "missing and drafts a reminder that names those items. A staff member reads, edits and sends "
+                     "every reminder, and tax questions go to the accountant."),
+        "nav": "Year-End Document Chase",
+        "title": "AI Document Chasing for Accounting Firms",
+        "description": "See which year-end documents each client still owes you. An AI agent builds the checklist from "
+                       "last year's file and drafts reminders your staff send.",
+        "lead": "See what each client still owes you for year end, with a reminder drafted for your staff to read "
+                "and send.",
+        "eyebrow": "For accounting and bookkeeping firms",
+        "checklist": {
+            "title": "Missing-documents checklist",
+            "client": "Sample client · personal return · 3 of 6 received",
+            "rows": [("T4 slip", "Received", "ok"), ("T5 slip", "Received", "ok"),
+                     ("RRSP receipt, March to December", "Received", "ok"),
+                     ("RRSP receipt, first 60 days", "Not issued yet", "info"),
+                     ("Donation receipt", "Missing", "check"),
+                     ("T5008 slip", "May not apply", "check")],
+            "flag": "Last year had one investment sale. Ask whether there was one this year.",
+        },
+        "reminders": [
+            ("First reminder", "Friendly",
+             "Hi,\n\nThanks for the documents you've sent so far. Compared with last year, we're still waiting on:\n\n"
+             "- your donation receipt\n- a T5008, only if you sold investments this year\n"
+             "- your first-60-days RRSP receipt, when it arrives\n\nYou can upload them to the portal."),
+            ("Second reminder", "Firmer",
+             "Hi,\n\nA quick reminder: we still need your donation receipt and, if it applies, a T5008.\n\n"
+             "Could you upload them this week so we can keep your return on schedule? If something doesn't apply, "
+             "just tell us."),
+        ],
+        "staff": ["Read and edit each reminder, then send it or hold it",
+                  "Decide who gets a phone call instead",
+                  "Take a client off the list when the document is already in",
+                  "Pass every tax question to the client's accountant"],
+        "does": ["Reads your client list and last year's files",
+                 "Compares them with what has arrived this year, item by item",
+                 "Marks what's missing, what isn't issued yet and what may not apply",
+                 "Drafts a first and a second reminder in your firm's wording",
+                 "Puts each reminder on a calendar that works back from your target date"],
+        "faq": [
+            ("Does it email our clients on its own?",
+             "No. Each reminder is a draft in a staff member's task list. Someone at your firm reads it and sends it."),
+            ("What if a client's situation changed since last year?",
+             "Last year's file is the starting point, so something new this year won't be on the list. When a client "
+             "mentions a change, such as a property sale, the agent flags it and the accountant decides what to ask for."),
+            ("Will it work with our practice management software?",
+             "Usually, if it can export your client list or has an API or an import. We check your own setup on the "
+             "discovery call."),
+            ("Does it work for US firms?",
+             "Yes. The example uses Canadian slips. The checklist comes from your own files, so a US firm would see "
+             "W-2s and 1099s instead."),
+            ("Who can see our clients' documents?",
+             "The agent gets only the accounts and permissions you give it. We agree what data is used, and who can "
+             "see it, before any work starts."),
         ],
     },
 ]
@@ -1506,7 +1571,9 @@ FINDER = {
     "for/distributors-manufacturers/": ["distribut", "wholesal", "manufactur", "inventory", "warehouse", "stock"],
     "for/insurance-brokers/": ["insurance", "broker", "certific", "coi", "policy", "policies", "claim", "carrier"],
     "for/accountants-bookkeepers/": ["accountant", "accounting firm", "accounting practice", "bookkeep", "cpa",
-                                     "tax", "year-end", "year end", "client document"],
+                                     "tax"],
+    "use-cases/acct-year-end-chase/": ["year-end", "year end", "tax season", "tax document", "client document",
+                                       "missing document"],
     "for/mortgage-brokers/": ["mortgage", "lender", "pre-approval", "preapproval", "refinanc"],
     "use-cases/order-entry/": ["order", "purchase order", "po", "erp", "re-key", "rekey", "retyp", "re-typ",
                                "re-enter", "typing", "copying", "data entry", "sales order"],
@@ -1816,14 +1883,18 @@ def hero(h1, lead, ref, eyebrow=None, cta="Book a free discovery call", slug="",
     """task=(href, label): tool and index pages lead with their own action (D11). The task link becomes the
     filled primary, the discovery call drops to a ghost button, and the hero is compact so content shows."""
     eb = f'<p class="eyebrow">{e(eyebrow)}</p>' if eyebrow else ""
-    sec = f'<a class="btn btn-ghost" href="{rel(slug, second[0])}">{e(second[1])}</a>' if second else ""
+    sec = second or ""  # (href, label), or a link that is already built
+    if isinstance(second, tuple):
+        sec = f'<a class="btn btn-ghost" href="{rel(slug, second[0])}">{e(second[1])}</a>'
     if task:
         href = task[0] if task[0].startswith("#") else rel(slug, task[0])
         primary = "btn btn-ink" if tone == "lime" else "btn"
         actions = (f'<a class="{primary}" href="{href}" data-umami-event="page_task" data-umami-event-location="{e(ref)}">'
                    f'{e(task[1])}</a>{contact(ref, cta, "btn btn-ghost")}')
     else:
-        actions = f"{contact(ref, cta)}{sec}"
+        # On lime a plain .btn looks like the ghost button, so beside a second action the call is filled.
+        primary = "btn btn-ink" if tone == "lime" and second else "btn"
+        actions = f"{contact(ref, cta, primary)}{sec}"
     tone = f"{tone} hero-compact" if task else tone
     if visual is None:
         visual = f'<div class="frame">{art(slug, img, alt, eager=True)}</div>' if img else ""
@@ -2270,7 +2341,7 @@ def build_security():
 def check_questions():
     """Every use case and industry page leads with the question a buyer would type into an AI engine.
     _analytics/scripts/prompts-from-site.py reads it back from FAQPage to keep the answer-share probe in sync."""
-    for x in USE_CASES + PLAYS:
+    for x in USE_CASES + LANDINGS + PLAYS:
         q, a = x.get("question") or (None, None)
         assert q and q.endswith("?") and len(q) > 25 and a, f'{x["slug"]}: add "question": (buyer question, answer)'
 
@@ -2287,11 +2358,11 @@ def build_play(p):
     moments = f'<div class="wrap split moments">{moments}</div>' if moments else ""
     uses = ""
     if p.get("uses"):
-        assert set(p["uses"]) <= {u["slug"] for u in USE_CASES}, f'unknown use case in {slug}: {p["uses"]}'
+        assert set(p["uses"]) <= {u["slug"] for u in LANDINGS + USE_CASES}, f'unknown use case in {slug}: {p["uses"]}'
         uses = (f'<section class="section tone-lime"><div class="wrap">'
                 f'{section_head("Use cases", "What we usually build first", accent="build first")}'
                 f'{use_case_cards(slug, only=p["uses"])}</div></section>')
-    lib = [c for c in LIB["cases"] if facet_link("industries", c["ind"], c) == slug]
+    lib = [c for c in LIB["cases"] if facet_link("industries", c["ind"], c) == slug and c["page"] not in p.get("uses", [])]
     if lib:
         uses += (f'<section class="section"><div class="wrap">'
                  f'{section_head("More use cases", "Workflows we can automate for you", accent="for you")}'
@@ -2310,10 +2381,12 @@ def build_play(p):
 
 
 def use_case_cards(slug, exclude=None, only=None):
+    """The featured use cases, or just the pages in `only`, which may include landings."""
+    pool = USE_CASES if only is None else [u for u in LANDINGS + USE_CASES if u["slug"] in only]
     cards = "".join(
         f'<a class="card" href="{rel(slug, u["slug"])}"><span class="tag">Use case</span>'
         f'<h3>{e(u["nav"])}</h3><p>{e(u["lead"])}</p><span class="arrow">→</span></a>'
-        for u in USE_CASES if u["slug"] != exclude and (only is None or u["slug"] in only))
+        for u in pool if u["slug"] != exclude)
     return f'<div class="cards cards-uc">{cards}</div>'
 
 
@@ -2381,12 +2454,18 @@ def sample_block(u):
 </div></div></section>"""
 
 
+def walkthrough_link(slug, c, location, cls="btn btn-ink"):
+    """The "Open the walkthrough" button: the only kind of inbound link to a case's noindex demo."""
+    href = rel(slug, f"demo/{c['slug']}/")
+    return (f'<a class="{cls}" href="{href}" data-umami-event="demo_open" '
+            f'data-umami-event-location="{e(location)}">Open the walkthrough</a>')
+
+
 def walkthrough_panel(slug, c, location):
-    """The "Open the walkthrough" panel: the only inbound link to a case's noindex demo."""
     return f"""<div class="panel panel-lime"><p class="tag">Concept walkthrough</p><h2>Click through it yourself</h2>
   <p>A clickable walkthrough of this workflow with invented data and pre-written results. Nothing in it is connected
   to a real system, no AI runs, and nothing you add is uploaded.</p>
-  <p><a class="btn btn-ink" href="{rel(slug, f'demo/{c["slug"]}/')}" data-umami-event="demo_open" data-umami-event-location="{e(location)}">Open the walkthrough</a></p></div>"""
+  <p>{walkthrough_link(slug, c, location)}</p></div>"""
 
 
 def walkthrough_block(slug):
@@ -2417,6 +2496,50 @@ def build_use_case(u):
 {cta_band(ref + "-band")}"""
     return page(slug, u["title"], u["description"], main,
                 ld=[service_ld(slug, u["title"], u["description"]), faq_ld([u["question"]] + u["faq"])], ref=ref)
+
+
+def checklist_figure(k):
+    """Hero visual for a landing: a labelled concept checklist with invented data."""
+    rows_ = "".join(f'<tr><td>{e(item)}</td><td><span class="st st-{tone}">{e(status)}</span></td></tr>'
+                    for item, status, tone in k["rows"])
+    return f"""<div class="frame hero-demo-frame"><figure class="hero-demo">
+  <figcaption class="hero-demo-top"><span class="tag">{e(k["title"])}</span><span class="demo-pill">Concept example · invented data</span></figcaption>
+  <p class="muted small">{e(k["client"])}</p>
+  <div class="tbl"><table><thead><tr><th scope="col">On last year's file</th><th scope="col">This year</th></tr></thead>
+  <tbody>{rows_}</tbody></table></div>
+  <p class="hero-demo-flag"><strong>For a person:</strong> {e(k["flag"])}</p>
+</figure></div>"""
+
+
+def build_landing(u):
+    slug = u["slug"]
+    c = next(c for c in LIB["cases"] if c["page"] == slug)
+    ref = "lp-" + c["slug"]  # its own prefix, so calls and walkthroughs from landings can be counted apart
+    does = "".join(f"<li>{e(x)}</li>" for x in u["does"])
+    staff = "".join(f"<li>{e(x)}</li>" for x in u["staff"])
+    reminders = "".join(f'<div class="panel"><p class="tag">{e(tone)}</p><h3>{e(name)}</h3><pre>{e(text)}</pre></div>'
+                        for name, tone, text in u["reminders"])
+    main = f"""
+{hero(u["title"], u["lead"], ref, u["eyebrow"], slug=slug, tone="lime", visual=checklist_figure(u["checklist"]),
+      second=walkthrough_link(slug, c, ref + "-hero", "btn btn-ghost"))}
+{answer_first(u["question"])}
+<section class="section"><div class="wrap">
+{section_head("The reminder", "Drafted for you, sent by your staff", "Invented example. The wording, the timing and the "
+              "number of reminders are yours to set.", accent="sent by your staff")}
+<div class="sample sample-even">{reminders}
+  <div class="panel panel-lime"><p class="tag">Your staff</p><h3>What stays with your people</h3><ul class="ticks">{staff}</ul></div>
+</div></div></section>
+<section class="section tone-lime"><div class="wrap split">
+  <div><h2>What the agent does</h2><ul class="ticks">{does}</ul>
+  <p><a class="link" href="{rel(slug, 'security-and-privacy/')}">How we handle your data →</a></p></div>
+  {walkthrough_panel(slug, c, ref + "-panel")}
+</div></section>
+{faq_section(u["faq"])}
+<section class="section"><div class="wrap">{section_head("Browse", "Related use cases", accent="use cases")}
+<div class="facets">{facet_chips(slug, c)}</div>{lib_cards(slug, related(c))}</div></section>
+{cta_band(ref + "-band")}"""
+    return page(slug, u["title"], u["description"], main, ref=ref, image="public/og/use-cases.png",
+                ld=[service_ld(slug, u["title"], u["description"]), faq_ld([u["question"]] + u["faq"])])
 
 
 # --------------------------------------------------------------------------
@@ -2472,10 +2595,10 @@ def load_library():
                          f"{sorted(set(inds) ^ set(waves))}, repeated {dupes}")
     live = {ind for _, inds_ in LIBRARY_WAVES[:LIBRARY_RELEASED] for ind in inds_}
     all_cases = [c for c in all_cases if c["ind"] in live]
-    site = {u["slug"] for u in USE_CASES}
+    site = {u["slug"] for u in USE_CASES + LANDINGS}
     for c in all_cases:
         c["page"] = f"use-cases/{c['slug']}/"
-        c["own"] = c["page"] not in site  # False for the nine hand-written use cases
+        c["own"] = c["page"] not in site  # False for the hand-written use cases and landings
         f = taxonomy.MAP[c["slug"]]
         c["facets"] = {"industries": [c["ind"]], "functions": f["fn"], "skills": f["skills"], "tasks": f["tasks"]}
     vocab = {"industries": {k: dict(name=v["name"], **taxonomy.INDUSTRY_SEO[k]) for k, v in inds.items()},
@@ -2579,7 +2702,8 @@ def lib_outputs(c):
                 system = system[0].lower() + system[1:]
             out.append(f"Approved records saved in your {system}")
         elif t == "report":
-            out.append(f"A {(st.get('format') or 'report').lower()} you can read, print or share")
+            doc = (st.get("format") or "report").lower()
+            out.append(f"{'An' if doc[0] in 'aeiou' else 'A'} {doc} you can read, print or share")
         elif t in OUTPUT_TEXT:
             out.append(OUTPUT_TEXT[t])
     seen, uniq = set(), []
@@ -2588,6 +2712,20 @@ def lib_outputs(c):
             seen.add(x.lower())
             uniq.append(x)
     return uniq
+
+
+def process_steps(c):
+    """(label, detail) for each step of the case's process stage."""
+    for st in c["stages"]:
+        if st["type"] == "process" and st.get("steps"):
+            return [step[:2] for step in st["steps"]]
+    return []
+
+
+def review_reasons(c):
+    """The send-back reasons offered in the case's first review stage."""
+    rv = next((st for st in c["stages"] if st["type"] == "review"), {})
+    return rv.get("reasons") or []
 
 
 def build_lib_case(c):
@@ -2599,10 +2737,8 @@ def build_lib_case(c):
     flow = "".join(f"<li><strong>{e(h)}</strong>{e(t)}</li>" for h, t in
                    (("It starts with", fl["start"]), ("The AI agent", fl["agent"]),
                     ("Your team", fl["person"]), ("It ends with", fl["end"])))
-    proc = next((st for st in c["stages"] if st["type"] == "process" and st.get("steps")), None)
-    steps = "".join(f"<li><strong>{e(a)}</strong> {e(b)}</li>" if b else f"<li>{e(a)}</li>" for a, b, *_ in proc["steps"]) if proc else ""
-    rv = next((st for st in c["stages"] if st["type"] == "review"), None)
-    reasons = rv.get("reasons") if rv else None
+    steps = "".join(f"<li><strong>{e(a)}</strong> {e(b)}</li>" if b else f"<li>{e(a)}</li>" for a, b in process_steps(c))
+    reasons = review_reasons(c)
     reasons_html = (f'<p>Anything can be sent back with a reason, for example:</p>'
                     f'<ul class="ticks">{"".join(f"<li>{e(r)}</li>" for r in reasons)}</ul>') if reasons else ""
     role = c["persona"].get("role")
@@ -2708,18 +2844,29 @@ def library_list(slug):
 
 
 LEAK_ALLOW = {"Winter LTO"}  # generic phrases the proper-name heuristic catches; review before adding one
+# Amounts, percentages, dates and counts from a demo's invented batch ("Below your $50,000 minimum", "412 lines").
+# On an indexed page they read as facts about the reader's business. Write the rule instead ("the minimum you set").
+DEMO_FIGURE = re.compile(
+    r"\$\d|\d%|\bno\. ?\d|\bweek \d|\bv\d|\b20\d\d\b|^\d[\d,]* [a-z]|\b\d+(?:\.\d+)?x\b"
+    r"|\b\d{1,2} (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)"
+    r"|\b(?:January|February|March|April|June|July|August|September|October|November|December)\b")
 
 
 def check_library(built):
-    """Fail the build if a library page leaks a case's invented names, or any title/description repeats."""
-    names_by_page = {}
+    """Fail the build if a library page leaks a case's invented names or figures, or its walkthrough is missing."""
+    names_by_page, figures = {}, []
     for c in (c for c in LIB["cases"] if c["own"]):  # hand-written pages carry their own labelled concept example
+        copy = [c["title"], c["tagline"], *c["flow"].values(), *c.get("next", []), *lib_outputs(c), *review_reasons(c),
+                *(x for step in process_steps(c) for x in step if x)]
+        figures += [f"  {c['slug']}: {t}" for t in dict.fromkeys(copy) if DEMO_FIGURE.search(t)]
         names = {c["persona"]["name"]}
         for d in c["docs"]:  # proper names in document labels: two or more capitalised words, e.g. "Lakeshore Mechanical"
             for part in re.split(r"\s*[·:,(/]\s*|\s+-\s+", d.get("label", "")):
                 if sum(w[:1].isupper() for w in part.split()) >= 2:
                     names.add(part.strip())
         names_by_page[c["page"]] = {n for n in names if len(n) > 3}
+    if figures:
+        raise SystemExit("demo figures on indexed pages; reword them in tools/mocks/cases:\n" + "\n".join(figures))
     for slug, body in built.items():
         main = body.split('<main id="main-content"', 1)[1].split("</main>", 1)[0]
         for n in names_by_page.get(slug, ()):
@@ -3112,7 +3259,7 @@ def build_book():
 
 def page_title(slug):
     """Short name and lead for any finder target, from the content that owns it."""
-    for u in USE_CASES:
+    for u in USE_CASES + LANDINGS:
         if u["slug"] == slug:
             return u["nav"], u["lead"]
     for t in TIERS + [SECURITY]:
@@ -3676,6 +3823,7 @@ def main():
     out += [(SECURITY["slug"], build_security(), SECURITY["title"], SECURITY["description"])]
     out += [("use-cases/", build_use_cases(), "AI Agent Use Cases", "Agents for operations, growth and finance teams.")]
     out += [(u["slug"], build_use_case(u), u["title"], u["description"]) for u in USE_CASES]
+    out += [(u["slug"], build_landing(u), u["title"], u["description"]) for u in LANDINGS]
     out += [(p["slug"], build_play(p), p["title"], p["description"]) for p in PLAYS]
     out += [("about/", build_about(), "About", "Who we are and how we work.")]
     out += [(EXPERIENCE_SLUG, build_experience(), "Our team's experience",
@@ -3707,7 +3855,8 @@ def main():
     lib_only = {s_ for s_, *_ in lib_pages}
     # The weekly analytics job (career/_analytics fetch-gsc) inspects these URLs for the rollout gates.
     wave_of = {ind: i + 1 for i, (_, inds_) in enumerate(LIBRARY_WAVES) for ind in inds_}
-    lib_urls = [(c["page"], f"wave{wave_of[c['ind']]}") for c in LIB["cases"] if c["own"]]
+    landings = {u["slug"] for u in LANDINGS}  # still part of their wave, so its gates keep counting them
+    lib_urls = [(c["page"], f"wave{wave_of[c['ind']]}") for c in LIB["cases"] if c["own"] or c["page"] in landings]
     lib_urls += [(s_, "hub") for s_, *_ in hub_pages] + [("use-cases/", "hub")]
     (ROOT / "tools" / "library-urls.txt").write_text(
         f"# Live use-case library URLs and their wave, waves 1-{LIBRARY_RELEASED} (written by tools/build.py)\n"

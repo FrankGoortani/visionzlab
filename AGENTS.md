@@ -43,6 +43,10 @@ Use cases (`USE_CASES`) and industry pages (`PLAYS`) are added continuously. Eac
    `python3 -I ../_analytics/scripts/prompts-from-site.py https://visionzlab.com > ../_analytics/prompts/visionzlab-pages.tsv`
    (see the career workspace skill `ai-visibility`).
 
+**Landing page for a library case** (added 2026-12-08): add an entry to `LANDINGS`. It replaces the generated page at
+the same URL, so the two never compete in search. Link it from the industry page's `uses` and add a `FINDER` entry.
+Landings stay out of the footer and the featured list, and their analytics locations start with `lp-`.
+
 Who we serve (`WHO_WE_SERVE`) and the pricing model (`PRICING_SUMMARY`, per-tier `priced`) are stated once and reused.
 Never publish rates.
 

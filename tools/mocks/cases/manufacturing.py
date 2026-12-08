@@ -240,7 +240,7 @@ CASES = [
          stages=[
              upload("New RFQ and history", "The RFQ plus what the job history search returned."),
              process([("Reading the new part", "Material, size, features, tolerance, quantity"),
-                      ("Searching job history", "412 closed jobs since 2022"),
+                      ("Searching job history", "Closed jobs, with hours and notes"),
                       ("Ranking by similarity", "Material, feature type, size, quantity"),
                       ("Pulling notes and quotes", "Close-out notes, past prices")],
                      log=[("4 candidates found, 2 strong", "g", 2), ("J-0918 ran 8.5 h over: close-out notes attached", "y", 3)]),

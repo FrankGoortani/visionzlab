@@ -234,9 +234,9 @@ CASES = [
          ],
          stages=[
              upload("Engagement files arrive", "The TB, GL detail and JE listing exported from the client's accounting system, plus last year's notes."),
-             process([("Reading the TB and prior year", "46 accounts, two years"),
-                      ("Movements above materiality", "$25,000, from the planning memo"),
-                      ("Round amounts and entries near year end", "$10,000 or more; last five days"),
+             process([("Reading the TB and prior year", "Every account, this year and last"),
+                      ("Movements above materiality", "Your threshold, from the planning memo"),
+                      ("Round amounts and entries near year end", "Your size limit and year-end window"),
                       ("Trend against three years", "Accounts moving against their pattern"),
                       ("Drafting lead-sheet observations", "Observations only, no conclusions")],
                      log=[("TB in balance: debits equal credits", "g", 0),
@@ -359,7 +359,7 @@ CASES = [
          ],
          stages=[
              upload("Sample and support arrive", "The sample the audit senior chose from GL 5200, and the documents the client uploaded."),
-             process([("Reading the sample", "4 GL entries chosen by the audit senior, plus 2 invoices to trace back"),
+             process([("Reading the sample", "GL entries chosen by the audit senior, plus invoices to trace back"),
                       ("Finding support", "Client uploads, AP file, bank statements"),
                       ("Comparing attributes", "Vendor, date, amount and period"),
                       ("Tracing invoices back to the ledger", "Was each one recorded, and when?"),
@@ -493,7 +493,7 @@ CASES = [
          stages=[
              upload("Request and exports", "The client's email and template, plus the October ledger and aging from the accounting system."),
              process([("Reading the request", "Layout, changes, extra sections"),
-                      ("Mapping the ledger to the layout", "Last 12 packs show how each line was built"),
+                      ("Mapping the ledger to the layout", "Past packs show how each line was built"),
                       ("Building each section", "In the client's order and wording"),
                       ("Checking it ties", "Revenue, costs, bank and receivables"),
                       ("Marking open items", "Anything the accountant should see first")],
@@ -602,7 +602,7 @@ CASES = [
          ],
          stages=[
              upload("Receipts and statement arrive", "The client's receipt photos and forwarded invoices, plus the month's bank statement."),
-             process([("Reading the bank statement", "12 lines, opening and closing balance"),
+             process([("Reading the bank statement", "Every line, opening and closing balance"),
                       ("Reading receipts and invoices", "Photos and forwarded emails"),
                       ("Matching receipts to bank lines", "Amount, date and payee"),
                       ("Suggesting categories", "From your rules for this client"),
@@ -743,7 +743,7 @@ CASES = [
          ],
          stages=[
              upload("Client list and last year's files", "Exported from the practice management system: who's expected, what they sent last year, what's in so far."),
-             process([("Reading the client list", "5 clients, 42 documents expected"),
+             process([("Reading the client list", "Each client and the documents expected"),
                       ("Comparing with last year's files", "Item by item, per client"),
                       ("Building each missing list", "What's still to come, and what may not apply"),
                       ("Drafting staged reminders", "Friendly first, then firmer"),
