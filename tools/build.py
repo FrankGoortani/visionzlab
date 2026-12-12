@@ -95,7 +95,7 @@ ORG = {
     "slogan": "AI that takes work off your team's plate.",
     "url": f"{SITE}/",
     "logo": {"@type": "ImageObject", "url": f"{SITE}/public/logo.png"},
-    "image": f"{SITE}/public/og.jpg",
+    "image": f"{SITE}/public/og/home.png",
     "knowsAbout": ["AI agents", "Business process automation", "AI training for small businesses",
                    "Document intake automation", "Order entry automation", "AI workflow design",
                    "Cybersecurity reviews for small businesses", "Vulnerability remediation",
@@ -1722,21 +1722,186 @@ def ladder(slug, highlight=None, only=None):
     return f'<div class="cards cards-tiers">{"".join(cards)}</div>'
 
 
-OG_CARDS = {}  # card file name -> (eyebrow, title); filled by page(), rendered by render_og_cards()
+# Social headlines are shorter than search titles. The bar marks where the lime emphasis starts.
+# Library pages can supply their own wording without changing their search titles or metadata.
+OG_HEADLINES = {
+    "": "AI that takes work|off your team’s plate.",
+    "services/": "Five ways to put|AI to work",
+    "discovery-sprint/": "The Discovery|Sprint",
+    "ai-maturity/": "Where is your team|with AI?",
+    "services/ai-training/": "AI training for|your team",
+    "services/ai-agent-setup/": "Set up your|first AI agent",
+    "services/ai-development/": "Custom AI|agent development",
+    "services/ai-employee/": "An AI employee for|one defined role",
+    "services/ai-team/": "An AI engineering team|instead of a new hire",
+    "services/security-review/": "AI security for|small businesses",
+    "use-cases/": "What can an|AI agent do?",
+    "use-cases/quote-rfq-intake/": "From an RFQ to|a draft quote",
+    "use-cases/order-entry/": "AI order entry and|exception handling",
+    "use-cases/document-intake/": "Turn documents into|structured data",
+    "use-cases/inbox-triage/": "Sort and route|a shared inbox",
+    "use-cases/renewals-follow-up/": "Track renewals and|draft follow-ups",
+    "use-cases/market-intelligence/": "Track competitors|and market changes",
+    "use-cases/prospect-research/": "Research prospects|and plan accounts",
+    "use-cases/planning-okrs/": "Turn goals into|measurable OKRs",
+    "use-cases/financial-reporting/": "Draft financial|reports with AI",
+    "use-cases/acct-year-end-chase/": "Chase missing|year‑end documents",
+    "for/distributors-manufacturers/": "Quotes and orders|for distributors",
+    "for/machine-shops/": "AI quoting for|machine shops and fabricators",
+    "for/insurance-brokers/": "AI for|insurance brokers",
+    "for/accountants-bookkeepers/": "AI for accountants|and bookkeepers",
+    "for/small-business/": "AI for|small businesses",
+    "for/mortgage-brokers/": "AI for|mortgage brokers",
+    "instead-of-hiring/": "Before you hire,|look at the work",
+    "about/": "About|VisionzLab",
+    "experience/": "What our team|has built",
+    "guides/": "AI guides for|small businesses",
+    "guides/choose-an-ai-automation-partner/": "Choosing an AI|automation partner",
+    "guides/ai-agent-vs-automation-vs-hire/": "AI agent, automation|or a new hire?",
+    "guides/human-approval-for-ai-agents/": "Where AI agents need|human approval",
+    "guides/ai-quoting-for-machine-shops/": "AI quoting for|machine shops",
+    "free-tools/": "Free tools for|planning AI projects",
+    "free-tools/hours-back-calculator/": "How many hours|could you get back?",
+    "security-and-privacy/": "How we protect|your data",
+    "privacy/": "Website|privacy policy",
+    "book/": "Book a free|discovery call",
+    "use-cases/industries/": "AI use cases|by industry",
+    "use-cases/functions/": "AI use cases|by business area",
+    "use-cases/skills/": "AI use cases|by skill",
+    "use-cases/tasks/": "AI use cases|by type of work",
+}
+
+# Complete sentences for library previews where the search description is shortened with an ellipsis.
+# Each pair is based on the linked workflow or hub's introduction.
+OG_WORKFLOWS = {
+    "acct-document-intake": ("Sort incoming|client documents",
+        "Split combined PDFs, read slips and statements, and file each document by client and tax year."),
+    "acct-tb-analysis": ("Review a client’s|trial balance",
+        "Flag large movements and unusual entries in a client’s trial balance using your firm’s review rules."),
+    "acct-vouching": ("Find the evidence|for an audit sample",
+        "Match supporting documents to the audit sample and check the vendor, date, amount and accounting period."),
+    "acct-flexible-reporting": ("Build reports in|your client’s format",
+        "Map ledger entries to each client’s preferred layout and check that the monthly report adds up."),
+    "bk-reconciliation-prep": ("Match receipts to|bank transactions",
+        "Pair receipts with bank statement entries and suggest categories using your bookkeeping rules."),
+    "ins-pending-requirements": ("Track insurance|requirements",
+        "Match notices to the right case, keep one list of outstanding items and draft follow-ups for review."),
+    "ins-file-completeness": ("Check a life insurance|application",
+        "Cross-check the application, needs analysis and advisor documents before a file goes to the carrier."),
+    "ins-edocs-desk": ("Triage carrier eDocs|and service requests",
+        "Read carrier attachments alongside client emails, identify what needs attention and draft a response."),
+    "ins-submission-package": ("Commercial insurance|submissions",
+        "Pull renewal details from the application, loss runs and schedule of values into a draft submission."),
+    "ins-adjuster-report": ("Draft a property|claims report",
+        "Turn the adjuster’s field notes, photo captions and contractor invoices into a first draft for review."),
+    "ins-benefits-renewal": ("Prepare a group|benefits renewal",
+        "Build a draft renewal pack from the carrier’s letter and the plan’s aggregated claims experience."),
+    "ins-commission-recon": ("Reconcile carrier|commissions",
+        "Match statement lines to policies in the broker management system and check the commission rates."),
+    "ins-inforce-change": ("Prepare changes to|an existing policy",
+        "Draft carrier forms for address, ownership or beneficiary changes and check them before advisor review."),
+    "ins-policy-check": ("Compare the policy|with the binder",
+        "Check the issued policy against the binder and quote, and flag differences for a broker to review."),
+    "ins-policy-change-intake": ("Sort incoming|policy changes",
+        "Read broker emails about vehicles, insured parties and cancellations, then prepare the change record."),
+    "ins-coi-requests": ("Draft certificates|of insurance",
+        "Draft each certificate from the policy record and flag requests that go beyond the policy’s coverage."),
+    "ins-group-enrolment": ("Process group|enrolment forms",
+        "Extract details from enrolment forms, spreadsheets and termination emails to prepare carrier entries."),
+    "ins-bordereaux": ("Check monthly|premium bordereaux",
+        "Map each administrator’s columns to the insurer’s required format and flag entries that need review."),
+    "ins-uw-triage": ("Triage underwriting|submissions",
+        "Summarise each broker submission or change request and check it against the underwriting appetite guide."),
+    "ins-renewal-remarketing": ("Plan renewals and|remarketing",
+        "Build a 90-day renewal list, compare offers with expiring terms and draft notes for remarketing."),
+    "mtg-doc-checklist": ("Track missing|mortgage documents",
+        "Check pay stubs, letters and statements against the lender’s conditions to see what’s still missing."),
+    "mtg-renewals": ("Track upcoming|mortgage renewals",
+        "Build a renewal calendar, check consent and draft outreach for the mortgage agent to review."),
+    "functions/finance": ("AI for finance|and accounting",
+        "Explore ways to match invoices, reconcile statements and prepare reports for your finance team."),
+    "functions/sales": ("AI for sales|and quoting",
+        "See how to turn requests from emails, PDFs and spreadsheets into draft quotes and orders."),
+    "functions/service": ("AI for|customer service",
+        "Explore ways to log incoming messages, route them to the right person and draft replies for approval."),
+    "functions/operations": ("AI for operations|and fulfilment",
+        "Compare orders, receiving counts and delivery tickets to catch discrepancies before fulfilment."),
+    "functions/compliance": ("AI for compliance,|quality and risk",
+        "See how teams check file completeness, compare records with rules and flag expired documents."),
+    "functions/leadership": ("AI for leadership|and reporting",
+        "Gather figures across systems and prepare the weekly or monthly reports that leaders need."),
+    "skills/extract": ("Read and extract|document data",
+        "Find the fields you need in invoices, forms, scans and emails, even when each layout is different."),
+    "skills/match": ("Match records|across systems",
+        "Compare invoices with orders, payments with open items and statements with the ledger."),
+    "skills/check": ("Check records|against your rules",
+        "Apply the same checklist to every file and flag missing fields or entries that break your rules."),
+    "skills/triage": ("Route requests to|the right person",
+        "Identify the type and urgency of each request in a shared queue and decide where it should go."),
+    "skills/draft": ("Draft replies|and documents",
+        "Use your templates and examples to prepare replies, notices, reminders and quotes for review."),
+    "skills/report": ("Build recurring|reports with AI",
+        "Pull figures from several sources, assemble tables and charts, and explain what changed."),
+    "skills/schedule": ("Schedule work|and reminders",
+        "Turn dates buried in documents into reminders for renewals, deadlines and service visits."),
+    "tasks/shared-inbox": ("Manage a|shared inbox",
+        "Sort questions, complaints, requests and documents by urgency and send each to its owner."),
+    "tasks/applications": ("Check applications|for missing details",
+        "Catch missing signatures, pages and supporting documents before an application stalls."),
+    "tasks/renewals": ("Stay ahead|of renewals",
+        "Collect dates from your files and spreadsheets, see what’s coming due and prepare follow-ups."),
+    "tasks/statements": ("Reconcile statements|with your books",
+        "Compare statements and remittances with your ledger and identify the differences worth checking."),
+    "tasks/month-end": ("Manage the|month‑end close",
+        "Track open items, explain changes and prepare the recurring reports your team needs at close."),
+    "tasks/report-packs": ("Prepare management|report packs",
+        "Gather results and compare them with plan or prior periods for weekly briefs and quarterly reviews."),
+}
+
+OG_CARDS = {}  # filename -> (renderable HTML, content version)
 
 
 def og_card_name(slug):
     return (slug.strip("/").replace("/", "--") or "home") + ".png"
 
 
-def page(slug, title, description, main, ld=None, ref="site", image=None, og_type="website"):
-    if image is None:
-        section = slug.split("/")[0] + "/"
-        eyebrow = SECTION_NAMES.get(section, "Guides" if slug.startswith("guides/") else "") if slug else ""
-        if slug.startswith("for/"):
-            eyebrow = "Who we help"
-        OG_CARDS[og_card_name(slug)] = (eyebrow or BRAND, title)
-        image = f"public/og/{og_card_name(slug)}"
+def share_preview(slug, title, description, portrait):
+    """Return the social copy, a versioned image URL and the image text equivalent."""
+    headline = OG_HEADLINES.get(slug, title)
+    if slug.startswith("use-cases/"):
+        key = slug.removeprefix("use-cases/").rstrip("/")
+        headline, description = OG_WORKFLOWS.get(key, (headline, description))
+    if portrait:
+        headline = title.replace(", ", "|", 1)
+    if not slug:
+        description = ("We build AI agents that handle paperwork, quotes, orders and follow-ups. "
+                       "Your team approves the decisions that matter.")
+    copy = headline.replace("|", " ")
+    social_title = f"{copy} | {BRAND}"
+    if not slug:
+        social_title = f"{BRAND} | AI agents and automation for small businesses"
+    elif slug == "about/":
+        social_title = copy
+    elif portrait or slug == "experience/":
+        social_title = f"{title} | {BRAND}"
+    if description.endswith("…"):
+        # New library entries may arrive before their short social copy.
+        complete = re.split(r"(?<=[.!?]) +", description)
+        if len(complete) > 1:
+            description = " ".join(complete[:-1])
+    name = og_card_name(slug)
+    doc, version = card_document(slug, headline, portrait)
+    OG_CARDS[name] = (doc, version)
+    alt = f"{BRAND}. {title if portrait else copy}"
+    if not portrait:
+        if not alt.endswith((".", "?")):
+            alt += "."
+        alt += " A yellow machine turns paperwork into a checked document."
+    return social_title, description, f"{SITE}/public/og/{name}?v={version}", alt
+
+
+def page(slug, title, description, main, ld=None, ref="site", portrait=None, og_type="website"):
+    share_title, share_desc, image, image_alt = share_preview(slug, title, description, portrait)
     canonical = url(slug)
     full_title = f"{title} | {BRAND}" if slug else f"{BRAND} | {title}"
     nav = [("services/", "Services"), ("use-cases/", "Use Cases"), ("discovery-sprint/", "Discovery Sprint"),
@@ -1763,15 +1928,22 @@ def page(slug, title, description, main, ld=None, ref="site", image=None, og_typ
     <link rel="canonical" href="{canonical}" />
     <link rel="alternate" type="application/rss+xml" title="{BRAND} guides" href="{SITE}/{GUIDES_SLUG}feed.xml" />
     <meta property="og:type" content="{og_type}" />
+    <meta property="og:locale" content="en_CA" />
     <meta property="og:site_name" content="{BRAND}" />
-    <meta property="og:title" content="{e(full_title)}" />
-    <meta property="og:description" content="{e(description)}" />
+    <meta property="og:title" content="{e(share_title)}" />
+    <meta property="og:description" content="{e(share_desc)}" />
     <meta property="og:url" content="{canonical}" />
-    <meta property="og:image" content="{SITE}/{image}" />
+    <meta property="og:image" content="{image}" />
+    <meta property="og:image:secure_url" content="{image}" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="{e(image_alt)}" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="{e(full_title)}" />
-    <meta name="twitter:description" content="{e(description)}" />
-    <meta name="twitter:image" content="{SITE}/{image}" />
+    <meta name="twitter:title" content="{e(share_title)}" />
+    <meta name="twitter:description" content="{e(share_desc)}" />
+    <meta name="twitter:image" content="{image}" />
+    <meta name="twitter:image:alt" content="{e(image_alt)}" />
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cg%20fill%3D%22%23E1FF3F%22%20stroke%3D%22%2316052D%22%20stroke-width%3D%223.5%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M38%2027%20Q49.22%2048.78%2071%2060%20Q49.22%2071.22%2038%2093%20Q26.78%2071.22%205%2060%20Q26.78%2048.78%2038%2027%20Z%22/%3E%3Cpath%20d%3D%22M79%209%20Q84.1%2018.9%2094%2024%20Q84.1%2029.1%2079%2039%20Q73.9%2029.1%2064%2024%20Q73.9%2018.9%2079%209%20Z%22/%3E%3C/g%3E%3C/svg%3E" />
     <link rel="apple-touch-icon" href="{SITE}/public/logo.png" />
     <link rel="preload" href="{rel(slug, "public/fonts/inter-latin.woff2")}" as="font" type="font/woff2" crossorigin />
@@ -2559,7 +2731,7 @@ def build_landing(u):
 <section class="section"><div class="wrap">{section_head("Browse", "Related use cases", accent="use cases")}
 <div class="facets">{facet_chips(slug, c)}</div>{lib_cards(slug, related(c))}</div></section>
 {cta_band(ref + "-band")}"""
-    return page(slug, u["title"], u["description"], main, ref=ref, image="public/og/use-cases.png",
+    return page(slug, u["title"], u["description"], main, ref=ref,
                 ld=[service_ld(slug, u["title"], u["description"]), faq_ld([u["question"]] + u["faq"])])
 
 
@@ -2785,8 +2957,7 @@ def build_lib_case(c):
 <div class="facets">{facet_chips(slug, c)}</div>{lib_cards(slug, related(c))}</div></section>
 {cta_band(ref + "-band")}"""
     desc = clip(c["tagline"])
-    return page(slug, title, desc, main, ld=[service_ld(slug, title, desc)], ref=ref,
-                image="public/og/use-cases.png"), title, desc
+    return page(slug, title, desc, main, ld=[service_ld(slug, title, desc)], ref=ref), title, desc
 
 
 def build_hub(kind, fid):
@@ -2813,7 +2984,7 @@ def build_hub(kind, fid):
 <p class="more"><a class="link" href="{rel(slug, 'use-cases/')}">All use cases&nbsp;<span class="arrow" aria-hidden="true"></span></a></p></div></section>
 {cta_band(ref + "-band")}"""
     desc = clip(v["intro"])
-    return page(slug, title, desc, main, ref=ref, image="public/og/use-cases.png"), title, desc
+    return page(slug, title, desc, main, ref=ref), title, desc
 
 
 def build_hub_index(kind):
@@ -2833,7 +3004,7 @@ def build_hub_index(kind):
 <section class="section" id="list"><div class="wrap">{rows(slug, items, heading="h2")}
 <p class="more"><a class="link" href="{rel(slug, 'use-cases/')}">All use cases&nbsp;<span class="arrow" aria-hidden="true"></span></a></p></div></section>
 {cta_band("hubs-" + kind + "-band")}"""
-    return page(slug, title, desc, main, ref="hubs-" + kind, image="public/og/use-cases.png"), title, desc
+    return page(slug, title, desc, main, ref="hubs-" + kind), title, desc
 
 
 def browse_block(slug):
@@ -3140,7 +3311,7 @@ def build_person(m):
 </div></section>
 {cta_band(f"{ref}-band")}"""
     return page(slug, f"{name}, {role}", m["description"], main, ld=[person, profile], ref=ref,
-                image=f"public/team/{photo}.jpg", og_type="profile")
+                portrait=f"public/team/{photo}.jpg", og_type="profile")
 
 
 BOOK_JS = """      (function () {
@@ -3504,7 +3675,7 @@ def article_ld(g):
             "description": g["description"], "url": url(g["slug"]), "mainEntityOfPage": url(g["slug"]),
             "datePublished": g.get("published", GUIDES_PUBLISHED),
             "dateModified": g.get("updated", g.get("published", GUIDES_PUBLISHED)), "inLanguage": "en",
-            "author": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID}, "image": f"{SITE}/public/og.jpg"}
+            "author": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID}, "image": f"{SITE}/public/og/{og_card_name(g['slug'])}"}
 
 
 def build_guide(g):
@@ -3724,25 +3895,22 @@ def build_guides_feed():
             f"    <lastBuildDate>{newest}</lastBuildDate>\n{rows}  </channel>\n</rss>\n")
 
 
-OG_TEMPLATE = """<!doctype html><html><head><meta charset="utf-8"><style>
-@font-face {{ font-family: Inter; src: url("{font}") format("woff2"); font-weight: 100 900; }}
-* {{ box-sizing: border-box; margin: 0; }}
-html, body {{ width: 1200px; height: 630px; overflow: hidden; }}
-body {{ background: #fafaf7; color: #16052d; font-family: Inter, sans-serif; display: grid;
-  grid-template-columns: 1fr 300px; gap: 56px; align-items: center; padding: 72px 80px;
-  border-bottom: 16px solid #e1ff3f; }}
-.eyebrow {{ display: inline-block; border: 3px solid #16052d; border-radius: 999px; padding: 8px 20px;
-  font-size: 22px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 34px; }}
-h1 {{ font-size: {size}px; line-height: 1.08; font-weight: 650; letter-spacing: -.025em; }}
-.hl {{ background: #e1ff3f; padding: 0 .12em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }}
-.brand {{ margin-top: 40px; font-size: 26px; font-weight: 600; display: flex; align-items: center; gap: 12px; }}
-.frame {{ width: 300px; height: 300px; background: #16052d; display: grid; place-items: center; }}
-.frame g {{ stroke: #e1ff3f; }}
-.frame svg {{ width: 190px; height: 190px; }}
-</style></head><body>
-<div><p class="eyebrow">{eyebrow}</p><h1>{title}</h1>
-<p class="brand"><svg width="34" height="34" viewBox="0 0 100 100">{mark}</svg>visionzlab.com</p></div>
-<div class="frame"><svg viewBox="0 0 100 100">{mark}</svg></div>
+OG_TEMPLATE = """<!doctype html><html lang="en"><head><meta charset="utf-8"><style>
+@font-face {{ font-family: Manrope; src: url("{font}") format("woff2"); font-weight: 200 800; }}
+* {{ box-sizing: border-box; margin: 0 }}
+body {{ width: 1200px; height: 630px; background: #16052d; color: white; font-family: Manrope, sans-serif;
+  display: flex; align-items: center; padding-left: 68px; position: relative }}
+main {{ width: 590px; position: relative; z-index: 1 }}
+.brand {{ display: flex; align-items: center; gap: 12px; font-weight: 750; font-size: 38px;
+  letter-spacing: -.035em; margin-bottom: 42px }}
+h1 {{ font-size: {size}px; font-weight: 780; line-height: 1.045; letter-spacing: -.04em; text-wrap: balance }}
+span {{ color: #e1ff3f }}
+img {{ position: absolute; width: 578px; right: 20px }}
+.profile img {{ width: 388px; height: 485px; object-fit: cover; right: 86px; border-radius: 24px }}
+.profile span {{ display: block; font-size: 46px; margin-top: 20px; line-height: 1.14; letter-spacing: -.025em }}
+</style></head><body class="{kind}">
+<main><div class="brand"><svg width="52" height="52" viewBox="0 0 100 100">{mark}</svg>VisionzLab</div>
+<h1>{heading}</h1></main><img src="{art}" alt="">
 </body></html>"""
 OG_MARK = ('<g fill="#E1FF3F" stroke="#16052D" stroke-width="3.5" stroke-linejoin="round">'
            '<path d="M38 27 Q49.22 48.78 71 60 Q49.22 71.22 38 93 Q26.78 71.22 5 60 Q26.78 48.78 38 27 Z"/>'
@@ -3750,23 +3918,36 @@ OG_MARK = ('<g fill="#E1FF3F" stroke="#16052D" stroke-width="3.5" stroke-linejoi
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
 
-def render_og_cards():
-    """Render a 1200x630 PNG per page with headless Chrome, only for cards whose HTML changed.
-    public/og/manifest.json maps each card to the hash of the HTML it was rendered from."""
+def card_document(slug, headline, portrait):
+    """Hash the template and asset contents, independent of the local checkout path."""
     import hashlib
+    font = ROOT / "public/fonts/manrope-latin.woff2"
+    art = ROOT / (portrait or "public/art/workflow-machine.webp")
+    plain, _, accent = headline.partition("|")
+    heading = e(plain) + (f' <span>{e(accent)}</span>' if accent else "")
+    length = len(headline)
+    size = 88 if length <= 22 else 80 if length <= 31 else 74 if length <= 40 else 66 if length <= 52 else 54
+    if portrait:
+        size = 82
+    if not slug:
+        heading = heading.replace(" work ", "<br>work ").replace("your team", "your<br>team")
+        size = 90
+    template = OG_TEMPLATE.format(font="FONT_URL", art="ART_URL", heading=heading, size=size,
+                                  mark=OG_MARK, kind="profile" if portrait else "studio")
+    version = hashlib.sha256(template.encode() + font.read_bytes() + art.read_bytes()).hexdigest()[:16]
+    return template.replace("FONT_URL", font.as_uri()).replace("ART_URL", art.as_uri()), version
+
+
+def render_og_cards():
+    """Render only cards whose layout, text, font or artwork changed since the previous build."""
+    import struct
     import tempfile
     out_dir = ROOT / "public" / "og"
     out_dir.mkdir(parents=True, exist_ok=True)
     manifest_path = out_dir / "manifest.json"
     manifest = json.loads(manifest_path.read_text()) if manifest_path.exists() else {}
-    font = (ROOT / "public" / "fonts" / "inter-latin.woff2").as_uri()
     rendered = 0
-    for name, (eyebrow, title) in sorted(OG_CARDS.items()):
-        size = 76 if len(title) <= 40 else 64 if len(title) <= 62 else 54
-        accent = title.split(" for ", 1)[1] if " for " in title else None
-        shown = headline(title, accent) if accent and len(accent) <= 24 else e(title)
-        doc = OG_TEMPLATE.format(font=font, eyebrow=e(eyebrow), title=shown, mark=OG_MARK, size=size)
-        digest = hashlib.sha256(doc.encode()).hexdigest()[:16]
+    for name, (doc, digest) in sorted(OG_CARDS.items()):
         target = out_dir / name
         if manifest.get(name) == digest and target.exists():
             continue
@@ -3775,9 +3956,14 @@ def render_og_cards():
         with tempfile.TemporaryDirectory() as tmp:
             src = pathlib.Path(tmp) / "card.html"
             src.write_text(doc)
+            png = pathlib.Path(tmp) / name
             subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1",
-                            "--window-size=1200,630", f"--screenshot={target}", src.as_uri()],
+                            "--window-size=1200,630", f"--screenshot={png}", src.as_uri()],
                            check=True, capture_output=True, timeout=60)
+            data = png.read_bytes()
+            if not data.startswith(b"\x89PNG\r\n\x1a\n") or struct.unpack(">II", data[16:24]) != (1200, 630):
+                raise SystemExit(f"Expected a 1200x630 PNG for {name}")
+            target.write_bytes(data)
         manifest[name] = digest
         rendered += 1
     for stale in set(manifest) - set(OG_CARDS):
@@ -3866,7 +4052,9 @@ def main():
     hub_pages += [(hub_slug(k, f), *build_hub(k, f)) for (k, f) in LIB["hubs"]]
     out += lib_pages + hub_pages
     check_library({s: b for s, b, *_ in out})
-    for tag, end in (("<title>", "</title>"), ('<meta name="description" content="', '"')):
+    for tag, end in (("<title>", "</title>"), ('<meta name="description" content="', '"'),
+                     ('<meta property="og:title" content="', '"'), ('<meta property="og:description" content="', '"'),
+                     ('<meta property="og:image" content="', '"')):
         seen = {}
         for s_, b, *_ in out:
             v = b.split(tag, 1)[1].split(end, 1)[0]
