@@ -2045,9 +2045,10 @@ def service_ld(slug, name, description):
             "provider": {"@id": ORG_ID}, "areaServed": ["CA", "US"], "url": url(slug)}
 
 
-def rows(slug, items):
-    """Editorial list: big linked rows with an arrow."""
-    li = "".join(f'<a class="row" href="{rel(slug, s)}"><h3>{e(t)}</h3><p>{e(d)}</p><span class="arrow" aria-hidden="true"></span></a>'
+def rows(slug, items, *, heading="h3"):
+    """Use h2 for rows directly under the page title, h3 inside a named section."""
+    li = "".join(f'<a class="row" href="{rel(slug, s)}"><{heading}>{e(t)}</{heading}>'
+                 f'<p>{e(d)}</p><span class="arrow" aria-hidden="true"></span></a>'
                  for s, t, d in items)
     return f'<div class="rows">{li}</div>'
 
@@ -2482,7 +2483,7 @@ def walkthrough_link(slug, c, location, cls="btn btn-ink"):
 
 
 def walkthrough_panel(slug, c, location):
-    return f"""<div class="panel panel-lime"><p class="tag">Concept walkthrough</p><h2>Click through it yourself</h2>
+    return f"""<div class="panel panel-lime"><h2>Try the concept walkthrough</h2>
   <p>A clickable walkthrough of this workflow with invented data and pre-written results. Nothing in it is connected
   to a real system, no AI runs, and nothing you add is uploaded.</p>
   <p>{walkthrough_link(slug, c, location)}</p></div>"""
@@ -2829,7 +2830,7 @@ def build_hub_index(kind):
     desc = f"Browse AI agent use cases {browse.lower()}: each page explains the workflow, what a person decides and what you end up with."
     main = f"""
 {hero(title, desc, "hubs-" + kind, "Use cases", slug=slug, tone="lime", task=("#list", "Browse"))}
-<section class="section" id="list"><div class="wrap">{rows(slug, items)}
+<section class="section" id="list"><div class="wrap">{rows(slug, items, heading="h2")}
 <p class="more"><a class="link" href="{rel(slug, 'use-cases/')}">All use cases&nbsp;<span class="arrow" aria-hidden="true"></span></a></p></div></section>
 {cta_band("hubs-" + kind + "-band")}"""
     return page(slug, title, desc, main, ref="hubs-" + kind, image="public/og/use-cases.png"), title, desc

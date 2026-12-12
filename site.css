@@ -292,7 +292,13 @@ a.card:hover { transform: translateY(-4px); border-color: var(--ink); }
 .rows { border-top: var(--stroke); }
 .row { display: grid; grid-template-columns: 1fr 1.4fr auto; gap: 24px; align-items: center; text-decoration: none;
   padding: 28px 0; border-bottom: var(--stroke); transition: background 0.15s ease; }
-.row h3 { font-size: clamp(1.4rem, 2.6vw, 2.1rem); margin: 0; }
+.row h2, .row h3 {
+  font-size: clamp(1.4rem, 2.6vw, 2.1rem);
+  margin: 0;
+  line-height: 1.2;
+  letter-spacing: -.025em;
+  text-wrap: wrap;
+}
 .row p { margin: 0; color: var(--muted); }
 .row .arrow { font-size: 1.8rem; font-weight: 500; }
 .row:hover { background: var(--lime); }
