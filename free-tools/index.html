@@ -38,13 +38,13 @@
     <main id="main-content" tabindex="-1">
 
 <section class="hero tone-lime hero-compact"><div class="wrap hero-solo"><div class="hero-copy"><p class="eyebrow">Free tools</p><h1>Free tools for deciding <span class="hl">where AI fits</span></h1><p class="lead">No sign-up and nothing to install. Each one takes a couple of minutes and runs in your browser.</p><div class="actions"><a class="btn btn-ink" href="#tools" data-umami-event="page_task" data-umami-event-location="tools">Pick a tool</a><a class="btn btn-ghost" href="https://visionzlab.com/book/#ref=tools" data-contact data-ref="tools" data-umami-event="contact_click" data-umami-event-location="tools">Book a free discovery call</a></div></div></div></section>
-<section class="section" id="tools"><div class="wrap"><div class="sec-head"><p class="eyebrow">Tools</p><h2>Three <span class="hl">free tools</span></h2><p class="intro">A workflow finder, an hours-back calculator and the 4S check. Each runs in your browser, with no sign-up and nothing to install.</p></div><div class="cards cards-uc"><a class="card" href="../free-tools/hours-back-calculator/"><span class="tag">Calculator</span><h3>Hours-back calculator</h3><p>Estimate what one repetitive workflow costs a year, and how much an agent could give back.</p><span class="arrow">→</span></a><a class="card" href="../ai-maturity/"><span class="tag">Self-check</span><h3>The 4S check</h3><p>Eight yes-or-no questions place one workflow at Strategy, Solution, Scale or Sustain.</p><span class="arrow">→</span></a><a class="card" href="#finder"><span class="tag">Finder</span><h3>Workflow finder</h3><p>Describe a task in a few words and see the closest thing we build.</p><span class="arrow">→</span></a></div></div></section>
+<section class="section" id="tools"><div class="wrap"><div class="sec-head"><p class="eyebrow">Tools</p><h2>Three <span class="hl">free tools</span></h2><p class="intro">A workflow finder, an hours-back calculator and the 4S check. Each runs in your browser, with no sign-up and nothing to install.</p></div><div class="cards cards-uc"><a class="card" href="../free-tools/hours-back-calculator/"><span class="tag">Calculator</span><h3>Hours-back calculator</h3><p>Estimate what one repetitive workflow costs a year, and how much an agent could give back.</p><span class="arrow" aria-hidden="true"></span></a><a class="card" href="../ai-maturity/"><span class="tag">Self-check</span><h3>The 4S check</h3><p>Eight yes-or-no questions place one workflow at Strategy, Solution, Scale or Sustain.</p><span class="arrow" aria-hidden="true"></span></a><a class="card" href="#finder"><span class="tag">Finder</span><h3>Workflow finder</h3><p>Describe a task in a few words and see the closest thing we build.</p><span class="arrow" aria-hidden="true"></span></a></div></div></section>
 <section class="section tone-lime" id="finder"><div class="wrap narrow">
-  <div class="sec-head"><p class="eyebrow">Workflow finder</p><h2>What&#x27;s taking <span class="hl">your team&#x27;s time?</span></h2><p class="intro">Describe the task in a few words. We&#x27;ll point you to the closest thing we build. Nothing you type leaves your browser.</p></div>
+  <div class="sec-head"><h2>What&#x27;s taking <span class="hl">your team&#x27;s time?</span></h2><p class="intro">Describe the task in a few words. We&#x27;ll point you to the closest thing we build. Nothing you type leaves your browser.</p></div>
   <form class="panel finder" role="search" aria-label="Workflow finder">
     <label for="finder-q-1" class="tag">The work you'd like off your plate</label>
     <div class="finder-row"><input id="finder-q-1" type="text" maxlength="200" autocomplete="off"
-      placeholder="e.g. typing purchase orders from email into our ERP" />
+      placeholder="Enter orders from email" />
       <button class="btn btn-ink" type="submit">Find it</button></div>
     <div class="chips"><span class="muted small">Try:</span><button type="button" class="chip" data-example>Typing supplier quotes into our system</button><button type="button" class="chip" data-example>Answering the shared inbox</button><button type="button" class="chip" data-example>Chasing renewals and overdue invoices</button><button type="button" class="chip" data-example>Month-end reports in Excel</button></div>
   </form>
@@ -89,7 +89,7 @@
           hits.forEach(function (h) {
             var a = document.createElement('a');
             a.className = 'card'; a.href = h.d.u;
-            a.innerHTML = '<span class="tag">Start here</span><h3></h3><p></p><span class="arrow">→</span>';
+            a.innerHTML = '<span class="tag">Start here</span><h3></h3><p></p><span class="arrow" aria-hidden="true"></span>';
             a.querySelector('h3').textContent = h.d.n; a.querySelector('p').textContent = h.d.l;
             list.appendChild(a);
           });

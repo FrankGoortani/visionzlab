@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T17:51:51Z",
+  "title": "Design System: VisionzLab",
+  "extensions": {
+    "colorMeta": {
+      "lime": {
+        "displayName": "Acid lime",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15% 0.0367 118.5)",
+          "oklch(26% 0.0816 118.5)",
+          "oklch(38% 0.1264 118.5)",
+          "oklch(49% 0.1672 118.5)",
+          "oklch(60% 0.2039 118.5)",
+          "oklch(72% 0.1835 118.5)",
+          "oklch(84% 0.1386 118.5)",
+          "oklch(95% 0.0510 118.5)"
+        ]
+      },
+      "ink": {
+        "displayName": "Deep purple ink",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0138 298.0)",
+          "oklch(26% 0.0306 298.0)",
+          "oklch(38% 0.0474 298.0)",
+          "oklch(49% 0.0626 298.0)",
+          "oklch(60% 0.0764 298.0)",
+          "oklch(72% 0.0688 298.0)",
+          "oklch(84% 0.0520 298.0)",
+          "oklch(95% 0.0191 298.0)"
+        ]
+      },
+      "paper": {
+        "displayName": "Warm paper",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0007 106.5)",
+          "oklch(26% 0.0016 106.5)",
+          "oklch(38% 0.0025 106.5)",
+          "oklch(49% 0.0032 106.5)",
+          "oklch(60% 0.0040 106.5)",
+          "oklch(72% 0.0036 106.5)",
+          "oklch(84% 0.0027 106.5)",
+          "oklch(95% 0.0010 106.5)"
+        ]
+      },
+      "white": {
+        "displayName": "White",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0000 153.4)",
+          "oklch(26% 0.0000 153.4)",
+          "oklch(38% 0.0000 153.4)",
+          "oklch(49% 0.0000 153.4)",
+          "oklch(60% 0.0000 153.4)",
+          "oklch(72% 0.0000 153.4)",
+          "oklch(84% 0.0000 153.4)",
+          "oklch(95% 0.0000 153.4)"
+        ]
+      },
+      "muted": {
+        "displayName": "Muted purple",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0068 303.5)",
+          "oklch(26% 0.0151 303.5)",
+          "oklch(38% 0.0234 303.5)",
+          "oklch(49% 0.0309 303.5)",
+          "oklch(60% 0.0377 303.5)",
+          "oklch(72% 0.0339 303.5)",
+          "oklch(84% 0.0256 303.5)",
+          "oklch(95% 0.0094 303.5)"
+        ]
+      },
+      "line": {
+        "displayName": "Pale grey",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0026 304.1)",
+          "oklch(26% 0.0057 304.1)",
+          "oklch(38% 0.0088 304.1)",
+          "oklch(49% 0.0117 304.1)",
+          "oklch(60% 0.0142 304.1)",
+          "oklch(72% 0.0128 304.1)",
+          "oklch(84% 0.0097 304.1)",
+          "oklch(95% 0.0036 304.1)"
+        ]
+      },
+      "studio-copy": {
+        "displayName": "Light lilac",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0049 302)",
+          "oklch(26% 0.0108 302)",
+          "oklch(38% 0.0167 302)",
+          "oklch(49% 0.0221 302)",
+          "oklch(60% 0.0270 302)",
+          "oklch(72% 0.0243 302)",
+          "oklch(84% 0.0184 302)",
+          "oklch(95% 0.0067 302)"
+        ]
+      },
+      "duration": {
+        "displayName": "Soft lilac",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0063 305)",
+          "oklch(26% 0.0140 305)",
+          "oklch(38% 0.0217 305)",
+          "oklch(49% 0.0287 305)",
+          "oklch(60% 0.0350 305)",
+          "oklch(72% 0.0315 305)",
+          "oklch(84% 0.0238 305)",
+          "oklch(95% 0.0088 305)"
+        ]
+      },
+      "lavender": {
+        "displayName": "Pale lavender",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0029 301)",
+          "oklch(26% 0.0064 301)",
+          "oklch(38% 0.0099 301)",
+          "oklch(49% 0.0131 301)",
+          "oklch(60% 0.0160 301)",
+          "oklch(72% 0.0144 301)",
+          "oklch(84% 0.0109 301)",
+          "oklch(95% 0.0040 301)"
+        ]
+      },
+      "ink-hover": {
+        "displayName": "Dark purple",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.0198 302)",
+          "oklch(26% 0.0440 302)",
+          "oklch(38% 0.0682 302)",
+          "oklch(49% 0.0902 302)",
+          "oklch(60% 0.1100 302)",
+          "oklch(72% 0.0990 302)",
+          "oklch(84% 0.0748 302)",
+          "oklch(95% 0.0275 302)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Studio headline"
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings"
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card titles"
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading text"
+      },
+      "action": {
+        "displayName": "Action",
+        "purpose": "Booking links"
+      },
+      "request": {
+        "displayName": "Request",
+        "purpose": "Incoming email in the sample quote."
+      }
+    },
+    "motion": [
+      {
+        "name": "Booking hover",
+        "value": ".2s ease",
+        "purpose": "Change fill and lift the booking link."
+      },
+      {
+        "name": "Card hover",
+        "value": ".15s ease",
+        "purpose": "Lift linked cards."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "Compact navigation and finder",
+        "value": "1080px"
+      },
+      {
+        "name": "Single-column studio and film",
+        "value": "860px"
+      },
+      {
+        "name": "Stacked actions",
+        "value": "600px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Booking on ink",
+      "kind": "button",
+      "refersTo": "booking-on-ink",
+      "description": "Discovery call on a deep purple background.",
+      "html": "<div class=\"ds-surface\"><a class=\"ds-book\" href=\"/book/\">Book a free discovery call</a></div>",
+      "css": ".ds-surface{padding:16px;background:var(--ink, #16052d)} .ds-book{display:inline-flex;align-items:center;justify-content:center;gap:12px;font:650 1rem/1.4 Inter,sans-serif;text-decoration:none;background:var(--lime, #e1ff3f);color:var(--ink, #16052d);border:1px solid transparent;padding:16px 24px;border-radius:999px;transition:transform .2s ease,background-color .2s ease} .ds-book::after{content:\"\";width:1.18em;height:1.18em;flex:none;background:currentColor;clip-path: polygon(12% 45%,70% 45%,40% 15%,47% 8%,89% 50%,47% 92%,40% 85%,70% 55%,12% 55%);} .ds-book:hover{transform:translateY(-2px);background:var(--white, #fff)} .ds-book:focus-visible{outline:3px solid var(--lime, #e1ff3f);outline-offset:4px} @media(prefers-reduced-motion:reduce){.ds-book{transition:none} .ds-book:hover{transform:none}}"
+    },
+    {
+      "name": "Booking on paper",
+      "kind": "button",
+      "refersTo": "booking-on-paper",
+      "description": "Discovery call on a paper background.",
+      "html": "<div class=\"ds-surface\"><a class=\"ds-book\" href=\"/book/\">Book a free discovery call</a></div>",
+      "css": ".ds-surface{padding:16px;background:var(--paper, #fafaf7)} .ds-book{display:inline-flex;align-items:center;justify-content:center;gap:12px;font:650 1rem/1.4 Inter,sans-serif;text-decoration:none;background:var(--ink, #16052d);color:var(--white, #fff);border:1px solid transparent;padding:16px 24px;border-radius:999px;transition:transform .2s ease,background-color .2s ease} .ds-book::after{content:\"\";width:1.18em;height:1.18em;flex:none;background:currentColor;clip-path: polygon(12% 45%,70% 45%,40% 15%,47% 8%,89% 50%,47% 92%,40% 85%,70% 55%,12% 55%);} .ds-book:hover{transform:translateY(-2px);background:#432667} .ds-book:focus-visible{outline:3px solid var(--ink, #16052d);outline-offset:4px} @media(prefers-reduced-motion:reduce){.ds-book{transition:none} .ds-book:hover{transform:none}}"
+    },
+    {
+      "name": "Navigation links",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Desktop links with the current section underlined.",
+      "html": "<nav class=\"ds-nav\"><a href=\"/services/\" aria-current=\"page\">Services</a><a href=\"/use-cases/\">Use Cases</a><a href=\"/about/\">About</a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;justify-content:center;gap:clamp(20px,2.4vw,38px);background:var(--ink, #16052d);color:var(--white, #fff);min-height:88px} .ds-nav a{font:500 .96rem/1.6 Inter,sans-serif;padding:8px 0;color:inherit;text-decoration:none} .ds-nav a:hover{color:var(--lime, #e1ff3f)} .ds-nav a[aria-current]{text-decoration:underline 4px var(--lime, #e1ff3f);text-underline-offset:6px} .ds-nav a:focus-visible{outline:3px solid var(--lime, #e1ff3f);outline-offset:4px}"
+    },
+    {
+      "name": "Workflow finder",
+      "kind": "input",
+      "refersTo": "finder-input",
+      "description": "Free text search for a workflow.",
+      "html": "<input class=\"ds-input\" aria-label=\"Workflow finder\" type=\"text\" maxlength=\"200\" placeholder=\"Enter orders from email\">",
+      "css": ".ds-input{font:400 1.05rem/1.6 Inter,sans-serif;padding:12px 14px;border:1px solid var(--line, #d9d5df);background:var(--white, #fff);color:var(--ink, #16052d);border-radius:10px} .ds-input:focus-visible{outline:3px solid var(--ink, #16052d);outline-offset:3px} .ds-input::placeholder{color:var(--muted, #51485e);opacity:1}"
+    },
+    {
+      "name": "Example chip",
+      "kind": "chip",
+      "refersTo": "example-chip",
+      "description": "Suggested search below the finder.",
+      "html": "<button class=\"ds-chip\" type=\"button\">Answering the shared inbox</button>",
+      "css": ".ds-chip{font:400 .9rem/1.6 Inter,sans-serif;padding:6px 12px;border:1px solid var(--line, #d9d5df);border-radius:999px;background:var(--paper, #fafaf7);color:var(--ink, #16052d);cursor:pointer} .ds-chip:hover{background:var(--lime, #e1ff3f)} .ds-chip:focus-visible{outline:3px solid var(--ink, #16052d);outline-offset:4px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Workflow Studio",
+    "overview": "A sculpted paper processor gives automation a physical form. The lime star, machine and headline share a dark ground. Technical drawings sit on warm paper so the ink outlines stay crisp.\n\nWide bands of colour separate subjects. Within each band, aligned headings and short paragraphs leave room for the documents, screens and controls that show how the work gets done.",
+    "keyCharacteristics": [
+      "Lime accents on deep purple ink",
+      "Tight Manrope headings above open Inter text",
+      "Physical objects and legible document examples"
+    ],
+    "rules": [
+      {
+        "name": "The Focus Rule",
+        "body": "Use a lime focus ring on ink and an ink ring on light surfaces.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do keep the team experience label beside the single-colour logos.",
+      "Do label concept examples and invented data where they appear."
+    ],
+    "donts": [
+      "Don't put lime text on warm paper.",
+      "Don't replace the workflow illustrations with stock photos or generic robots."
+    ]
+  }
+}

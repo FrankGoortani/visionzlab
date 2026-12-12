@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-12T17:51:41.273Z",
+        "reason": "Codex: VisionzLab DESIGN.md specifies self-hosted Inter for body and controls, paired with Manrope headings. Verified the shared stylesheet on all 17 flagged pages."
+      }
+    ]
+  }
+}

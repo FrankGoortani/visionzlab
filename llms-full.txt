@@ -16,47 +16,21 @@ This file holds the full text of every page on https://visionzlab.com. The index
 
 URL: https://visionzlab.com/
 
-AI agents & automation
+# AI that takes work off your team’s plate.
 
-# AI that takes work off your team's plate.
+We build AI agents that handle paperwork, quotes, orders and follow-ups. Your team approves the decisions that matter.
 
-We build AI-assisted workflows for documents, quotes, orders and follow-up — with your team approving the decisions that matter.
+Book a free discovery call Watch the film 1:20
 
-Book a free discovery call Take the free 4S check
+Where our team has worked
 
-Incoming RFQ Concept example · invented data
+Our experience
 
-Please quote: 40 x 3/4 in ball valve, brass 120 ft 1 in type L copper 6 x pressure gauge 0-100 Need by Friday.
+## One quote request, start to finish.
 
-Requested Catalogue match Status
+Watch one request go from an email to a draft quote. The assistant matches items to your catalogue and flags the one that needs a person to check it.
 
-3/4 in ball valve, brass BV-075-BR OK
-
-1 in type L copper CP-100-L OK
-
-Pressure gauge 0-100 Two possible: PG-100-25, PG-100-40 Check
-
-For a person: Gauge face size is missing, so the line can't be matched.
-
-See how quote intake works →
-
-- 2–4 weeks to a working prototype
-
-- 1 workflow to start with
-
-- Free first discovery session
-
-Our team’s experience
-
-Explore that experience →
-
-Watch · 1:20
-
-## What we do, in 80 seconds.
-
-One quote request, start to finish: what the assistant drafts, what it hands to a person, and how a project starts with one workflow.
-
-Book a free discovery call
+Take the free 4S check
 
 Q: Read the transcript
 
@@ -74,9 +48,27 @@ Your data stays private. It runs in your accounts where possible, and it's never
 
 So let's find it together. Book your free discovery call today, and we'll find the one workflow worth starting with.
 
+Q: Inspect the sample quote
+
+Incoming RFQ Concept example · invented data
+
+Please quote: 40 x 3/4 in ball valve, brass 120 ft 1 in type L copper 6 x pressure gauge 0-100 Need by Friday.
+
+Requested Catalogue match Status
+
+3/4 in ball valve, brass BV-075-BR OK
+
+1 in type L copper CP-100-L OK
+
+Pressure gauge 0-100 Two possible: PG-100-25, PG-100-40 Check
+
+For a person: Gauge face size is missing, so the line can't be matched.
+
+See how quote intake works
+
 Captions are burned in. The narration, music and illustrations are AI-generated; the animation was built in code. The quote example uses invented data.
 
-Workflow finder
+Book a free discovery call
 
 ## What's taking your team's time?
 
@@ -86,13 +78,9 @@ The work you'd like off your plate
 
 Try:
 
-Concept demos
-
 ## Start with one practical workflow.
 
 Three workflows we build often, shown as concept demos with invented data. In each one the assistant prepares the work and a person approves it.
-
-Use case
 
 ### Quote & RFQ Intake
 
@@ -100,23 +88,15 @@ An AI agent that reads incoming RFQs, matches items to your catalogue and drafts
 
 Concept demo · invented data
 
-Use case
-
 ### Order Entry & Exceptions
 
 An AI agent that enters purchase orders from email and PDF, and flags the ones that need a person.
 
 Concept demo · invented data
 
-We move fast
-
 2–4 weeks
 
 From the start of a Discovery Sprint to a working prototype on your own documents, with a costed build plan and a clear go/no‑go.
-
-→
-
-Use case
 
 ### Document Intake
 
@@ -126,7 +106,7 @@ Concept demo · invented data
 
 ### How you stay in control
 
-How we protect your data →
+How we protect your data
 
 - You approve what matters. You choose which steps wait for someone to say yes, such as sending, paying or deleting.
 
@@ -138,15 +118,11 @@ How we protect your data →
 
 See all use cases
 
-Start here
-
 ## The Discovery Sprint
 
 A short, paid sprint on one of your workflows. In 2–4 weeks you get a working prototype, a costed build plan and a clear go/no-go — before you commit to anything bigger.
 
 How the sprint works
-
-Who we help
 
 ## Built for businesses without an AI team.
 
@@ -156,81 +132,61 @@ Businesses where the same paperwork lands every day: quotes, orders, renewals an
 
 AI agents that turn emailed RFQs and purchase orders into draft quotes and entered orders, for your team to approve.
 
-→
-
 ### Machine Shops & Fabricators
 
 An AI first pass on every RFQ: it reads the drawings and models, lists the missing details and drafts the quote, and your estimator approves it.
-
-→
 
 ### Insurance Brokers
 
 AI agents that take submission, certificate and renewal paperwork off your brokers' desks.
 
-→
-
 ### Accountants & Bookkeepers
 
 An AI employee for the routine bookkeeping work — so your team spends its time on clients.
-
-→
 
 ### Small Business
 
 Practical AI for owner-run businesses — start small, keep control, grow from there.
 
-→
-
 ### Mortgage Brokers
 
 Track renewals, organise document requests and prepare follow-ups for your team to review.
-
-→
 
 ### Before You Hire
 
 Before you fill an operations or engineering role, find out which parts AI can take on, and which really need a person.
 
-→
-
 Talk to us about your business
-
-Our approach · the 4S
 
 ## Four stages, one workflow at a time.
 
 We place each workflow at one of four stages, then pick the step that moves it to the next. The 4S check tells you where yours is: eight questions, about two minutes.
 
-01 S1 · Strategy
+### Strategy
 
-### Why AI, and where first?
+Why AI, and where first?
 
 Choose one workflow, one owner and one number. A free discovery session does that with you; a discovery sprint then tests it on your own documents.
 
-→ 02 S2 · Solution
+### Solution
 
-### Does it work on our work?
+Does it work on our work?
 
 Test it on your real work and measure it against today. That's what the discovery sprint is for: a working prototype, measured results and a clear go/no-go.
 
-→ 03 S3 · Scale
+### Scale
 
-### Is it part of the day?
+Is it part of the day?
 
 Connect it to the system where the work ends up, and roll it out to the people who do the work.
 
-→ 04 S4 · Sustain
+### Sustain
 
-### Will it keep working?
+Will it keep working?
 
 Give it an owner and a schedule: regular checks, fixes and updates, with people approving what matters. If the owner is on your team, they learn by doing: watch us build one, build the next with us, run the one after that.
 
-→
-
-Compare the five services → Take the 4S check
-
-Security Review
+Compare the five services Take the 4S check
 
 ## Worried about AI-powered attacks?
 
@@ -238,13 +194,11 @@ We find the gaps attackers try first, explain them in plain English and help you
 
 How the security review works
 
-About VisionzLab
-
 ## An AI studio for businesses without an AI team
 
 VisionzLab is an AI studio based in Ontario, Canada, working with small and mid-sized businesses across Canada and the US. We teach teams to run their own agents, build agents with them, or build and run them for you, always with your people approving the decisions that matter.
 
-Read our guides → About VisionzLab
+Read our guides About VisionzLab
 
 ## Questions
 
@@ -308,31 +262,29 @@ AI Training teaches your team; AI Agent Setup configures agents with you; AI Dev
 
 We teach your team to build and run their own AI agents — so the know-how stays in-house.
 
-→ 02 Guided setup
+02 Guided setup
 
 ### Agent Setup
 
 We set up your first AI agent alongside your team, then hand it over with everything you need to run it.
 
-→ 03 Build
+03 Build
 
 ### AI Development
 
 We design and build a production AI agent or automation to your requirements, at a fixed price, and hand it over.
 
-→ 04 Build & maintain
+04 Build & maintain
 
 ### AI Employee
 
 We organize how your company runs into a company brain you own, then put an always-on AI employee to work on one defined role and keep it working for a monthly fee.
 
-→ 05 Embedded capacity
+05 Embedded capacity
 
 ### AI Team
 
 Senior AI engineering capacity on retainer — building what a new hire would build, without the hire.
-
-→
 
 Also
 
@@ -340,7 +292,7 @@ Also
 
 We find the gaps attackers try first, explain them in plain English and help you close them, with a senior engineer checking every finding.
 
-How the security review works →
+How the security review works
 
 Pricing
 
@@ -438,25 +390,23 @@ After the sprint
 
 We teach your team to build and run their own AI agents — so the know-how stays in-house.
 
-→ 02 Build
+02 Build
 
 ### AI Development
 
 We design and build a production AI agent or automation to your requirements, at a fixed price, and hand it over.
 
-→ 03 Build & maintain
+03 Build & maintain
 
 ### AI Employee
 
 We organize how your company runs into a company brain you own, then put an always-on AI employee to work on one defined role and keep it working for a monthly fee.
 
-→ 04 Embedded capacity
+04 Embedded capacity
 
 ### AI Team
 
 Senior AI engineering capacity on retainer — building what a new hire would build, without the hire.
-
-→
 
 ## Not sure where to start?
 
@@ -492,7 +442,7 @@ You're here if: People use AI tools on their own, but nobody has picked one piec
 
 What helps next: Choose one workflow, one owner and one number. A free discovery session does that with you; a discovery sprint then tests it on your own documents.
 
-How the Discovery Sprint works →
+How the Discovery Sprint works
 
 S2 Does it work on our work?
 
@@ -502,7 +452,7 @@ You're here if: You've chosen the work and maybe tried a tool, a trial or an aut
 
 What helps next: Test it on your real work and measure it against today. That's what the discovery sprint is for: a working prototype, measured results and a clear go/no-go.
 
-How the Discovery Sprint works →
+How the Discovery Sprint works
 
 S3 Is it part of the day?
 
@@ -512,7 +462,7 @@ You're here if: It works and you've measured it, but it's still a side experimen
 
 What helps next: Connect it to the system where the work ends up, and roll it out to the people who do the work.
 
-See AI Development →
+See AI Development
 
 S4 Will it keep working?
 
@@ -522,7 +472,7 @@ You're here if: It's in daily use and connected. What's missing is an owner: som
 
 What helps next: Give it an owner and a schedule: regular checks, fixes and updates, with people approving what matters. If the owner is on your team, they learn by doing: watch us build one, build the next with us, run the one after that.
 
-See AI Employee →
+See AI Employee
 
 ## Why the order matters
 
@@ -608,7 +558,7 @@ Owners and teams who want to do it themselves and need someone to show them how.
 
 Quoted for the agreed sessions before work starts.
 
-Need more? See Agent Setup →
+Need more? See Agent Setup
 
 ## How it works
 
@@ -652,31 +602,29 @@ All services
 
 We teach your team to build and run their own AI agents — so the know-how stays in-house.
 
-→ 02 Guided setup
+02 Guided setup
 
 ### Agent Setup
 
 We set up your first AI agent alongside your team, then hand it over with everything you need to run it.
 
-→ 03 Build
+03 Build
 
 ### AI Development
 
 We design and build a production AI agent or automation to your requirements, at a fixed price, and hand it over.
 
-→ 04 Build & maintain
+04 Build & maintain
 
 ### AI Employee
 
 We organize how your company runs into a company brain you own, then put an always-on AI employee to work on one defined role and keep it working for a monthly fee.
 
-→ 05 Embedded capacity
+05 Embedded capacity
 
 ### AI Team
 
 Senior AI engineering capacity on retainer — building what a new hire would build, without the hire.
-
-→
 
 ## Not sure where to start?
 
@@ -716,7 +664,7 @@ Businesses that want a working agent quickly, and want to own it afterwards.
 
 Quoted for the agreed scope before work starts.
 
-Need more? See AI Development →
+Need more? See AI Development
 
 ## How it works
 
@@ -760,31 +708,29 @@ All services
 
 We teach your team to build and run their own AI agents — so the know-how stays in-house.
 
-→ 02 Guided setup
+02 Guided setup
 
 ### Agent Setup
 
 We set up your first AI agent alongside your team, then hand it over with everything you need to run it.
 
-→ 03 Build
+03 Build
 
 ### AI Development
 
 We design and build a production AI agent or automation to your requirements, at a fixed price, and hand it over.
 
-→ 04 Build & maintain
+04 Build & maintain
 
 ### AI Employee
 
 We organize how your company runs into a company brain you own, then put an always-on AI employee to work on one defined role and keep it working for a monthly fee.
 
-→ 05 Embedded capacity
+05 Embedded capacity
 
 ### AI Team
 
 Senior AI engineering capacity on retainer — building what a new hire would build, without the hire.
-
-→
 
 ## Not sure where to start?
 
@@ -824,7 +770,7 @@ Businesses with a clear use case that off-the-shelf tools can't handle.
 
 A fixed price for a fixed scope, agreed before work starts.
 
-Need more? See AI Employee →
+Need more? See AI Employee
 
 ## How it works
 
@@ -858,31 +804,29 @@ All services
 
 We teach your team to build and run their own AI agents — so the know-how stays in-house.
 
-→ 02 Guided setup
+02 Guided setup
 
 ### Agent Setup
 
 We set up your first AI agent alongside your team, then hand it over with everything you need to run it.
 
-→ 03 Build
+03 Build
 
 ### AI Development
 
 We design and build a production AI agent or automation to your requirements, at a fixed price, and hand it over.
 
-→ 04 Build & maintain
+04 Build & maintain
 
 ### AI Employee
 
 We organize how your company runs into a company brain you own, then put an always-on AI employee to work on one defined role and keep it working for a monthly fee.
 
-→ 05 Embedded capacity
+05 Embedded capacity
 
 ### AI Team
 
 Senior AI engineering capacity on retainer — building what a new hire would build, without the hire.
-
-→
 
 ## Not sure where to start?
 
@@ -934,9 +878,9 @@ One monthly plan based on your team size, with setup included. We agree it befor
 
 - Every step is logged, and a person approves every action that matters
 
-How we protect your data →
+How we protect your data
 
-Need more? See AI Team →
+Need more? See AI Team
 
 ## How it works
 
@@ -992,31 +936,29 @@ All services
 
 We teach your team to build and run their own AI agents — so the know-how stays in-house.
 
-→ 02 Guided setup
+02 Guided setup
 
 ### Agent Setup
 
 We set up your first AI agent alongside your team, then hand it over with everything you need to run it.
 
-→ 03 Build
+03 Build
 
 ### AI Development
 
 We design and build a production AI agent or automation to your requirements, at a fixed price, and hand it over.
 
-→ 04 Build & maintain
+04 Build & maintain
 
 ### AI Employee
 
 We organize how your company runs into a company brain you own, then put an always-on AI employee to work on one defined role and keep it working for a monthly fee.
 
-→ 05 Embedded capacity
+05 Embedded capacity
 
 ### AI Team
 
 Senior AI engineering capacity on retainer — building what a new hire would build, without the hire.
-
-→
 
 ## Not sure where to start?
 
@@ -1088,31 +1030,29 @@ All services
 
 We teach your team to build and run their own AI agents — so the know-how stays in-house.
 
-→ 02 Guided setup
+02 Guided setup
 
 ### Agent Setup
 
 We set up your first AI agent alongside your team, then hand it over with everything you need to run it.
 
-→ 03 Build
+03 Build
 
 ### AI Development
 
 We design and build a production AI agent or automation to your requirements, at a fixed price, and hand it over.
 
-→ 04 Build & maintain
+04 Build & maintain
 
 ### AI Employee
 
 We organize how your company runs into a company brain you own, then put an always-on AI employee to work on one defined role and keep it working for a monthly fee.
 
-→ 05 Embedded capacity
+05 Embedded capacity
 
 ### AI Team
 
 Senior AI engineering capacity on retainer — building what a new hire would build, without the hire.
-
-→
 
 ## Not sure where to start?
 
@@ -1198,7 +1138,7 @@ A fixed fee for the review, agreed before work starts. Fixes are quoted from the
 
 - We tell you plainly when you need a specialist we're not, such as a formal penetration test or an incident response firm
 
-Our security and privacy background →
+Our security and privacy background
 
 ## Questions
 
@@ -1236,31 +1176,29 @@ AI services
 
 We teach your team to build and run their own AI agents — so the know-how stays in-house.
 
-→ 02 Guided setup
+02 Guided setup
 
 ### Agent Setup
 
 We set up your first AI agent alongside your team, then hand it over with everything you need to run it.
 
-→ 03 Build
+03 Build
 
 ### AI Development
 
 We design and build a production AI agent or automation to your requirements, at a fixed price, and hand it over.
 
-→ 04 Build & maintain
+04 Build & maintain
 
 ### AI Employee
 
 We organize how your company runs into a company brain you own, then put an always-on AI employee to work on one defined role and keep it working for a monthly fee.
 
-→ 05 Embedded capacity
+05 Embedded capacity
 
 ### AI Team
 
 Senior AI engineering capacity on retainer — building what a new hire would build, without the hire.
-
-→
 
 ## Not sure where to start?
 
@@ -1294,57 +1232,55 @@ Use case
 
 An AI agent that reads incoming RFQs, matches items to your catalogue and drafts quotes for your team to review.
 
-→ Use case
+Use case
 
 ### Order Entry & Exceptions
 
 An AI agent that enters purchase orders from email and PDF, and flags the ones that need a person.
 
-→ Use case
+Use case
 
 ### Document Intake
 
 An AI agent that reads the documents your team re-keys, and puts the data where it belongs.
 
-→ Use case
+Use case
 
 ### Inbox Triage
 
 An AI agent that sorts incoming messages, routes them using agreed rules and drafts replies for review.
 
-→ Use case
+Use case
 
 ### Renewals & Follow-up
 
 An AI agent that tracks renewal dates in your records and prepares follow-ups for your team to approve.
 
-→ Use case
+Use case
 
 ### Market Intelligence
 
 An AI agent that watches your market and competitors, and turns it into a brief your team reads every week.
 
-→ Use case
+Use case
 
 ### Prospect Research
 
 An AI agent that researches target accounts and drafts account plans, so your team spends its time selling.
 
-→ Use case
+Use case
 
 ### Planning & OKRs
 
 An AI assistant that turns your goals into tracked objectives, and keeps everyone current on progress.
 
-→ Use case
+Use case
 
 ### Financial Reporting
 
 An AI agent that prepares your monthly reporting and drafts the commentary, for your finance team to review.
 
-→
-
-Every use case can be taught, set up with you, built, or built and run for you. See the five ways to work with us →
+Every use case can be taught, set up with you, built, or built and run for you. See the five ways to work with us
 
 Browse
 
@@ -1476,7 +1412,7 @@ Postings for an inside sales associate or quoting coordinator often list duties 
 
 This agent takes on the repetitive part of that list. The judgment calls stay with your people.
 
-Hiring for this role? Read this first →
+Hiring for this role? Read this first
 
 ## Who it's for
 
@@ -1552,13 +1488,11 @@ How to get it
 
 We design and build a production AI agent or automation to your requirements, at a fixed price, and hand it over.
 
-→ 02 Build & maintain
+02 Build & maintain
 
 ### AI Employee
 
 We organize how your company runs into a company brain you own, then put an always-on AI employee to work on one defined role and keep it working for a monthly fee.
-
-→
 
 ## Questions
 
@@ -1584,49 +1518,47 @@ Use case
 
 An AI agent that enters purchase orders from email and PDF, and flags the ones that need a person.
 
-→ Use case
+Use case
 
 ### Document Intake
 
 An AI agent that reads the documents your team re-keys, and puts the data where it belongs.
 
-→ Use case
+Use case
 
 ### Inbox Triage
 
 An AI agent that sorts incoming messages, routes them using agreed rules and drafts replies for review.
 
-→ Use case
+Use case
 
 ### Renewals & Follow-up
 
 An AI agent that tracks renewal dates in your records and prepares follow-ups for your team to approve.
 
-→ Use case
+Use case
 
 ### Market Intelligence
 
 An AI agent that watches your market and competitors, and turns it into a brief your team reads every week.
 
-→ Use case
+Use case
 
 ### Prospect Research
 
 An AI agent that researches target accounts and drafts account plans, so your team spends its time selling.
 
-→ Use case
+Use case
 
 ### Planning & OKRs
 
 An AI assistant that turns your goals into tracked objectives, and keeps everyone current on progress.
 
-→ Use case
+Use case
 
 ### Financial Reporting
 
 An AI agent that prepares your monthly reporting and drafts the commentary, for your finance team to review.
-
-→
 
 ## Not sure where to start?
 
@@ -1670,7 +1602,7 @@ Postings for an order entry clerk or customer service representative often list 
 
 This agent takes on the repetitive part of that list. The judgment calls stay with your people.
 
-Hiring for this role? Read this first →
+Hiring for this role? Read this first
 
 ## Who it's for
 
@@ -1746,13 +1678,11 @@ How to get it
 
 We design and build a production AI agent or automation to your requirements, at a fixed price, and hand it over.
 
-→ 02 Build & maintain
+02 Build & maintain
 
 ### AI Employee
 
 We organize how your company runs into a company brain you own, then put an always-on AI employee to work on one defined role and keep it working for a monthly fee.
-
-→
 
 ## Questions
 
@@ -1778,49 +1708,47 @@ Use case
 
 An AI agent that reads incoming RFQs, matches items to your catalogue and drafts quotes for your team to review.
 
-→ Use case
+Use case
 
 ### Document Intake
 
 An AI agent that reads the documents your team re-keys, and puts the data where it belongs.
 
-→ Use case
+Use case
 
 ### Inbox Triage
 
 An AI agent that sorts incoming messages, routes them using agreed rules and drafts replies for review.
 
-→ Use case
+Use case
 
 ### Renewals & Follow-up
 
 An AI agent that tracks renewal dates in your records and prepares follow-ups for your team to approve.
 
-→ Use case
+Use case
 
 ### Market Intelligence
 
 An AI agent that watches your market and competitors, and turns it into a brief your team reads every week.
 
-→ Use case
+Use case
 
 ### Prospect Research
 
 An AI agent that researches target accounts and drafts account plans, so your team spends its time selling.
 
-→ Use case
+Use case
 
 ### Planning & OKRs
 
 An AI assistant that turns your goals into tracked objectives, and keeps everyone current on progress.
 
-→ Use case
+Use case
 
 ### Financial Reporting
 
 An AI agent that prepares your monthly reporting and drafts the commentary, for your finance team to review.
-
-→
 
 ## Not sure where to start?
 
@@ -1864,7 +1792,7 @@ Postings for a data entry clerk or accounts payable clerk often list duties like
 
 This agent takes on the repetitive part of that list. The judgment calls stay with your people.
 
-Hiring for this role? Read this first →
+Hiring for this role? Read this first
 
 ## Who it's for
 
@@ -1944,19 +1872,17 @@ How to get it
 
 We set up your first AI agent alongside your team, then hand it over with everything you need to run it.
 
-→ 02 Build
+02 Build
 
 ### AI Development
 
 We design and build a production AI agent or automation to your requirements, at a fixed price, and hand it over.
 
-→ 03 Build & maintain
+03 Build & maintain
 
 ### AI Employee
 
 We organize how your company runs into a company brain you own, then put an always-on AI employee to work on one defined role and keep it working for a monthly fee.
-
-→
 
 ## Questions
 
@@ -1982,49 +1908,47 @@ Use case
 
 An AI agent that reads incoming RFQs, matches items to your catalogue and drafts quotes for your team to review.
 
-→ Use case
+Use case
 
 ### Order Entry & Exceptions
 
 An AI agent that enters purchase orders from email and PDF, and flags the ones that need a person.
 
-→ Use case
+Use case
 
 ### Inbox Triage
 
 An AI agent that sorts incoming messages, routes them using agreed rules and drafts replies for review.
 
-→ Use case
+Use case
 
 ### Renewals & Follow-up
 
 An AI agent that tracks renewal dates in your records and prepares follow-ups for your team to approve.
 
-→ Use case
+Use case
 
 ### Market Intelligence
 
 An AI agent that watches your market and competitors, and turns it into a brief your team reads every week.
 
-→ Use case
+Use case
 
 ### Prospect Research
 
 An AI agent that researches target accounts and drafts account plans, so your team spends its time selling.
 
-→ Use case
+Use case
 
 ### Planning & OKRs
 
 An AI assistant that turns your goals into tracked objectives, and keeps everyone current on progress.
 
-→ Use case
+Use case
 
 ### Financial Reporting
 
 An AI agent that prepares your monthly reporting and drafts the commentary, for your finance team to review.
-
-→
 
 ## Not sure where to start?
 
@@ -2096,19 +2020,17 @@ How to get it
 
 We teach your team to build and run their own AI agents — so the know-how stays in-house.
 
-→ 02 Guided setup
+02 Guided setup
 
 ### Agent Setup
 
 We set up your first AI agent alongside your team, then hand it over with everything you need to run it.
 
-→ 03 Build & maintain
+03 Build & maintain
 
 ### AI Employee
 
 We organize how your company runs into a company brain you own, then put an always-on AI employee to work on one defined role and keep it working for a monthly fee.
-
-→
 
 ## Questions
 
@@ -2134,49 +2056,47 @@ Use case
 
 An AI agent that reads incoming RFQs, matches items to your catalogue and drafts quotes for your team to review.
 
-→ Use case
+Use case
 
 ### Order Entry & Exceptions
 
 An AI agent that enters purchase orders from email and PDF, and flags the ones that need a person.
 
-→ Use case
+Use case
 
 ### Document Intake
 
 An AI agent that reads the documents your team re-keys, and puts the data where it belongs.
 
-→ Use case
+Use case
 
 ### Renewals & Follow-up
 
 An AI agent that tracks renewal dates in your records and prepares follow-ups for your team to approve.
 
-→ Use case
+Use case
 
 ### Market Intelligence
 
 An AI agent that watches your market and competitors, and turns it into a brief your team reads every week.
 
-→ Use case
+Use case
 
 ### Prospect Research
 
 An AI agent that researches target accounts and drafts account plans, so your team spends its time selling.
 
-→ Use case
+Use case
 
 ### Planning & OKRs
 
 An AI assistant that turns your goals into tracked objectives, and keeps everyone current on progress.
 
-→ Use case
+Use case
 
 ### Financial Reporting
 
 An AI agent that prepares your monthly reporting and drafts the commentary, for your finance team to review.
-
-→
 
 ## Not sure where to start?
 
@@ -2248,13 +2168,11 @@ How to get it
 
 We set up your first AI agent alongside your team, then hand it over with everything you need to run it.
 
-→ 02 Build & maintain
+02 Build & maintain
 
 ### AI Employee
 
 We organize how your company runs into a company brain you own, then put an always-on AI employee to work on one defined role and keep it working for a monthly fee.
-
-→
 
 ## Questions
 
@@ -2280,49 +2198,47 @@ Use case
 
 An AI agent that reads incoming RFQs, matches items to your catalogue and drafts quotes for your team to review.
 
-→ Use case
+Use case
 
 ### Order Entry & Exceptions
 
 An AI agent that enters purchase orders from email and PDF, and flags the ones that need a person.
 
-→ Use case
+Use case
 
 ### Document Intake
 
 An AI agent that reads the documents your team re-keys, and puts the data where it belongs.
 
-→ Use case
+Use case
 
 ### Inbox Triage
 
 An AI agent that sorts incoming messages, routes them using agreed rules and drafts replies for review.
 
-→ Use case
+Use case
 
 ### Market Intelligence
 
 An AI agent that watches your market and competitors, and turns it into a brief your team reads every week.
 
-→ Use case
+Use case
 
 ### Prospect Research
 
 An AI agent that researches target accounts and drafts account plans, so your team spends its time selling.
 
-→ Use case
+Use case
 
 ### Planning & OKRs
 
 An AI assistant that turns your goals into tracked objectives, and keeps everyone current on progress.
 
-→ Use case
+Use case
 
 ### Financial Reporting
 
 An AI agent that prepares your monthly reporting and drafts the commentary, for your finance team to review.
-
-→
 
 ## Not sure where to start?
 
@@ -2394,19 +2310,17 @@ How to get it
 
 We set up your first AI agent alongside your team, then hand it over with everything you need to run it.
 
-→ 02 Build
+02 Build
 
 ### AI Development
 
 We design and build a production AI agent or automation to your requirements, at a fixed price, and hand it over.
 
-→ 03 Build & maintain
+03 Build & maintain
 
 ### AI Employee
 
 We organize how your company runs into a company brain you own, then put an always-on AI employee to work on one defined role and keep it working for a monthly fee.
-
-→
 
 ## Questions
 
@@ -2432,49 +2346,47 @@ Use case
 
 An AI agent that reads incoming RFQs, matches items to your catalogue and drafts quotes for your team to review.
 
-→ Use case
+Use case
 
 ### Order Entry & Exceptions
 
 An AI agent that enters purchase orders from email and PDF, and flags the ones that need a person.
 
-→ Use case
+Use case
 
 ### Document Intake
 
 An AI agent that reads the documents your team re-keys, and puts the data where it belongs.
 
-→ Use case
+Use case
 
 ### Inbox Triage
 
 An AI agent that sorts incoming messages, routes them using agreed rules and drafts replies for review.
 
-→ Use case
+Use case
 
 ### Renewals & Follow-up
 
 An AI agent that tracks renewal dates in your records and prepares follow-ups for your team to approve.
 
-→ Use case
+Use case
 
 ### Prospect Research
 
 An AI agent that researches target accounts and drafts account plans, so your team spends its time selling.
 
-→ Use case
+Use case
 
 ### Planning & OKRs
 
 An AI assistant that turns your goals into tracked objectives, and keeps everyone current on progress.
 
-→ Use case
+Use case
 
 ### Financial Reporting
 
 An AI agent that prepares your monthly reporting and drafts the commentary, for your finance team to review.
-
-→
 
 ## Not sure where to start?
 
@@ -2544,19 +2456,17 @@ How to get it
 
 We set up your first AI agent alongside your team, then hand it over with everything you need to run it.
 
-→ 02 Build
+02 Build
 
 ### AI Development
 
 We design and build a production AI agent or automation to your requirements, at a fixed price, and hand it over.
 
-→ 03 Build & maintain
+03 Build & maintain
 
 ### AI Employee
 
 We organize how your company runs into a company brain you own, then put an always-on AI employee to work on one defined role and keep it working for a monthly fee.
-
-→
 
 ## Questions
 
@@ -2582,49 +2492,47 @@ Use case
 
 An AI agent that reads incoming RFQs, matches items to your catalogue and drafts quotes for your team to review.
 
-→ Use case
+Use case
 
 ### Order Entry & Exceptions
 
 An AI agent that enters purchase orders from email and PDF, and flags the ones that need a person.
 
-→ Use case
+Use case
 
 ### Document Intake
 
 An AI agent that reads the documents your team re-keys, and puts the data where it belongs.
 
-→ Use case
+Use case
 
 ### Inbox Triage
 
 An AI agent that sorts incoming messages, routes them using agreed rules and drafts replies for review.
 
-→ Use case
+Use case
 
 ### Renewals & Follow-up
 
 An AI agent that tracks renewal dates in your records and prepares follow-ups for your team to approve.
 
-→ Use case
+Use case
 
 ### Market Intelligence
 
 An AI agent that watches your market and competitors, and turns it into a brief your team reads every week.
 
-→ Use case
+Use case
 
 ### Planning & OKRs
 
 An AI assistant that turns your goals into tracked objectives, and keeps everyone current on progress.
 
-→ Use case
+Use case
 
 ### Financial Reporting
 
 An AI agent that prepares your monthly reporting and drafts the commentary, for your finance team to review.
-
-→
 
 ## Not sure where to start?
 
@@ -2696,19 +2604,17 @@ How to get it
 
 We teach your team to build and run their own AI agents — so the know-how stays in-house.
 
-→ 02 Guided setup
+02 Guided setup
 
 ### Agent Setup
 
 We set up your first AI agent alongside your team, then hand it over with everything you need to run it.
 
-→ 03 Build
+03 Build
 
 ### AI Development
 
 We design and build a production AI agent or automation to your requirements, at a fixed price, and hand it over.
-
-→
 
 ## Questions
 
@@ -2734,49 +2640,47 @@ Use case
 
 An AI agent that reads incoming RFQs, matches items to your catalogue and drafts quotes for your team to review.
 
-→ Use case
+Use case
 
 ### Order Entry & Exceptions
 
 An AI agent that enters purchase orders from email and PDF, and flags the ones that need a person.
 
-→ Use case
+Use case
 
 ### Document Intake
 
 An AI agent that reads the documents your team re-keys, and puts the data where it belongs.
 
-→ Use case
+Use case
 
 ### Inbox Triage
 
 An AI agent that sorts incoming messages, routes them using agreed rules and drafts replies for review.
 
-→ Use case
+Use case
 
 ### Renewals & Follow-up
 
 An AI agent that tracks renewal dates in your records and prepares follow-ups for your team to approve.
 
-→ Use case
+Use case
 
 ### Market Intelligence
 
 An AI agent that watches your market and competitors, and turns it into a brief your team reads every week.
 
-→ Use case
+Use case
 
 ### Prospect Research
 
 An AI agent that researches target accounts and drafts account plans, so your team spends its time selling.
 
-→ Use case
+Use case
 
 ### Financial Reporting
 
 An AI agent that prepares your monthly reporting and drafts the commentary, for your finance team to review.
-
-→
 
 ## Not sure where to start?
 
@@ -2848,19 +2752,17 @@ How to get it
 
 We set up your first AI agent alongside your team, then hand it over with everything you need to run it.
 
-→ 02 Build
+02 Build
 
 ### AI Development
 
 We design and build a production AI agent or automation to your requirements, at a fixed price, and hand it over.
 
-→ 03 Build & maintain
+03 Build & maintain
 
 ### AI Employee
 
 We organize how your company runs into a company brain you own, then put an always-on AI employee to work on one defined role and keep it working for a monthly fee.
-
-→
 
 ## Questions
 
@@ -2886,49 +2788,47 @@ Use case
 
 An AI agent that reads incoming RFQs, matches items to your catalogue and drafts quotes for your team to review.
 
-→ Use case
+Use case
 
 ### Order Entry & Exceptions
 
 An AI agent that enters purchase orders from email and PDF, and flags the ones that need a person.
 
-→ Use case
+Use case
 
 ### Document Intake
 
 An AI agent that reads the documents your team re-keys, and puts the data where it belongs.
 
-→ Use case
+Use case
 
 ### Inbox Triage
 
 An AI agent that sorts incoming messages, routes them using agreed rules and drafts replies for review.
 
-→ Use case
+Use case
 
 ### Renewals & Follow-up
 
 An AI agent that tracks renewal dates in your records and prepares follow-ups for your team to approve.
 
-→ Use case
+Use case
 
 ### Market Intelligence
 
 An AI agent that watches your market and competitors, and turns it into a brief your team reads every week.
 
-→ Use case
+Use case
 
 ### Prospect Research
 
 An AI agent that researches target accounts and drafts account plans, so your team spends its time selling.
 
-→ Use case
+Use case
 
 ### Planning & OKRs
 
 An AI assistant that turns your goals into tracked objectives, and keeps everyone current on progress.
-
-→
 
 ## Not sure where to start?
 
@@ -3018,7 +2918,7 @@ Your staff
 
 - Puts each reminder on a calendar that works back from your target date
 
-How we handle your data →
+How we handle your data
 
 Concept walkthrough
 
@@ -3068,37 +2968,35 @@ Core workflows
 
 The assistant reads the book of business, builds the renewal calendar and drafts the outreach, including what each client needs to gather.…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Client document intake
 
 Clients upload slips, statements, combined PDFs and phone photos to the portal. The assistant splits, reads, names and files each one by…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Trial balance first look
 
 The trial balance, GL detail and journal entry listing come in from the client. The assistant applies your firm's rules: movements above…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Mortgage file document chase
 
 Clients send pay stubs, letters and statements by email and upload. The assistant checks each one against the lender's conditions, lists…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Mortgage renewal pipeline
 
 From the book of maturity dates, the assistant builds a 120/90/60-day renewal calendar, checks consent before any email and drafts…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Flexible client reporting
 
 A client asks for their monthly pack in their own layout. The assistant maps the client's ledger to that layout, builds each section…
-
-→
 
 ## Not sure where to start?
 
@@ -3142,21 +3040,19 @@ Where to start
 
 We set up your first AI agent alongside your team, then hand it over with everything you need to run it.
 
-→ 02 Build
+02 Build
 
 ### AI Development
 
 We design and build a production AI agent or automation to your requirements, at a fixed price, and hand it over.
 
-→ 03 Build & maintain
+03 Build & maintain
 
 ### AI Employee
 
 We organize how your company runs into a company brain you own, then put an always-on AI employee to work on one defined role and keep it working for a monthly fee.
 
-→
-
-See all five services →
+See all five services
 
 Use cases
 
@@ -3168,19 +3064,17 @@ Use case
 
 An AI agent that reads incoming RFQs, matches items to your catalogue and drafts quotes for your team to review.
 
-→ Use case
+Use case
 
 ### Order Entry & Exceptions
 
 An AI agent that enters purchase orders from email and PDF, and flags the ones that need a person.
 
-→ Use case
+Use case
 
 ### Document Intake
 
 An AI agent that reads the documents your team re-keys, and puts the data where it belongs.
-
-→
 
 ## Questions
 
@@ -3220,7 +3114,7 @@ We build quoting assistants that do the first pass. They read the request and it
 
 If an off-the-shelf quoting tool already fits your parts, we'll tell you, and help you set it up. Most engagements start with a discovery sprint on twenty of your recent, non-controlled RFQs, measured against what you actually quoted.
 
-Read the white paper: AI Quoting for Machine Shops: A 2026 Field Guide →
+Read the white paper: AI Quoting for Machine Shops: A 2026 Field Guide
 
 Where to start
 
@@ -3232,21 +3126,19 @@ Where to start
 
 We set up your first AI agent alongside your team, then hand it over with everything you need to run it.
 
-→ 02 Build
+02 Build
 
 ### AI Development
 
 We design and build a production AI agent or automation to your requirements, at a fixed price, and hand it over.
 
-→ 03 Build & maintain
+03 Build & maintain
 
 ### AI Employee
 
 We organize how your company runs into a company brain you own, then put an always-on AI employee to work on one defined role and keep it working for a monthly fee.
 
-→
-
-See all five services →
+See all five services
 
 Use cases
 
@@ -3258,19 +3150,17 @@ Use case
 
 An AI agent that reads incoming RFQs, matches items to your catalogue and drafts quotes for your team to review.
 
-→ Use case
+Use case
 
 ### Document Intake
 
 An AI agent that reads the documents your team re-keys, and puts the data where it belongs.
 
-→ Use case
+Use case
 
 ### Inbox Triage
 
 An AI agent that sorts incoming messages, routes them using agreed rules and drafts replies for review.
-
-→
 
 ## Questions
 
@@ -3328,21 +3218,19 @@ Where to start
 
 We set up your first AI agent alongside your team, then hand it over with everything you need to run it.
 
-→ 02 Build
+02 Build
 
 ### AI Development
 
 We design and build a production AI agent or automation to your requirements, at a fixed price, and hand it over.
 
-→ 03 Build & maintain
+03 Build & maintain
 
 ### AI Employee
 
 We organize how your company runs into a company brain you own, then put an always-on AI employee to work on one defined role and keep it working for a monthly fee.
 
-→
-
-See all five services →
+See all five services
 
 Use cases
 
@@ -3354,19 +3242,17 @@ Use case
 
 An AI agent that reads the documents your team re-keys, and puts the data where it belongs.
 
-→ Use case
+Use case
 
 ### Inbox Triage
 
 An AI agent that sorts incoming messages, routes them using agreed rules and drafts replies for review.
 
-→ Use case
+Use case
 
 ### Renewals & Follow-up
 
 An AI agent that tracks renewal dates in your records and prepares follow-ups for your team to approve.
-
-→
 
 More use cases
 
@@ -3378,91 +3264,89 @@ Insurance and mortgage brokerage
 
 Carrier, MGA and exam-booking notices arrive all day. The assistant matches each one to its case, keeps one pending list per case and…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Pre-submission file completeness check
 
 Before a life application goes to the carrier, the assistant cross-checks the needs analysis, reason-why letter, KYC, application and the…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Carrier eDocs and service desk
 
 Carrier eDocs and client service emails land in one queue. The assistant reads each attachment, not just its label, says what action is…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Commercial submission package
 
 A commercial renewal arrives as an application, loss runs and a schedule of values, each in its own format. The assistant pulls out the…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Adjuster report first draft (property claims)
 
 For a property claim, the assistant reads the adjuster's field notes, photo captions and the contractor and mitigation invoices, then…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Group benefits renewal pack
 
 The carrier's renewal letter and the plan's aggregated claims experience arrive. The assistant turns them into the advisor's draft renewal…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Carrier commission statement reconciliation
 
 Each carrier sends its commission statement in its own format. The assistant matches every line to a policy in the broker management…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### In-force change paperwork
 
 Clients ask to change an address, a beneficiary or who owns a policy. The assistant prepares the carrier form and checks it is complete.…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Issued policy vs binder check
 
 When an issued policy arrives, the assistant checks it against the binder and the quote, flags every difference and prepares a renewal…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Endorsement and policy-change intake
 
 Brokers email requests to add a vehicle, add an insured, cancel or renew with changes. The assistant reads each one and prepares the…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Certificate of insurance requests
 
 Venues, landlords and contractors email asking for certificates. The assistant drafts each certificate from the policy record and flags…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Group enrolment forms to carrier
 
 Employers send paper enrolment forms, spreadsheets of changes and termination emails. The assistant extracts the details and prepares…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Bordereaux mapping and checks
 
 Program administrators send monthly premium bordereaux, each in its own layout. The assistant maps every column to the insurer's required…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Underwriting submission triage
 
 Broker submissions and change requests land in the underwriter's queue. The assistant summarises each one, checks it against your appetite…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### P&C renewal list and remarketing
 
 From the book export, the assistant builds the 90-day renewal list, compares each renewal offer with the expiring term and drafts…
-
-→
 
 ## Questions
 
@@ -3512,21 +3396,19 @@ Where to start
 
 We teach your team to build and run their own AI agents — so the know-how stays in-house.
 
-→ 02 Guided setup
+02 Guided setup
 
 ### Agent Setup
 
 We set up your first AI agent alongside your team, then hand it over with everything you need to run it.
 
-→ 03 Build & maintain
+03 Build & maintain
 
 ### AI Employee
 
 We organize how your company runs into a company brain you own, then put an always-on AI employee to work on one defined role and keep it working for a monthly fee.
 
-→
-
-See all five services →
+See all five services
 
 Use cases
 
@@ -3538,25 +3420,23 @@ Use case
 
 See what each client still owes you for year end, with a reminder drafted for your staff to read and send.
 
-→ Use case
+Use case
 
 ### Document Intake
 
 An AI agent that reads the documents your team re-keys, and puts the data where it belongs.
 
-→ Use case
+Use case
 
 ### Inbox Triage
 
 An AI agent that sorts incoming messages, routes them using agreed rules and drafts replies for review.
 
-→ Use case
+Use case
 
 ### Financial Reporting
 
 An AI agent that prepares your monthly reporting and drafts the commentary, for your finance team to review.
-
-→
 
 More use cases
 
@@ -3568,31 +3448,29 @@ Accounting and bookkeeping firms
 
 Clients upload slips, statements, combined PDFs and phone photos to the portal. The assistant splits, reads, names and files each one by…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Trial balance first look
 
 The trial balance, GL detail and journal entry listing come in from the client. The assistant applies your firm's rules: movements above…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Vouching support
 
 The audit senior picks a sample. The assistant finds each supporting document, compares vendor, date, amount and period, traces invoices…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Flexible client reporting
 
 A client asks for their monthly pack in their own layout. The assistant maps the client's ledger to that layout, builds each section…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Receipts to bank reconciliation
 
 A client's receipts and bank statement come in. The assistant matches receipts to bank lines, suggests categories from your rules, and…
-
-→
 
 ## Questions
 
@@ -3640,21 +3518,19 @@ Where to start
 
 We teach your team to build and run their own AI agents — so the know-how stays in-house.
 
-→ 02 Guided setup
+02 Guided setup
 
 ### Agent Setup
 
 We set up your first AI agent alongside your team, then hand it over with everything you need to run it.
 
-→ 03 Build & maintain
+03 Build & maintain
 
 ### AI Employee
 
 We organize how your company runs into a company brain you own, then put an always-on AI employee to work on one defined role and keep it working for a monthly fee.
 
-→
-
-See all five services →
+See all five services
 
 ## Not sure where to start?
 
@@ -3698,21 +3574,19 @@ Where to start
 
 We teach your team to build and run their own AI agents — so the know-how stays in-house.
 
-→ 02 Guided setup
+02 Guided setup
 
 ### Agent Setup
 
 We set up your first AI agent alongside your team, then hand it over with everything you need to run it.
 
-→ 03 Build & maintain
+03 Build & maintain
 
 ### AI Employee
 
 We organize how your company runs into a company brain you own, then put an always-on AI employee to work on one defined role and keep it working for a monthly fee.
 
-→
-
-See all five services →
+See all five services
 
 Use cases
 
@@ -3724,19 +3598,17 @@ Use case
 
 An AI agent that reads the documents your team re-keys, and puts the data where it belongs.
 
-→ Use case
+Use case
 
 ### Inbox Triage
 
 An AI agent that sorts incoming messages, routes them using agreed rules and drafts replies for review.
 
-→ Use case
+Use case
 
 ### Renewals & Follow-up
 
 An AI agent that tracks renewal dates in your records and prepares follow-ups for your team to approve.
-
-→
 
 More use cases
 
@@ -3748,13 +3620,11 @@ Insurance and mortgage brokerage
 
 Clients send pay stubs, letters and statements by email and upload. The assistant checks each one against the lender's conditions, lists…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Mortgage renewal pipeline
 
 From the book of maturity dates, the assistant builds a 120/90/60-day renewal calendar, checks consent before any email and drafts…
-
-→
 
 ## Not sure where to start?
 
@@ -3806,21 +3676,19 @@ Where to start
 
 We design and build a production AI agent or automation to your requirements, at a fixed price, and hand it over.
 
-→ 02 Build & maintain
+02 Build & maintain
 
 ### AI Employee
 
 We organize how your company runs into a company brain you own, then put an always-on AI employee to work on one defined role and keep it working for a monthly fee.
 
-→ 03 Embedded capacity
+03 Embedded capacity
 
 ### AI Team
 
 Senior AI engineering capacity on retainer — building what a new hire would build, without the hire.
 
-→
-
-See all five services →
+See all five services
 
 Use cases
 
@@ -3832,19 +3700,17 @@ Use case
 
 An AI agent that reads incoming RFQs, matches items to your catalogue and drafts quotes for your team to review.
 
-→ Use case
+Use case
 
 ### Order Entry & Exceptions
 
 An AI agent that enters purchase orders from email and PDF, and flags the ones that need a person.
 
-→ Use case
+Use case
 
 ### Document Intake
 
 An AI agent that reads the documents your team re-keys, and puts the data where it belongs.
-
-→
 
 ## Not sure where to start?
 
@@ -3900,7 +3766,7 @@ Approval steps, audit trails and clear limits on what an agent may do are part o
 
 Fixed prices where the scope is clear, and a plain answer when AI isn't the right tool.
 
-See what our team has built →
+See what our team has built
 
 ## Where we work
 
@@ -3910,7 +3776,7 @@ We're based in Ontario, Canada, and work with businesses across Canada and the U
 
 Every engagement starts with our business development lead, and every build is led by our founder.
 
-Meet our VP of Business Development → Meet our founder →
+Meet our VP of Business Development Meet our founder
 
 ## Not sure where to start?
 
@@ -4026,7 +3892,7 @@ VisionzLab doesn't have client case studies of its own yet, and we won't borrow 
 
 Test us on your own work. A Discovery Sprint gives you a working prototype and a clear go/no-go in two to four weeks.
 
-How the sprint works →
+How the sprint works
 
 How we work
 
@@ -4148,37 +4014,25 @@ Each guide answers one buying question in plain English: what to ask, what it in
 
 Eight questions to ask before you hire an AI automation company or consultant, the red flags to watch for, and how to keep the first project small.
 
-→
-
 ### Agent, automation or hire?
 
 A plain decision guide for small businesses: when rules-based automation is enough, when an AI agent with human approval fits, and when the work needs a person.
-
-→
 
 ### Keeping a person in the loop
 
 Let the agent draft and a person send. Where to put the approval step, what the reviewer needs to see, and when it's safe to loosen it.
 
-→
-
 ### AI quoting for machine shops
 
 What AI quoting tools for CNC and fabrication shops do today, what they cost, where they fall short on messy RFQs, and how to test one on your own work.
-
-→
 
 ### The 4S check
 
 Where is your business with AI? Eight questions, about two minutes.
 
-→
-
 ### AI capacity instead of a hire
 
 When an AI engineering team beats adding headcount.
-
-→
 
 ## Not sure where to start?
 
@@ -4270,25 +4124,17 @@ Keep reading
 
 A plain decision guide for small businesses: when rules-based automation is enough, when an AI agent with human approval fits, and when the work needs a person.
 
-→
-
 ### Keeping a person in the loop
 
 Let the agent draft and a person send. Where to put the approval step, what the reviewer needs to see, and when it's safe to loosen it.
-
-→
 
 ### AI quoting for machine shops
 
 What AI quoting tools for CNC and fabrication shops do today, what they cost, where they fall short on messy RFQs, and how to test one on your own work.
 
-→
-
 ### Hours-back calculator
 
 Estimate what one workflow costs a year, and what could come back.
-
-→
 
 ## Not sure where to start?
 
@@ -4364,25 +4210,17 @@ Keep reading
 
 Eight questions to ask before you hire an AI automation company or consultant, the red flags to watch for, and how to keep the first project small.
 
-→
-
 ### Keeping a person in the loop
 
 Let the agent draft and a person send. Where to put the approval step, what the reviewer needs to see, and when it's safe to loosen it.
-
-→
 
 ### AI quoting for machine shops
 
 What AI quoting tools for CNC and fabrication shops do today, what they cost, where they fall short on messy RFQs, and how to test one on your own work.
 
-→
-
 ### Hours-back calculator
 
 Estimate what one workflow costs a year, and what could come back.
-
-→
 
 ## Not sure where to start?
 
@@ -4478,25 +4316,17 @@ Keep reading
 
 Eight questions to ask before you hire an AI automation company or consultant, the red flags to watch for, and how to keep the first project small.
 
-→
-
 ### Agent, automation or hire?
 
 A plain decision guide for small businesses: when rules-based automation is enough, when an AI agent with human approval fits, and when the work needs a person.
-
-→
 
 ### AI quoting for machine shops
 
 What AI quoting tools for CNC and fabrication shops do today, what they cost, where they fall short on messy RFQs, and how to test one on your own work.
 
-→
-
 ### Hours-back calculator
 
 Estimate what one workflow costs a year, and what could come back.
-
-→
 
 ## Not sure where to start?
 
@@ -4642,25 +4472,17 @@ Keep reading
 
 Eight questions to ask before you hire an AI automation company or consultant, the red flags to watch for, and how to keep the first project small.
 
-→
-
 ### Agent, automation or hire?
 
 A plain decision guide for small businesses: when rules-based automation is enough, when an AI agent with human approval fits, and when the work needs a person.
-
-→
 
 ### Keeping a person in the loop
 
 Let the agent draft and a person send. Where to put the approval step, what the reviewer needs to see, and when it's safe to loosen it.
 
-→
-
 ### Hours-back calculator
 
 Estimate what one workflow costs a year, and what could come back.
-
-→
 
 ## Not sure where to start?
 
@@ -4694,21 +4516,17 @@ Calculator
 
 Estimate what one repetitive workflow costs a year, and how much an agent could give back.
 
-→ Self-check
+Self-check
 
 ### The 4S check
 
 Eight yes-or-no questions place one workflow at Strategy, Solution, Scale or Sustain.
 
-→ Finder
+Finder
 
 ### Workflow finder
 
 Describe a task in a few words and see the closest thing we build.
-
-→
-
-Workflow finder
 
 ## What's taking your team's time?
 
@@ -4978,15 +4796,11 @@ Browse Book a free discovery call
 
 An AI employee for the routine bookkeeping work — so your team spends its time on clients.
 
-→
-
 ### Insurance and mortgage brokerage
 
 AI agents that take submission, certificate and renewal paperwork off your brokers' desks.
 
-→
-
-All use cases →
+All use cases
 
 ## Not sure where to start?
 
@@ -5012,39 +4826,27 @@ Browse Book a free discovery call
 
 10 use cases. Finance teams spend their days moving numbers between invoices, statements and the ledger. An AI agent reads the…
 
-→
-
 ### Sales and quoting
 
 8 use cases. Quoting and order work starts with messy requests: emails, PDFs, spreadsheets and phone notes. An AI agent pulls out…
-
-→
 
 ### Customer service
 
 12 use cases. Customer messages arrive through inboxes, portals, chat and the phone, and each one needs the right owner and a…
 
-→
-
 ### Operations and fulfilment
 
 7 use cases. Fulfilment runs on paperwork that has to agree: orders, receiving counts, delivery tickets, schedules and work orders.…
-
-→
 
 ### Compliance, quality and risk
 
 4 use cases. Quality and compliance work is mostly careful checking: is the file complete, does the record match the rule, has…
 
-→
-
 ### Leadership and reporting
 
 3 use cases. Leaders need a clear weekly or monthly picture without someone rebuilding it by hand. An AI agent gathers figures from…
 
-→
-
-All use cases →
+All use cases
 
 ## Not sure where to start?
 
@@ -5070,45 +4872,31 @@ Browse Book a free discovery call
 
 15 use cases. Invoices, forms, scans and emails hold the fields your systems need, buried in different layouts. The agent reads each…
 
-→
-
 ### Matching and reconciliation
 
 10 use cases. Matching work compares one set of records with another: invoices with orders and receipts, payments with open items…
-
-→
 
 ### Checking against your rules
 
 17 use cases. Many reviews are a checklist applied the same way every time. The agent tests each file or record against the rules…
 
-→
-
 ### Sorting and routing
 
 7 use cases. Shared queues fill with requests that belong to different people and carry different urgency. The agent reads each…
-
-→
 
 ### Drafting replies and documents
 
 17 use cases. Replies, reminders, quotes, notices and first drafts of reports take time to write from scratch. The agent writes them…
 
-→
-
 ### Building reports
 
 9 use cases. Recurring reports mean pulling the same figures from several places, laying them out and explaining what moved. The…
-
-→
 
 ### Scheduling and reminders
 
 5 use cases. Renewal dates, expiries, condition deadlines and service visits are easy to miss when they live in many files. The…
 
-→
-
-All use cases →
+All use cases
 
 ## Not sure where to start?
 
@@ -5134,39 +4922,27 @@ Browse Book a free discovery call
 
 4 use cases. A shared inbox mixes questions, requests, complaints and documents, and some of them are urgent. The agent logs each…
 
-→
-
 ### Applications and forms
 
 9 use cases. Applications, enrolments and account-opening forms stall when a page, signature or supporting document is missing. The…
-
-→
 
 ### Renewals and follow-up
 
 9 use cases. Renewals, chases and follow-ups slip when the dates live in a book of business, a spreadsheet or someone's memory. The…
 
-→
-
 ### Statements and reconciliations
 
 4 use cases. Statements and reconciliations compare what someone else says happened with what your books show. The agent compares…
-
-→
 
 ### Month-end close and reporting
 
 5 use cases. Month-end and year-end close means chasing open tasks, explaining movements and building the same pack again. The…
 
-→
-
 ### Management and client reports
 
 4 use cases. Weekly briefs, monthly packs and quarterly reviews pull from the same sources each time. The agent gathers the…
 
-→
-
-All use cases →
+All use cases
 
 ## Not sure where to start?
 
@@ -5200,65 +4976,63 @@ Accounting and bookkeeping firms
 
 Clients upload slips, statements, combined PDFs and phone photos to the portal. The assistant splits, reads, names and files each one by…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Trial balance first look
 
 The trial balance, GL detail and journal entry listing come in from the client. The assistant applies your firm's rules: movements above…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Vouching support
 
 The audit senior picks a sample. The assistant finds each supporting document, compares vendor, date, amount and period, traces invoices…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Flexible client reporting
 
 A client asks for their monthly pack in their own layout. The assistant maps the client's ledger to that layout, builds each section…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Receipts to bank reconciliation
 
 A client's receipts and bank statement come in. The assistant matches receipts to bank lines, suggests categories from your rules, and…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Year-end and tax-season document chase
 
 Before tax season, the assistant compares each client's file with last year's, builds a missing-documents list per client and stages…
 
-→ Core workflows
+Core workflows
 
 ### Document intake
 
 Invoices, bills of lading and forms arrive in every format. The assistant reads them, pulls out the fields your system needs and checks…
 
-→ Core workflows
+Core workflows
 
 ### Financial reporting
 
 At month end the assistant pulls the trial balance and budget, builds the variance table, matches variances to explanations it can find…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Carrier commission statement reconciliation
 
 Each carrier sends its commission statement in its own format. The assistant matches every line to a policy in the broker management…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Bordereaux mapping and checks
 
 Program administrators send monthly premium bordereaux, each in its own layout. The assistant maps every column to the insurer's required…
 
-→
-
 Related Reading and extracting documents Drafting replies and documents Checking against your rules Month-end close and reporting Matching and reconciliation Statements and reconciliations Building reports Customer service Compliance, quality and risk Management and client reports
 
-All use cases →
+All use cases
 
 ## Not sure where to start?
 
@@ -5292,53 +5066,51 @@ Core workflows
 
 Requests for quote arrive by email, PDF and spreadsheet. The assistant matches every line to the catalogue, prices it from the price file…
 
-→ Core workflows
+Core workflows
 
 ### Order entry and exceptions
 
 Purchase orders arrive by email, PDF, the online store and the customer portal, with the odd return mixed in. The assistant enters each…
 
-→ Core workflows
+Core workflows
 
 ### Renewals and follow-up
 
 The assistant reads the book of business, builds the renewal calendar and drafts the outreach, including what each client needs to gather.…
 
-→ Core workflows
+Core workflows
 
 ### Prospect research and account planning
 
 Name a target account. The assistant gathers public sources, builds a profile where every fact has a source, lists recent events and…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Commercial submission package
 
 A commercial renewal arrives as an application, loss runs and a schedule of values, each in its own format. The assistant pulls out the…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Group benefits renewal pack
 
 The carrier's renewal letter and the plan's aggregated claims experience arrive. The assistant turns them into the advisor's draft renewal…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### P&C renewal list and remarketing
 
 From the book export, the assistant builds the 90-day renewal list, compares each renewal offer with the expiring term and drafts…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Mortgage renewal pipeline
 
 From the book of maturity dates, the assistant builds a 120/90/60-day renewal calendar, checks consent before any email and drafts…
 
-→
-
 Related Drafting replies and documents Renewals and follow-up Reading and extracting documents Checking against your rules Scheduling and reminders Matching and reconciliation Customer service Building reports Operations and fulfilment Sorting and routing
 
-All use cases →
+All use cases
 
 ## Not sure where to start?
 
@@ -5372,77 +5144,75 @@ Accounting and bookkeeping firms
 
 Clients upload slips, statements, combined PDFs and phone photos to the portal. The assistant splits, reads, names and files each one by…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Year-end and tax-season document chase
 
 Before tax season, the assistant compares each client's file with last year's, builds a missing-documents list per client and stages…
 
-→ Core workflows
+Core workflows
 
 ### Inbox triage
 
 Messages come into the shared inbox and the front desks of three offices: emails, phone calls and walk-ins. The assistant logs each one…
 
-→ Core workflows
+Core workflows
 
 ### Renewals and follow-up
 
 The assistant reads the book of business, builds the renewal calendar and drafts the outreach, including what each client needs to gather.…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Pending requirements chase desk
 
 Carrier, MGA and exam-booking notices arrive all day. The assistant matches each one to its case, keeps one pending list per case and…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Carrier eDocs and service desk
 
 Carrier eDocs and client service emails land in one queue. The assistant reads each attachment, not just its label, says what action is…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Group benefits renewal pack
 
 The carrier's renewal letter and the plan's aggregated claims experience arrive. The assistant turns them into the advisor's draft renewal…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### In-force change paperwork
 
 Clients ask to change an address, a beneficiary or who owns a policy. The assistant prepares the carrier form and checks it is complete.…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Issued policy vs binder check
 
 When an issued policy arrives, the assistant checks it against the binder and the quote, flags every difference and prepares a renewal…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Endorsement and policy-change intake
 
 Brokers email requests to add a vehicle, add an insured, cancel or renew with changes. The assistant reads each one and prepares the…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Certificate of insurance requests
 
 Venues, landlords and contractors email asking for certificates. The assistant drafts each certificate from the policy record and flags…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Mortgage file document chase
 
 Clients send pay stubs, letters and statements by email and upload. The assistant checks each one against the lender's conditions, lists…
 
-→
-
 Related Drafting replies and documents Checking against your rules Renewals and follow-up Reading and extracting documents Sorting and routing Shared inbox and enquiries Applications and forms Scheduling and reminders Finance and accounting Sales and quoting
 
-All use cases →
+All use cases
 
 ## Not sure where to start?
 
@@ -5476,47 +5246,45 @@ Core workflows
 
 Invoices, bills of lading and forms arrive in every format. The assistant reads them, pulls out the fields your system needs and checks…
 
-→ Core workflows
+Core workflows
 
 ### Order entry and exceptions
 
 Purchase orders arrive by email, PDF, the online store and the customer portal, with the odd return mixed in. The assistant enters each…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Pending requirements chase desk
 
 Carrier, MGA and exam-booking notices arrive all day. The assistant matches each one to its case, keeps one pending list per case and…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Adjuster report first draft (property claims)
 
 For a property claim, the assistant reads the adjuster's field notes, photo captions and the contractor and mitigation invoices, then…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Endorsement and policy-change intake
 
 Brokers email requests to add a vehicle, add an insured, cancel or renew with changes. The assistant reads each one and prepares the…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Group enrolment forms to carrier
 
 Employers send paper enrolment forms, spreadsheets of changes and termination emails. The assistant extracts the details and prepares…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Underwriting submission triage
 
 Broker submissions and change requests land in the underwriter's queue. The assistant summarises each one, checks it against your appetite…
 
-→
-
 Related Reading and extracting documents Checking against your rules Applications and forms Sorting and routing Customer service Drafting replies and documents Finance and accounting Sales and quoting Matching and reconciliation Renewals and follow-up
 
-All use cases →
+All use cases
 
 ## Not sure where to start?
 
@@ -5550,29 +5318,27 @@ Accounting and bookkeeping firms
 
 The audit senior picks a sample. The assistant finds each supporting document, compares vendor, date, amount and period, traces invoices…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Pre-submission file completeness check
 
 Before a life application goes to the carrier, the assistant cross-checks the needs analysis, reason-why letter, KYC, application and the…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Issued policy vs binder check
 
 When an issued policy arrives, the assistant checks it against the binder and the quote, flags every difference and prepares a renewal…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Bordereaux mapping and checks
 
 Program administrators send monthly premium bordereaux, each in its own layout. The assistant maps every column to the insurer's required…
 
-→
-
 Related Matching and reconciliation Checking against your rules Finance and accounting Reading and extracting documents Building reports Month-end close and reporting Applications and forms Customer service Renewals and follow-up Statements and reconciliations
 
-All use cases →
+All use cases
 
 ## Not sure where to start?
 
@@ -5606,23 +5372,21 @@ Core workflows
 
 The assistant watches the competitors and sources you name, notices what changed and writes a weekly brief where every point links to its…
 
-→ Core workflows
+Core workflows
 
 ### Planning and OKRs
 
 Leadership sets the objectives. The assistant turns them into tracked key results with owners, collects progress from your tools every…
 
-→ Core workflows
+Core workflows
 
 ### Financial reporting
 
 At month end the assistant pulls the trial balance and budget, builds the variance table, matches variances to explanations it can find…
 
-→
-
 Related Building reports Management and client reports Finance and accounting Matching and reconciliation Drafting replies and documents Month-end close and reporting
 
-All use cases →
+All use cases
 
 ## Not sure where to start?
 
@@ -5656,95 +5420,93 @@ Accounting and bookkeeping firms
 
 Clients upload slips, statements, combined PDFs and phone photos to the portal. The assistant splits, reads, names and files each one by…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Vouching support
 
 The audit senior picks a sample. The assistant finds each supporting document, compares vendor, date, amount and period, traces invoices…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Receipts to bank reconciliation
 
 A client's receipts and bank statement come in. The assistant matches receipts to bank lines, suggests categories from your rules, and…
 
-→ Core workflows
+Core workflows
 
 ### Quote and RFQ intake
 
 Requests for quote arrive by email, PDF and spreadsheet. The assistant matches every line to the catalogue, prices it from the price file…
 
-→ Core workflows
+Core workflows
 
 ### Document intake
 
 Invoices, bills of lading and forms arrive in every format. The assistant reads them, pulls out the fields your system needs and checks…
 
-→ Core workflows
+Core workflows
 
 ### Order entry and exceptions
 
 Purchase orders arrive by email, PDF, the online store and the customer portal, with the odd return mixed in. The assistant enters each…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Carrier eDocs and service desk
 
 Carrier eDocs and client service emails land in one queue. The assistant reads each attachment, not just its label, says what action is…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Commercial submission package
 
 A commercial renewal arrives as an application, loss runs and a schedule of values, each in its own format. The assistant pulls out the…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Adjuster report first draft (property claims)
 
 For a property claim, the assistant reads the adjuster's field notes, photo captions and the contractor and mitigation invoices, then…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Group benefits renewal pack
 
 The carrier's renewal letter and the plan's aggregated claims experience arrive. The assistant turns them into the advisor's draft renewal…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### In-force change paperwork
 
 Clients ask to change an address, a beneficiary or who owns a policy. The assistant prepares the carrier form and checks it is complete.…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Endorsement and policy-change intake
 
 Brokers email requests to add a vehicle, add an insured, cancel or renew with changes. The assistant reads each one and prepares the…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Group enrolment forms to carrier
 
 Employers send paper enrolment forms, spreadsheets of changes and termination emails. The assistant extracts the details and prepares…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Bordereaux mapping and checks
 
 Program administrators send monthly premium bordereaux, each in its own layout. The assistant maps every column to the insurer's required…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Underwriting submission triage
 
 Broker submissions and change requests land in the underwriter's queue. The assistant summarises each one, checks it against your appetite…
 
-→
-
 Related Checking against your rules Operations and fulfilment Applications and forms Finance and accounting Customer service Sorting and routing Drafting replies and documents Sales and quoting Statements and reconciliations Matching and reconciliation
 
-All use cases →
+All use cases
 
 ## Not sure where to start?
 
@@ -5778,65 +5540,63 @@ Accounting and bookkeeping firms
 
 The audit senior picks a sample. The assistant finds each supporting document, compares vendor, date, amount and period, traces invoices…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Flexible client reporting
 
 A client asks for their monthly pack in their own layout. The assistant maps the client's ledger to that layout, builds each section…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Receipts to bank reconciliation
 
 A client's receipts and bank statement come in. The assistant matches receipts to bank lines, suggests categories from your rules, and…
 
-→ Core workflows
+Core workflows
 
 ### Quote and RFQ intake
 
 Requests for quote arrive by email, PDF and spreadsheet. The assistant matches every line to the catalogue, prices it from the price file…
 
-→ Core workflows
+Core workflows
 
 ### Financial reporting
 
 At month end the assistant pulls the trial balance and budget, builds the variance table, matches variances to explanations it can find…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Pending requirements chase desk
 
 Carrier, MGA and exam-booking notices arrive all day. The assistant matches each one to its case, keeps one pending list per case and…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Pre-submission file completeness check
 
 Before a life application goes to the carrier, the assistant cross-checks the needs analysis, reason-why letter, KYC, application and the…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Carrier commission statement reconciliation
 
 Each carrier sends its commission statement in its own format. The assistant matches every line to a policy in the broker management…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Issued policy vs binder check
 
 When an issued policy arrives, the assistant checks it against the binder and the quote, flags every difference and prepares a renewal…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### P&C renewal list and remarketing
 
 From the book export, the assistant builds the 90-day renewal list, compares each renewal offer with the expiring term and drafts…
 
-→
-
 Related Finance and accounting Drafting replies and documents Month-end close and reporting Compliance, quality and risk Reading and extracting documents Building reports Renewals and follow-up Checking against your rules Management and client reports Statements and reconciliations
 
-All use cases →
+All use cases
 
 ## Not sure where to start?
 
@@ -5870,107 +5630,105 @@ Accounting and bookkeeping firms
 
 The trial balance, GL detail and journal entry listing come in from the client. The assistant applies your firm's rules: movements above…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Year-end and tax-season document chase
 
 Before tax season, the assistant compares each client's file with last year's, builds a missing-documents list per client and stages…
 
-→ Core workflows
+Core workflows
 
 ### Document intake
 
 Invoices, bills of lading and forms arrive in every format. The assistant reads them, pulls out the fields your system needs and checks…
 
-→ Core workflows
+Core workflows
 
 ### Order entry and exceptions
 
 Purchase orders arrive by email, PDF, the online store and the customer portal, with the odd return mixed in. The assistant enters each…
 
-→ Core workflows
+Core workflows
 
 ### Renewals and follow-up
 
 The assistant reads the book of business, builds the renewal calendar and drafts the outreach, including what each client needs to gather.…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Pre-submission file completeness check
 
 Before a life application goes to the carrier, the assistant cross-checks the needs analysis, reason-why letter, KYC, application and the…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Commercial submission package
 
 A commercial renewal arrives as an application, loss runs and a schedule of values, each in its own format. The assistant pulls out the…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Carrier commission statement reconciliation
 
 Each carrier sends its commission statement in its own format. The assistant matches every line to a policy in the broker management…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### In-force change paperwork
 
 Clients ask to change an address, a beneficiary or who owns a policy. The assistant prepares the carrier form and checks it is complete.…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Issued policy vs binder check
 
 When an issued policy arrives, the assistant checks it against the binder and the quote, flags every difference and prepares a renewal…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Endorsement and policy-change intake
 
 Brokers email requests to add a vehicle, add an insured, cancel or renew with changes. The assistant reads each one and prepares the…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Certificate of insurance requests
 
 Venues, landlords and contractors email asking for certificates. The assistant drafts each certificate from the policy record and flags…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Group enrolment forms to carrier
 
 Employers send paper enrolment forms, spreadsheets of changes and termination emails. The assistant extracts the details and prepares…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Bordereaux mapping and checks
 
 Program administrators send monthly premium bordereaux, each in its own layout. The assistant maps every column to the insurer's required…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Underwriting submission triage
 
 Broker submissions and change requests land in the underwriter's queue. The assistant summarises each one, checks it against your appetite…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Mortgage file document chase
 
 Clients send pay stubs, letters and statements by email and upload. The assistant checks each one against the lender's conditions, lists…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Mortgage renewal pipeline
 
 From the book of maturity dates, the assistant builds a 120/90/60-day renewal calendar, checks consent before any email and drafts…
 
-→
-
 Related Reading and extracting documents Applications and forms Drafting replies and documents Customer service Renewals and follow-up Finance and accounting Operations and fulfilment Sales and quoting Building reports Scheduling and reminders
 
-All use cases →
+All use cases
 
 ## Not sure where to start?
 
@@ -6004,47 +5762,45 @@ Accounting and bookkeeping firms
 
 Clients upload slips, statements, combined PDFs and phone photos to the portal. The assistant splits, reads, names and files each one by…
 
-→ Core workflows
+Core workflows
 
 ### Order entry and exceptions
 
 Purchase orders arrive by email, PDF, the online store and the customer portal, with the odd return mixed in. The assistant enters each…
 
-→ Core workflows
+Core workflows
 
 ### Inbox triage
 
 Messages come into the shared inbox and the front desks of three offices: emails, phone calls and walk-ins. The assistant logs each one…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Pending requirements chase desk
 
 Carrier, MGA and exam-booking notices arrive all day. The assistant matches each one to its case, keeps one pending list per case and…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Carrier eDocs and service desk
 
 Carrier eDocs and client service emails land in one queue. The assistant reads each attachment, not just its label, says what action is…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Endorsement and policy-change intake
 
 Brokers email requests to add a vehicle, add an insured, cancel or renew with changes. The assistant reads each one and prepares the…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Underwriting submission triage
 
 Broker submissions and change requests land in the underwriter's queue. The assistant summarises each one, checks it against your appetite…
 
-→
-
 Related Customer service Reading and extracting documents Drafting replies and documents Operations and fulfilment Checking against your rules Shared inbox and enquiries Applications and forms Finance and accounting Statements and reconciliations Sales and quoting
 
-All use cases →
+All use cases
 
 ## Not sure where to start?
 
@@ -6078,107 +5834,105 @@ Accounting and bookkeeping firms
 
 Clients upload slips, statements, combined PDFs and phone photos to the portal. The assistant splits, reads, names and files each one by…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Trial balance first look
 
 The trial balance, GL detail and journal entry listing come in from the client. The assistant applies your firm's rules: movements above…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Flexible client reporting
 
 A client asks for their monthly pack in their own layout. The assistant maps the client's ledger to that layout, builds each section…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Year-end and tax-season document chase
 
 Before tax season, the assistant compares each client's file with last year's, builds a missing-documents list per client and stages…
 
-→ Core workflows
+Core workflows
 
 ### Quote and RFQ intake
 
 Requests for quote arrive by email, PDF and spreadsheet. The assistant matches every line to the catalogue, prices it from the price file…
 
-→ Core workflows
+Core workflows
 
 ### Inbox triage
 
 Messages come into the shared inbox and the front desks of three offices: emails, phone calls and walk-ins. The assistant logs each one…
 
-→ Core workflows
+Core workflows
 
 ### Renewals and follow-up
 
 The assistant reads the book of business, builds the renewal calendar and drafts the outreach, including what each client needs to gather.…
 
-→ Core workflows
+Core workflows
 
 ### Prospect research and account planning
 
 Name a target account. The assistant gathers public sources, builds a profile where every fact has a source, lists recent events and…
 
-→ Core workflows
+Core workflows
 
 ### Financial reporting
 
 At month end the assistant pulls the trial balance and budget, builds the variance table, matches variances to explanations it can find…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Pending requirements chase desk
 
 Carrier, MGA and exam-booking notices arrive all day. The assistant matches each one to its case, keeps one pending list per case and…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Carrier eDocs and service desk
 
 Carrier eDocs and client service emails land in one queue. The assistant reads each attachment, not just its label, says what action is…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Adjuster report first draft (property claims)
 
 For a property claim, the assistant reads the adjuster's field notes, photo captions and the contractor and mitigation invoices, then…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### In-force change paperwork
 
 Clients ask to change an address, a beneficiary or who owns a policy. The assistant prepares the carrier form and checks it is complete.…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Certificate of insurance requests
 
 Venues, landlords and contractors email asking for certificates. The assistant drafts each certificate from the policy record and flags…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### P&C renewal list and remarketing
 
 From the book export, the assistant builds the 90-day renewal list, compares each renewal offer with the expiring term and drafts…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Mortgage file document chase
 
 Clients send pay stubs, letters and statements by email and upload. The assistant checks each one against the lender's conditions, lists…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Mortgage renewal pipeline
 
 From the book of maturity dates, the assistant builds a 120/90/60-day renewal calendar, checks consent before any email and drafts…
 
-→
-
 Related Customer service Checking against your rules Renewals and follow-up Finance and accounting Reading and extracting documents Matching and reconciliation Scheduling and reminders Sales and quoting Sorting and routing Building reports
 
-All use cases →
+All use cases
 
 ## Not sure where to start?
 
@@ -6212,59 +5966,57 @@ Accounting and bookkeeping firms
 
 The trial balance, GL detail and journal entry listing come in from the client. The assistant applies your firm's rules: movements above…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Flexible client reporting
 
 A client asks for their monthly pack in their own layout. The assistant maps the client's ledger to that layout, builds each section…
 
-→ Core workflows
+Core workflows
 
 ### Market intelligence
 
 The assistant watches the competitors and sources you name, notices what changed and writes a weekly brief where every point links to its…
 
-→ Core workflows
+Core workflows
 
 ### Prospect research and account planning
 
 Name a target account. The assistant gathers public sources, builds a profile where every fact has a source, lists recent events and…
 
-→ Core workflows
+Core workflows
 
 ### Planning and OKRs
 
 Leadership sets the objectives. The assistant turns them into tracked key results with owners, collects progress from your tools every…
 
-→ Core workflows
+Core workflows
 
 ### Financial reporting
 
 At month end the assistant pulls the trial balance and budget, builds the variance table, matches variances to explanations it can find…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Group benefits renewal pack
 
 The carrier's renewal letter and the plan's aggregated claims experience arrive. The assistant turns them into the advisor's draft renewal…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Issued policy vs binder check
 
 When an issued policy arrives, the assistant checks it against the binder and the quote, flags every difference and prepares a renewal…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Bordereaux mapping and checks
 
 Program administrators send monthly premium bordereaux, each in its own layout. The assistant maps every column to the insurer's required…
 
-→
-
 Related Finance and accounting Drafting replies and documents Management and client reports Checking against your rules Month-end close and reporting Matching and reconciliation Leadership and reporting Sales and quoting Customer service Reading and extracting documents
 
-All use cases →
+All use cases
 
 ## Not sure where to start?
 
@@ -6298,35 +6050,33 @@ Accounting and bookkeeping firms
 
 Before tax season, the assistant compares each client's file with last year's, builds a missing-documents list per client and stages…
 
-→ Core workflows
+Core workflows
 
 ### Inbox triage
 
 Messages come into the shared inbox and the front desks of three offices: emails, phone calls and walk-ins. The assistant logs each one…
 
-→ Core workflows
+Core workflows
 
 ### Renewals and follow-up
 
 The assistant reads the book of business, builds the renewal calendar and drafts the outreach, including what each client needs to gather.…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### P&C renewal list and remarketing
 
 From the book export, the assistant builds the 90-day renewal list, compares each renewal offer with the expiring term and drafts…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Mortgage renewal pipeline
 
 From the book of maturity dates, the assistant builds a 120/90/60-day renewal calendar, checks consent before any email and drafts…
 
-→
-
 Related Drafting replies and documents Renewals and follow-up Customer service Checking against your rules Sales and quoting Finance and accounting Sorting and routing Shared inbox and enquiries Matching and reconciliation
 
-All use cases →
+All use cases
 
 ## Not sure where to start?
 
@@ -6360,29 +6110,27 @@ Core workflows
 
 Messages come into the shared inbox and the front desks of three offices: emails, phone calls and walk-ins. The assistant logs each one…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Carrier eDocs and service desk
 
 Carrier eDocs and client service emails land in one queue. The assistant reads each attachment, not just its label, says what action is…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Endorsement and policy-change intake
 
 Brokers email requests to add a vehicle, add an insured, cancel or renew with changes. The assistant reads each one and prepares the…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Certificate of insurance requests
 
 Venues, landlords and contractors email asking for certificates. The assistant drafts each certificate from the policy record and flags…
 
-→
-
 Related Customer service Sorting and routing Drafting replies and documents Reading and extracting documents Checking against your rules Scheduling and reminders Operations and fulfilment Applications and forms
 
-All use cases →
+All use cases
 
 ## Not sure where to start?
 
@@ -6416,59 +6164,57 @@ Core workflows
 
 Invoices, bills of lading and forms arrive in every format. The assistant reads them, pulls out the fields your system needs and checks…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Pending requirements chase desk
 
 Carrier, MGA and exam-booking notices arrive all day. The assistant matches each one to its case, keeps one pending list per case and…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Pre-submission file completeness check
 
 Before a life application goes to the carrier, the assistant cross-checks the needs analysis, reason-why letter, KYC, application and the…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Commercial submission package
 
 A commercial renewal arrives as an application, loss runs and a schedule of values, each in its own format. The assistant pulls out the…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### In-force change paperwork
 
 Clients ask to change an address, a beneficiary or who owns a policy. The assistant prepares the carrier form and checks it is complete.…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Endorsement and policy-change intake
 
 Brokers email requests to add a vehicle, add an insured, cancel or renew with changes. The assistant reads each one and prepares the…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Group enrolment forms to carrier
 
 Employers send paper enrolment forms, spreadsheets of changes and termination emails. The assistant extracts the details and prepares…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Underwriting submission triage
 
 Broker submissions and change requests land in the underwriter's queue. The assistant summarises each one, checks it against your appetite…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Mortgage file document chase
 
 Clients send pay stubs, letters and statements by email and upload. The assistant checks each one against the lender's conditions, lists…
 
-→
-
 Related Checking against your rules Reading and extracting documents Operations and fulfilment Customer service Drafting replies and documents Sorting and routing Renewals and follow-up Matching and reconciliation Finance and accounting Compliance, quality and risk
 
-All use cases →
+All use cases
 
 ## Not sure where to start?
 
@@ -6502,59 +6248,57 @@ Accounting and bookkeeping firms
 
 Before tax season, the assistant compares each client's file with last year's, builds a missing-documents list per client and stages…
 
-→ Core workflows
+Core workflows
 
 ### Renewals and follow-up
 
 The assistant reads the book of business, builds the renewal calendar and drafts the outreach, including what each client needs to gather.…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Pending requirements chase desk
 
 Carrier, MGA and exam-booking notices arrive all day. The assistant matches each one to its case, keeps one pending list per case and…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Commercial submission package
 
 A commercial renewal arrives as an application, loss runs and a schedule of values, each in its own format. The assistant pulls out the…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Group benefits renewal pack
 
 The carrier's renewal letter and the plan's aggregated claims experience arrive. The assistant turns them into the advisor's draft renewal…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Issued policy vs binder check
 
 When an issued policy arrives, the assistant checks it against the binder and the quote, flags every difference and prepares a renewal…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### P&C renewal list and remarketing
 
 From the book export, the assistant builds the 90-day renewal list, compares each renewal offer with the expiring term and drafts…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Mortgage file document chase
 
 Clients send pay stubs, letters and statements by email and upload. The assistant checks each one against the lender's conditions, lists…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Mortgage renewal pipeline
 
 From the book of maturity dates, the assistant builds a 120/90/60-day renewal calendar, checks consent before any email and drafts…
 
-→
-
 Related Customer service Checking against your rules Drafting replies and documents Sales and quoting Scheduling and reminders Matching and reconciliation Applications and forms Reading and extracting documents Building reports Finance and accounting
 
-All use cases →
+All use cases
 
 ## Not sure where to start?
 
@@ -6588,29 +6332,27 @@ Accounting and bookkeeping firms
 
 Clients upload slips, statements, combined PDFs and phone photos to the portal. The assistant splits, reads, names and files each one by…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Receipts to bank reconciliation
 
 A client's receipts and bank statement come in. The assistant matches receipts to bank lines, suggests categories from your rules, and…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Carrier commission statement reconciliation
 
 Each carrier sends its commission statement in its own format. The assistant matches every line to a policy in the broker management…
 
-→ Insurance and mortgage brokerage
+Insurance and mortgage brokerage
 
 ### Bordereaux mapping and checks
 
 Program administrators send monthly premium bordereaux, each in its own layout. The assistant maps every column to the insurer's required…
 
-→
-
 Related Finance and accounting Reading and extracting documents Matching and reconciliation Checking against your rules Customer service Sorting and routing Drafting replies and documents Month-end close and reporting Compliance, quality and risk Building reports
 
-All use cases →
+All use cases
 
 ## Not sure where to start?
 
@@ -6644,35 +6386,33 @@ Accounting and bookkeeping firms
 
 The trial balance, GL detail and journal entry listing come in from the client. The assistant applies your firm's rules: movements above…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Vouching support
 
 The audit senior picks a sample. The assistant finds each supporting document, compares vendor, date, amount and period, traces invoices…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Flexible client reporting
 
 A client asks for their monthly pack in their own layout. The assistant maps the client's ledger to that layout, builds each section…
 
-→ Accounting and bookkeeping firms
+Accounting and bookkeeping firms
 
 ### Receipts to bank reconciliation
 
 A client's receipts and bank statement come in. The assistant matches receipts to bank lines, suggests categories from your rules, and…
 
-→ Core workflows
+Core workflows
 
 ### Financial reporting
 
 At month end the assistant pulls the trial balance and budget, builds the variance table, matches variances to explanations it can find…
 
-→
-
 Related Finance and accounting Matching and reconciliation Building reports Drafting replies and documents Reading and extracting documents Management and client reports Checking against your rules Compliance, quality and risk Statements and reconciliations Leadership and reporting
 
-All use cases →
+All use cases
 
 ## Not sure where to start?
 
@@ -6706,29 +6446,27 @@ Accounting and bookkeeping firms
 
 A client asks for their monthly pack in their own layout. The assistant maps the client's ledger to that layout, builds each section…
 
-→ Core workflows
+Core workflows
 
 ### Market intelligence
 
 The assistant watches the competitors and sources you name, notices what changed and writes a weekly brief where every point links to its…
 
-→ Core workflows
+Core workflows
 
 ### Planning and OKRs
 
 Leadership sets the objectives. The assistant turns them into tracked key results with owners, collects progress from your tools every…
 
-→ Core workflows
+Core workflows
 
 ### Financial reporting
 
 At month end the assistant pulls the trial balance and budget, builds the variance table, matches variances to explanations it can find…
 
-→
-
 Related Building reports Leadership and reporting Finance and accounting Matching and reconciliation Drafting replies and documents Month-end close and reporting
 
-All use cases →
+All use cases
 
 ## Not sure where to start?
 

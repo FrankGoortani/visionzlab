@@ -3,6 +3,9 @@
 exclude:
   - AGENTS.md
   - CLAUDE.md
+  - DESIGN.md
+  - PRODUCT.md
+  - .impeccable/
   - tools/
   - _config.yml
   - .github/
