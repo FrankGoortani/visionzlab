@@ -47,6 +47,8 @@ Use cases (`USE_CASES`) and industry pages (`PLAYS`) are added continuously. Eac
 the same URL, so the two never compete in search. Link it from the industry page's `uses` and add a `FINDER` entry.
 Landings stay out of the footer and the featured list, and their analytics locations start with `lp-`.
 
+**`/how-we-build/`** (`BUILD`) is for technical readers: always a range of options per layer, never a house stack.
+
 Who we serve (`WHO_WE_SERVE`) and the pricing model (`PRICING_SUMMARY`, per-tier `priced`) are stated once and reused.
 Never publish rates.
 

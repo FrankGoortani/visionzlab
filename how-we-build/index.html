@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>How We Build AI Agents and Automations | VisionzLab</title>
+    <meta name="description" content="For technical readers: what we build, the models, clouds and tools we can work with, how the parts fit together and how we test before go-live." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://visionzlab.com/how-we-build/" />
+    <link rel="alternate" type="application/rss+xml" title="VisionzLab guides" href="https://visionzlab.com/guides/feed.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_CA" />
+    <meta property="og:site_name" content="VisionzLab" />
+    <meta property="og:title" content="Built around your systems | VisionzLab" />
+    <meta property="og:description" content="For technical readers: what we build, the models, clouds and tools we can work with, how the parts fit together and how we test before go-live." />
+    <meta property="og:url" content="https://visionzlab.com/how-we-build/" />
+    <meta property="og:image" content="https://visionzlab.com/public/og/how-we-build.png?v=26722367f4c0c612" />
+    <meta property="og:image:secure_url" content="https://visionzlab.com/public/og/how-we-build.png?v=26722367f4c0c612" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="VisionzLab. Built around your systems. A yellow machine turns paperwork into a checked document." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Built around your systems | VisionzLab" />
+    <meta name="twitter:description" content="For technical readers: what we build, the models, clouds and tools we can work with, how the parts fit together and how we test before go-live." />
+    <meta name="twitter:image" content="https://visionzlab.com/public/og/how-we-build.png?v=26722367f4c0c612" />
+    <meta name="twitter:image:alt" content="VisionzLab. Built around your systems. A yellow machine turns paperwork into a checked document." />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cg%20fill%3D%22%23E1FF3F%22%20stroke%3D%22%2316052D%22%20stroke-width%3D%223.5%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M38%2027%20Q49.22%2048.78%2071%2060%20Q49.22%2071.22%2038%2093%20Q26.78%2071.22%205%2060%20Q26.78%2048.78%2038%2027%20Z%22/%3E%3Cpath%20d%3D%22M79%209%20Q84.1%2018.9%2094%2024%20Q84.1%2029.1%2079%2039%20Q73.9%2029.1%2064%2024%20Q73.9%2018.9%2079%209%20Z%22/%3E%3C/g%3E%3C/svg%3E" />
+    <link rel="apple-touch-icon" href="https://visionzlab.com/public/logo.png" />
+    <link rel="preload" href="../public/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../site.css" />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://visionzlab.com/#organization", "name": "VisionzLab", "alternateName": ["Visionz Lab", "VisionZ Lab", "VisionzLab AI", "visionzlab.com"], "slogan": "AI that takes work off your team's plate.", "url": "https://visionzlab.com/", "logo": {"@type": "ImageObject", "url": "https://visionzlab.com/public/logo.png"}, "image": "https://visionzlab.com/public/og/home.png", "knowsAbout": ["AI agents", "Business process automation", "AI training for small businesses", "Document intake automation", "Order entry automation", "AI workflow design", "Cybersecurity reviews for small businesses", "Vulnerability remediation", "AI tool security and data access"], "sameAs": ["https://www.linkedin.com/company/visionzlab-ai/", "https://www.youtube.com/@visionzlab", "https://www.instagram.com/visionzlabs/", "https://www.facebook.com/visionzlab", "https://www.tiktok.com/@visionzlab"], "description": "VisionzLab helps small and mid-sized businesses put AI to work \u2014 from teaching teams to build their own agents to building and running AI employees.", "legalName": "VisionZone One Consulting Inc.", "email": "hello@visionzlab.com", "areaServed": ["CA", "US"], "founder": {"@id": "https://visionzlab.com/team/frank-goortani/#person"}, "address": {"@type": "PostalAddress", "addressRegion": "ON", "addressCountry": "CA"}, "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "asal@visionzlab.com", "areaServed": ["CA", "US"], "availableLanguage": ["en"]}, {"@type": "ContactPoint", "contactType": "customer support", "email": "hello@visionzlab.com", "areaServed": ["CA", "US"], "availableLanguage": ["en"]}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which technology stack do you use?", "acceptedAnswer": {"@type": "Answer", "text": "The one that fits. We work across the main AI model providers, the major clouds, Microsoft's low-code tools and custom code. The discovery call covers what you run today, and the Discovery Sprint ends with a written design you can show your IT team."}}, {"@type": "Question", "name": "Are we locked in to one AI model or vendor?", "acceptedAnswer": {"@type": "Answer", "text": "We design to avoid it. The model is a replaceable part, and the code, prompts and configuration are yours. Low-code tools do tie a flow to their platform, and we tell you that before you choose one."}}, {"@type": "Question", "name": "What if our system has no API?", "acceptedAnswer": {"@type": "Answer", "text": "There's often another way in, such as an export and import, a database view or a watched folder. If there's no safe way to connect, we say so before you spend money on a build."}}, {"@type": "Question", "name": "Can our IT team or provider be involved?", "acceptedAnswer": {"@type": "Answer", "text": "Please bring them. They can join the discovery call, review the design and the permissions, and take over the running if you want that."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://visionzlab.com/"}, {"@type": "ListItem", "position": 2, "name": "How We Build AI Agents and Automations", "item": "https://visionzlab.com/how-we-build/"}]}]}</script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="top">
+      <div class="wrap top-in">
+        <a class="brand" href="../"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><g fill="#E1FF3F" stroke="#16052D" stroke-width="3.5" stroke-linejoin="round"><path d="M38 27 Q49.22 48.78 71 60 Q49.22 71.22 38 93 Q26.78 71.22 5 60 Q26.78 48.78 38 27 Z"/><path d="M79 9 Q84.1 18.9 94 24 Q84.1 29.1 79 39 Q73.9 29.1 64 24 Q73.9 18.9 79 9 Z"/></g></svg>VisionzLab</a>
+        <nav class="nav" aria-label="Main navigation"><a href="../services/">Services</a><a href="../use-cases/">Use Cases</a><a href="../discovery-sprint/">Discovery Sprint</a><a href="../experience/">Experience</a><a href="../about/">About</a><a class="btn btn-sm" href="https://visionzlab.com/book/#ref=how-nav" data-contact data-ref="how-nav" data-umami-event="contact_click" data-umami-event-location="how-nav">Book a free discovery call</a></nav>
+        <details class="mobile-menu"><summary>Menu</summary>
+          <nav aria-label="Mobile navigation"><a href="../services/">Services</a><a href="../use-cases/">Use Cases</a><a href="../discovery-sprint/">Discovery Sprint</a><a href="../experience/">Experience</a><a href="../about/">About</a><a class="btn btn-sm" href="https://visionzlab.com/book/#ref=how-nav" data-contact data-ref="how-nav" data-umami-event="contact_click" data-umami-event-location="how-nav">Book a free discovery call</a></nav>
+        </details>
+      </div>
+    </header>
+    <main id="main-content" tabindex="-1">
+
+<section class="hero tone-paper"><div class="wrap hero-split"><div class="hero-copy"><p class="eyebrow">How we build</p><h1>We build around your systems, <span class="hl">not our favourite tools</span></h1><p class="lead">This page is for the person who asks how it works. We don&#x27;t sell a platform, so every design starts with what you already run, what your data allows and what your team can look after.</p><div class="actions"><a class="btn" href="https://visionzlab.com/book/#ref=how" data-contact data-ref="how" data-umami-event="contact_click" data-umami-event-location="how">Book a free discovery call</a><a class="btn btn-ghost" href="../demo/quote-rfq-intake/" data-umami-event="demo_open" data-umami-event-location="how-hero">Try a walkthrough</a></div></div><div class="frame"><img src="../public/art/lab.webp" alt="Isometric illustration of a small AI studio workspace" width="900" height="900" fetchpriority="high" decoding="async" /></div></div></section>
+<section class="section tone-lime"><div class="wrap"><div class="sec-head"><p class="eyebrow">Capabilities</p><h2>What we <span class="hl">can build</span></h2></div>
+<div class="cards cards-problems"><div class="card card-static"><h3>Read messy documents</h3><p>PDFs, scans, phone photos, spreadsheets and emails turned into checked, structured data, with a link back to the source.</p></div><div class="card card-static"><h3>Answer from your own knowledge</h3><p>Search and answers over your policies, files and records. Each answer shows where it came from and respects who may see what.</p></div><div class="card card-static"><h3>Match and check</h3><p>Compare orders, invoices, statements and files against each other and against your rules, then list the exceptions.</p></div><div class="card card-static"><h3>Run multi-step work</h3><p>Agents that look things up, use your tools, draft the result and stop where a person needs to decide.</p></div><div class="card card-static"><h3>Connect systems</h3><p>APIs, webhooks, databases, shared mailboxes, file drops and exports, including older systems that were never built for AI.</p></div><div class="card card-static"><h3>Give people a place to approve</h3><p>Review steps in the tools your team already has open, or a small web app when the work needs one.</p></div></div></div></section>
+<section class="section"><div class="wrap"><div class="sec-head"><p class="eyebrow">Flexibility</p><h2>A choice at <span class="hl">every layer</span></h2><p class="intro">The names are examples our team has the background to work with, not a fixed list. If you run something else, ask.</p></div>
+<div class="layers-wrap"><table class="layers"><thead><tr><th scope="col">Layer</th><th scope="col">Options</th>
+<th scope="col">What decides it</th></tr></thead><tbody><tr><th scope="row">AI models</th><td data-label="Options">Commercial models from providers such as OpenAI, Anthropic, Google and Mistral, or open-weight models run privately. One system can use several.</td><td data-label="What decides it">Accuracy on your samples, privacy, speed, running cost</td></tr><tr><th scope="row">Workflow</th><td data-label="Options">Low-code such as Microsoft Power Platform and Copilot Studio, agent frameworks such as LangGraph, durable workflow engines such as Temporal, or plain code.</td><td data-label="What decides it">Who will look after it, and how complex the steps are</td></tr><tr><th scope="row">Where it runs</th><td data-label="Options">Your Microsoft 365 or Google Workspace, your Azure, AWS or Google Cloud account, or your own server.</td><td data-label="What decides it">Where your data may live, and what you already pay for</td></tr><tr><th scope="row">Connections</th><td data-label="Options">An API where there is one. Otherwise a database view, a scheduled export and import, or a watched folder or mailbox.</td><td data-label="What decides it">What your system allows, and how fresh the data must be</td></tr><tr><th scope="row">Custom code</th><td data-label="Options">Python, TypeScript, C#/.NET, Java or Go, with web screens where they&#x27;re needed.</td><td data-label="What decides it">What your own developers or IT provider can maintain</td></tr><tr><th scope="row">Approvals and logs</th><td data-label="Options">Email, chat, a spreadsheet, your existing system or a small review screen.</td><td data-label="What decides it">Where your team already works, and what your auditors ask for</td></tr></tbody></table></div></div></section>
+<section class="section tone-lime"><div class="wrap"><div class="sec-head"><p class="eyebrow">Same job, different setups</p><h2>One workflow, built <span class="hl">three ways</span></h2><p class="intro">Take order entry: orders arrive by email and end up in your ERP. These are illustrations, not client projects.</p></div>
+<div class="sample sample-even"><div class="panel"><h3>Inside Microsoft 365</h3><p>Orders arrive in a shared mailbox. A low-code flow reads them, checks them against your price list and asks for approval in the tools your team already uses.</p><p><strong>Suits a team with an IT provider and no developers.</strong></p></div><div class="panel"><h3>In your own cloud</h3><p>A small service in your cloud account reads the order, calls your ERP&#x27;s API and shows exceptions on a review screen.</p><p><strong>Suits higher volume, or rules that change often.</strong></p></div><div class="panel"><h3>Fully private</h3><p>An open-weight model runs on your own server or private cloud, and approved orders go to the ERP as an import file.</p><p><strong>Suits data that can&#x27;t go to an outside AI provider.</strong></p></div></div></div></section>
+<section class="section"><div class="wrap split">
+  <div><h2>How we choose</h2><ul class="ticks"><li><strong>Start with what you own.</strong> If a tool you already pay for does the job, we use it.</li><li><strong>Use the simplest thing that works.</strong> Some steps need an AI model. Many need a plain rule, which is cheaper and behaves the same way every time.</li><li><strong>Let your samples pick the model.</strong> We compare options on your real examples, not on published benchmarks.</li><li><strong>Keep the parts replaceable.</strong> We keep the model, the rules and the connections separate, so one can change without rebuilding the rest.</li><li><strong>Build it to be handed over.</strong> You get the code, prompts, configuration and documentation, in your accounts.</li></ul></div>
+  <div class="panel panel-lime"><h2>How we know it works</h2><ul class="ticks"><li><strong>Agree what good looks like.</strong> One success measure and a set of real examples with known answers.</li><li><strong>Measure before go-live.</strong> We run the examples, show you what was right, wrong and unsure, and fix what matters.</li><li><strong>Start with close review.</strong> Your team checks more at the beginning. Approval steps loosen only where your own results support it and you agree.</li><li><strong>Re-test on change.</strong> A new model, prompt or rule is run against the same examples before it replaces the old one.</li></ul></div>
+</div>
+<div class="wrap"><p class="more"><a class="link" href="../security-and-privacy/">How we protect your data&nbsp;<span class="arrow" aria-hidden="true"></span></a></p></div></section>
+<section class="section"><div class="wrap"><div class="faq-block"><h2>Questions</h2><div class="faq"><details><summary>Which technology stack do you use?</summary><p>The one that fits. We work across the main AI model providers, the major clouds, Microsoft&#x27;s low-code tools and custom code. The discovery call covers what you run today, and the Discovery Sprint ends with a written design you can show your IT team.</p></details><details><summary>Are we locked in to one AI model or vendor?</summary><p>We design to avoid it. The model is a replaceable part, and the code, prompts and configuration are yours. Low-code tools do tie a flow to their platform, and we tell you that before you choose one.</p></details><details><summary>What if our system has no API?</summary><p>There&#x27;s often another way in, such as an export and import, a database view or a watched folder. If there&#x27;s no safe way to connect, we say so before you spend money on a build.</p></details><details><summary>Can our IT team or provider be involved?</summary><p>Please bring them. They can join the discovery call, review the design and the permissions, and take over the running if you want that.</p></details></div></div></div></section>
+<section class="band"><div class="wrap band-in"><div><h2>Not sure where to <span class="hl">start?</span></h2><p>Book a free discovery call. We'll look at your work together and tell you plainly where AI would help — and where it wouldn't.</p></div><a class="btn" href="https://visionzlab.com/book/#ref=how-band" data-contact data-ref="how-band" data-umami-event="contact_click" data-umami-event-location="how-band">Book a free discovery call</a></div></section>
+    </main>
+    <footer class="foot">
+      <div class="wrap foot-in">
+        <div><a class="brand" href="../"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><g fill="#E1FF3F" stroke="#16052D" stroke-width="3.5" stroke-linejoin="round"><path d="M38 27 Q49.22 48.78 71 60 Q49.22 71.22 38 93 Q26.78 71.22 5 60 Q26.78 48.78 38 27 Z"/><path d="M79 9 Q84.1 18.9 94 24 Q84.1 29.1 79 39 Q73.9 29.1 64 24 Q73.9 18.9 79 9 Z"/></g></svg>VisionzLab</a>
+          <p class="muted">AI agents and automation for small and mid-sized businesses.<br />
+          Based in Ontario, Canada · serving Canada and the US.</p></div>
+        <div><h2>Services</h2><ul><li><a href="../services/ai-training/">AI Training</a></li><li><a href="../services/ai-agent-setup/">Agent Setup</a></li><li><a href="../services/ai-development/">AI Development</a></li><li><a href="../services/ai-employee/">AI Employee</a></li><li><a href="../services/ai-team/">AI Team</a></li><li><a href="../services/security-review/">Security Review</a></li>
+          <li><a href="../discovery-sprint/">Discovery Sprint</a></li>
+          <li><a href="../ai-maturity/">The 4S check</a></li></ul></div>
+        <div><h2>Use cases</h2><ul><li><a href="../use-cases/quote-rfq-intake/">Quote &amp; RFQ Intake</a></li><li><a href="../use-cases/order-entry/">Order Entry &amp; Exceptions</a></li><li><a href="../use-cases/document-intake/">Document Intake</a></li><li><a href="../use-cases/inbox-triage/">Inbox Triage</a></li><li><a href="../use-cases/renewals-follow-up/">Renewals &amp; Follow-up</a></li><li><a href="../use-cases/market-intelligence/">Market Intelligence</a></li><li><a href="../use-cases/prospect-research/">Prospect Research</a></li><li><a href="../use-cases/planning-okrs/">Planning &amp; OKRs</a></li><li><a href="../use-cases/financial-reporting/">Financial Reporting</a></li><li><a href="../use-cases/#all">All use cases</a></li></ul></div>
+        <div><h2>Who we help</h2><ul><li><a href="../for/distributors-manufacturers/">Distributors &amp; Manufacturers</a></li><li><a href="../for/machine-shops/">Machine Shops &amp; Fabricators</a></li><li><a href="../for/insurance-brokers/">Insurance Brokers</a></li><li><a href="../for/accountants-bookkeepers/">Accountants &amp; Bookkeepers</a></li><li><a href="../for/small-business/">Small Business</a></li><li><a href="../for/mortgage-brokers/">Mortgage Brokers</a></li><li><a href="../instead-of-hiring/">Before You Hire</a></li></ul></div>
+        <div><h2>Resources</h2><ul><li><a href="../guides/">Guides</a></li>
+          <li><a href="../guides/choose-an-ai-automation-partner/">Choosing an AI partner</a></li><li><a href="../guides/ai-agent-vs-automation-vs-hire/">Agent, automation or hire?</a></li><li><a href="../guides/human-approval-for-ai-agents/">Keeping a person in the loop</a></li><li><a href="../guides/ai-quoting-for-machine-shops/">AI quoting for machine shops</a></li><li><a href="../free-tools/">Free tools</a></li>
+          <li><a href="../free-tools/hours-back-calculator/">Hours-back calculator</a></li></ul></div>
+        <div><h2>Company</h2><ul><li><a href="../about/">About</a></li>
+          <li><a href="../experience/">Our experience</a></li>
+          <li><a href="../how-we-build/">How we build</a></li>
+          <li><a href="../security-and-privacy/">Security and privacy</a></li>
+          <li><a href="../team/frank-goortani/">Frank Goortani</a></li><li><a href="../team/asal-matin/">Asal Matin</a></li>
+          <li><a href="https://www.linkedin.com/company/visionzlab-ai/" rel="noopener">LinkedIn</a></li><li><a href="https://www.youtube.com/@visionzlab" rel="noopener">YouTube</a></li><li><a href="https://www.instagram.com/visionzlabs/" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/visionzlab" rel="noopener">Facebook</a></li><li><a href="https://www.tiktok.com/@visionzlab" rel="noopener">TikTok</a></li>
+          <li><a href="mailto:asal@visionzlab.com">asal@visionzlab.com</a></li>
+          <li><a href="mailto:hello@visionzlab.com">hello@visionzlab.com</a></li></ul></div>
+      </div>
+      <div class="legal"><div class="wrap muted">© 2026 VisionZone One Consulting Inc. · VisionzLab is a brand of
+        VisionZone One Consulting Inc., an Ontario corporation. · <a href="../privacy/">Privacy</a></div></div>
+    </footer>
+    <script>
+      (function () {
+        // Carry ?ref= from the landing URL into every contact link so the lead
+        // source survives to the booking form (lead-source rules, section 3).
+        var params = new URLSearchParams(location.search);
+        // vzl_ref= is the HubSpot field's own name; some shared links use it instead of ref=.
+        var inbound = params.get('ref') || params.get('vzl_ref');
+        // Social and newsletter links carry UTM tags instead (career/_analytics/UTM.md):
+        // ?utm_source=linkedin&utm_campaign=order-entry becomes ref "utm-linkedin-order-entry".
+        var utmSource = params.get('utm_source');
+        if (!inbound && utmSource) {
+          var utmLabel = params.get('utm_campaign') || params.get('utm_content') || params.get('utm_medium');
+          inbound = ['utm', utmSource, utmLabel].filter(Boolean).join('-').slice(0, 80);
+        }
+        if (inbound) { try { sessionStorage.setItem('vz_ref', inbound); } catch (_) {} }
+        var stored = null;
+        try { stored = sessionStorage.getItem('vz_ref'); } catch (_) {}
+        document.querySelectorAll('[data-contact]').forEach(function (a) {
+          var ref = stored ? stored + '~' + a.getAttribute('data-ref') : a.getAttribute('data-ref');
+          a.href = a.href.split('#')[0] + '#ref=' + encodeURIComponent(ref);
+        });
+
+        var UMAMI_HOST = 'https://nas.tailb423d6.ts.net';
+        var UMAMI_ID = '571a5a54-c7bd-41d4-969d-3026dae95234';
+        var queue = [];
+        function track(name, data) {
+          if (window.umami && typeof window.umami.track === 'function') {
+            try { window.umami.track(name, data || {}); } catch (_) {}
+          } else { queue.push([name, data || {}]); }
+        }
+        function load() {
+          if (!UMAMI_ID) return;
+          var s = document.createElement('script');
+          s.defer = true; s.src = UMAMI_HOST + '/script.js';
+          s.setAttribute('data-website-id', UMAMI_ID);
+          s.onload = function () { queue.splice(0).forEach(function (q) { track(q[0], q[1]); }); };
+          document.head.appendChild(s);
+        }
+        document.addEventListener('click', function (ev) {
+          var el = ev.target.closest && ev.target.closest('[data-umami-event]');
+          if (el) track(el.getAttribute('data-umami-event'), {
+            location: el.getAttribute('data-umami-event-location') || '', ref: stored || '' });
+        }, { capture: true });
+        if (document.readyState === 'complete') load();
+        else window.addEventListener('load', load, { once: true });
+      })();
+    </script>
+  </body>
+</html>

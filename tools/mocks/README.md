@@ -6,7 +6,8 @@ is generated. Prospects can click through on their own or on a call.
 
 - **Served at** `visionzlab.com/demo/` (gallery) and `visionzlab.com/demo/<slug>/` once pushed to `main` (GitHub Pages).
 - **Not indexed:** every page carries `noindex, nofollow, noarchive`, is not in `sitemap.xml` or `llms*.txt`,
-  and the only links to them are the "Open the walkthrough" buttons on the indexed use-case pages. Don't add a
+  and links go to single walkthroughs only, from the use-case pages, homepage, industry pages and `/how-we-build/`.
+  Never link the gallery. Don't add a
   `robots.txt` Disallow: crawlers would then never see the noindex tag.
 - **Indexed use-case pages:** every case also gets a VisionzLab page at `use-cases/<slug>/`, plus browse hubs by
   industry, business area, skill and type of work. `tools/build.py` (the site builder) generates them from the

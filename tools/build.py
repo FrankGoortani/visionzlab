@@ -407,6 +407,7 @@ PLAYS = [
                  "checks the controls these questionnaires and supplier certifications usually ask about, such as "
                  "multi-factor sign-in, patching and backups, fixes the gaps with your team, and leaves you dated "
                  "records to answer from.")],
+        "demo": "order-entry",
         "ref": "play-industrial",
     },
     {
@@ -450,6 +451,7 @@ PLAYS = [
              "No. It drafts a cost from the rates and rules you give it and shows its working. Your estimator "
              "sets the price, the delivery date and whether to quote at all."),
         ],
+        "demo": "quote-rfq-intake",
         "ref": "play-machine-shops",
     },
     {
@@ -476,6 +478,7 @@ PLAYS = [
                  "stay with the broker.")],
         "tiers": [1, 2, 3],
         "uses": ["use-cases/document-intake/", "use-cases/renewals-follow-up/", "use-cases/inbox-triage/"],
+        "demo": "ins-coi-requests",
         "ref": "play-insurance",
     },
     {
@@ -501,6 +504,7 @@ PLAYS = [
                  "want. Our Security Review checks email and sign-in, cloud settings, client portals and backups, "
                  "and gives you a plain-English fix list. In the US it also helps you prepare the written "
                  "information security plan tax preparers are expected to keep.")],
+        "demo": "acct-year-end-chase",
         "ref": "play-c",
     },
     {
@@ -518,6 +522,7 @@ PLAYS = [
             "needs more than off-the-shelf tools, we build it. If you'd rather not look after it, we run it for you.",
         ],
         "tiers": [0, 1, 3],
+        "demo": "inbox-triage",
         "ref": "play-a",
     },
     {
@@ -540,6 +545,7 @@ PLAYS = [
         ],
         "tiers": [0, 1, 3],
         "uses": ["use-cases/renewals-follow-up/", "use-cases/document-intake/", "use-cases/inbox-triage/"],
+        "demo": "mtg-doc-checklist",
         "ref": "play-mortgage",
     },
     {
@@ -1242,6 +1248,85 @@ DATA_TRUST = {
 # Homepage data-and-control strip (added 2026-12-02, 27 Nov critique P2). Each entry points at a DATA_TRUST
 # (section, item) so the strip can't promise more than the security page; the build fails if either is renamed.
 # (section, item, shown title, short text taken from that item)
+# For the technical reader (Frank, 18 Dec 2026: "should show our capability and flexibility so dont tie us down to one
+# or two stacks"). Every product named here is in the founder's public record or confirmed by Frank; always offer a
+# range per layer, never a house stack, and keep the setups labelled as illustrations.
+BUILD_SLUG = "how-we-build/"
+BUILD = {
+    "title": "How We Build AI Agents and Automations",
+    "h1": "We build around your systems, not our favourite tools",
+    "accent": "not our favourite tools",
+    "description": ("For technical readers: what we build, the models, clouds and tools we can work with, how the parts "
+                    "fit together and how we test before go-live."),
+    "lead": ("This page is for the person who asks how it works. We don't sell a platform, so every design starts "
+             "with what you already run, what your data allows and what your team can look after."),
+    "can": [
+        ("Read messy documents", "PDFs, scans, phone photos, spreadsheets and emails turned into checked, structured "
+         "data, with a link back to the source."),
+        ("Answer from your own knowledge", "Search and answers over your policies, files and records. Each answer "
+         "shows where it came from and respects who may see what."),
+        ("Match and check", "Compare orders, invoices, statements and files against each other and against your "
+         "rules, then list the exceptions."),
+        ("Run multi-step work", "Agents that look things up, use your tools, draft the result and stop where a person "
+         "needs to decide."),
+        ("Connect systems", "APIs, webhooks, databases, shared mailboxes, file drops and exports, including older "
+         "systems that were never built for AI."),
+        ("Give people a place to approve", "Review steps in the tools your team already has open, or a small web app "
+         "when the work needs one."),
+    ],
+    "layers": [
+        ("AI models", "Commercial models from providers such as OpenAI, Anthropic, Google and Mistral, or open-weight "
+         "models run privately. One system can use several.", "Accuracy on your samples, privacy, speed, running cost"),
+        ("Workflow", "Low-code such as Microsoft Power Platform and Copilot Studio, agent frameworks such as LangGraph, "
+         "durable workflow engines such as Temporal, or plain code.", "Who will look after it, and how complex the steps are"),
+        ("Where it runs", "Your Microsoft 365 or Google Workspace, your Azure, AWS or Google Cloud account, or your "
+         "own server.", "Where your data may live, and what you already pay for"),
+        ("Connections", "An API where there is one. Otherwise a database view, a scheduled export and import, or a "
+         "watched folder or mailbox.", "What your system allows, and how fresh the data must be"),
+        ("Custom code", "Python, TypeScript, C#/.NET, Java or Go, with web screens where they're needed.",
+         "What your own developers or IT provider can maintain"),
+        ("Approvals and logs", "Email, chat, a spreadsheet, your existing system or a small review screen.",
+         "Where your team already works, and what your auditors ask for"),
+    ],
+    "setups": [
+        ("Inside Microsoft 365", "Orders arrive in a shared mailbox. A low-code flow reads them, checks them against "
+         "your price list and asks for approval in the tools your team already uses.",
+         "Suits a team with an IT provider and no developers."),
+        ("In your own cloud", "A small service in your cloud account reads the order, calls your ERP's API and shows "
+         "exceptions on a review screen.", "Suits higher volume, or rules that change often."),
+        ("Fully private", "An open-weight model runs on your own server or private cloud, and approved orders go to "
+         "the ERP as an import file.", "Suits data that can't go to an outside AI provider."),
+    ],
+    "choose": [
+        ("Start with what you own", "If a tool you already pay for does the job, we use it."),
+        ("Use the simplest thing that works", "Some steps need an AI model. Many need a plain rule, which is cheaper "
+         "and behaves the same way every time."),
+        ("Let your samples pick the model", "We compare options on your real examples, not on published benchmarks."),
+        ("Keep the parts replaceable", "We keep the model, the rules and the connections separate, so one can change "
+         "without rebuilding the rest."),
+        ("Build it to be handed over", "You get the code, prompts, configuration and documentation, in your accounts."),
+    ],
+    "test": [
+        ("Agree what good looks like", "One success measure and a set of real examples with known answers."),
+        ("Measure before go-live", "We run the examples, show you what was right, wrong and unsure, and fix what matters."),
+        ("Start with close review", "Your team checks more at the beginning. Approval steps loosen only where your own "
+         "results support it and you agree."),
+        ("Re-test on change", "A new model, prompt or rule is run against the same examples before it replaces the old one."),
+    ],
+    "faq": [
+        ("Which technology stack do you use?", "The one that fits. We work across the main AI model providers, the major "
+         "clouds, Microsoft's low-code tools and custom code. The discovery call covers what you run today, and the "
+         "Discovery Sprint ends with a written design you can show your IT team."),
+        ("Are we locked in to one AI model or vendor?", "We design to avoid it. The model is a replaceable part, and "
+         "the code, prompts and configuration are yours. Low-code tools do tie a flow to their platform, and we tell "
+         "you that before you choose one."),
+        ("What if our system has no API?", "There's often another way in, such as an export and import, a database "
+         "view or a watched folder. If there's no safe way to connect, we say so before you spend money on a build."),
+        ("Can our IT team or provider be involved?", "Please bring them. They can join the discovery call, review the "
+         "design and the permissions, and take over the running if you want that."),
+    ],
+}
+
 HOME_CONTROL = [
     ("People stay in charge", "Your team approves the decisions that matter", "You approve what matters",
      "You choose which steps wait for someone to say yes, such as sending, paying or deleting."),
@@ -1763,6 +1848,7 @@ OG_HEADLINES = {
     "free-tools/": "Free tools for|planning AI projects",
     "free-tools/hours-back-calculator/": "How many hours|could you get back?",
     "security-and-privacy/": "How we protect|your data",
+    "how-we-build/": "Built around|your systems",
     "privacy/": "Website|privacy policy",
     "book/": "Book a free|discovery call",
     "use-cases/industries/": "AI use cases|by industry",
@@ -1979,6 +2065,7 @@ def page(slug, title, description, main, ld=None, ref="site", portrait=None, og_
           <li><a href="{rel(slug, CALC_SLUG)}">Hours-back calculator</a></li></ul></div>
         <div><h2>Company</h2><ul><li><a href="{rel(slug, 'about/')}">About</a></li>
           <li><a href="{rel(slug, EXPERIENCE_SLUG)}">Our experience</a></li>
+          <li><a href="{rel(slug, BUILD_SLUG)}">How we build</a></li>
           <li><a href="{rel(slug, DATA_TRUST_SLUG)}">Security and privacy</a></li>
           {foot_team}
           {foot_social}
@@ -2166,7 +2253,8 @@ def hero_demo(slug, case="use-cases/quote-rfq-intake/"):
   <div class="tbl"><table><thead><tr>{cols}</tr></thead>
   <tbody>{rows}</tbody></table></div>
   <p class="hero-demo-flag"><strong>For a person:</strong> {e(s["flags"][0])}</p>
-  <p class="hero-demo-foot"><a class="link" href="{rel(slug, case)}">See how quote intake works&nbsp;<span class="arrow" aria-hidden="true"></span></a></p>
+  <p class="hero-demo-foot"><a class="link" href="{rel(slug, case)}">See how quote intake works&nbsp;<span class="arrow" aria-hidden="true"></span></a>
+  {demo_button(slug, "quote-rfq-intake", "home-example", cls="link")}</p>
 </figure></div>"""
 
 
@@ -2359,6 +2447,7 @@ def build_home():
       <p>We build AI agents that handle paperwork, quotes, orders and follow-ups. Your team approves the decisions that matter.</p>
       <div class="actions">
         {contact("home")}
+        {demo_button(slug, "quote-rfq-intake", "home-hero", "Try a walkthrough", "btn btn-line")}
         <a href="#film" class="watch" data-watch>
           <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
             <circle cx="16" cy="16" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/>
@@ -2539,7 +2628,67 @@ def check_questions():
         assert q and q.endswith("?") and len(q) > 25 and a, f'{x["slug"]}: add "question": (buyer question, answer)'
 
 
+def play_example(slug, x):
+    """Input + the firm's own rules = output, as a labelled concept example with invented data."""
+    status = {"ok": "Ready", "check": "Check"}
+    out = "".join(f'<tr><td>{e(a)}</td><td><span class="st st-{t}">{status[t]}</span> {e(b)}</td></tr>'
+                  for a, b, t in x["out"][1])
+    rules = "".join(f"<li>{e(r)}</li>" for r in x["rules"][1])
+    return f"""<section class="section tone-lime"><div class="wrap">
+{section_head("Concept example · invented data", x["title"], accent=x["accent"])}
+<div class="sample sample-sum">
+  <div class="panel"><p class="tag">{e(x["in"][0])}</p><pre>{e(x["in"][1])}</pre></div>
+  <span class="sum" aria-hidden="true">+</span>
+  <div class="panel"><p class="tag">{e(x["rules"][0])}</p><ul class="ticks">{rules}</ul></div>
+  <span class="sum" aria-hidden="true">=</span>
+  <div class="panel"><p class="tag">{e(x["out"][0])}</p><div class="tbl"><table><thead><tr><th scope="col">Document</th>
+  <th scope="col">Status</th></tr></thead><tbody>{out}</tbody></table></div><p class="sum-note">{e(x["out"][2])}</p></div>
+</div></div></section>"""
+
+
+def build_problem_play(p):
+    """Industry page led by the buyer's problems (2026-12-18): problem, example, more problems with a walkthrough
+    each, what stays with people, how to start. Services and technology come last."""
+    slug, ref = p["slug"], p["ref"]
+    pages = {c["slug"]: c["page"] for c in LIB["cases"]}
+    cards = "".join(
+        f'<div class="card"><h3>{e(t)}</h3><p>{e(d)}</p><div class="card-links">'
+        f'{demo_button(slug, case, f"{ref}-{case}", cls="btn btn-sm btn-ink")}'
+        f'<a class="link" href="{rel(slug, pages[case])}">How it works</a></div></div>'
+        for case, t, d in p["problems"])
+    shown = {case for case, *_ in p["problems"]}
+    rest = [c for c in LIB["cases"] if facet_link("industries", c["ind"], c) == slug and c["slug"] not in shown]
+    more = ", ".join(f'<a class="link" href="{rel(slug, c["page"])}">{e(c["title"])}</a>' for c in rest)
+    more = f'<p class="more">Also in the library: {more}</p>' if rest else ""
+    people = "".join(f"<li>{e(x)}</li>" for x in p["people"])
+    fig = checklist_figure(next(u for u in LANDINGS if u["slug"] == p["visual"])["checklist"])
+    main = f"""
+{hero(p["h1"], p["lead"], ref, "For " + p["nav"].replace("&", "and").lower(), slug=slug, accent=p["accent"],
+      visual=fig, second=demo_button(slug, p["demo"], ref + "-hero"))}
+{play_example(slug, p["example"])}
+<section class="section"><div class="wrap">{section_head("Sound familiar?", "Pick the one that costs you the most time",
+    "Each walkthrough takes you from the first document to the finished work, with invented data. No sign-up.",
+    accent="most time")}
+<div class="cards cards-problems">{cards}</div>{more}</div></section>
+<section class="section tone-lime"><div class="wrap split">
+  <div><h2>What stays with your people</h2><ul class="ticks">{people}</ul>
+  <p><a class="link" href="{rel(slug, DATA_TRUST_SLUG)}">How we protect client data&nbsp;<span class="arrow" aria-hidden="true"></span></a></p></div>
+  <div class="panel"><h2>How to start</h2><ul class="ticks">
+    <li><strong>Now:</strong> click through a walkthrough.</li>
+    <li><strong>Free:</strong> a discovery call, then a memo of up to one page on where we'd start, and why.</li>
+    <li><strong>Then, if it makes sense:</strong> a paid <a class="link" href="{rel(slug, 'discovery-sprint/')}">Discovery
+    Sprint</a>. A working prototype on your own documents in 2–4 weeks, and a clear go/no-go.</li></ul>
+  <p>{contact(ref + "-start")}</p></div>
+</div></section>
+{answer_first(p["question"])}
+{faq_section(p["faq"])}
+{cta_band(ref + "-band")}"""
+    return page(slug, p["title"], p["description"], main, ld=[faq_ld([p["question"]] + p["faq"])], ref=ref)
+
+
 def build_play(p):
+    if p.get("problems"):
+        return build_problem_play(p)
     slug = p["slug"]
     body = "".join(f"<p>{e(x)}</p>" for x in p["body"])
     if p.get("guide"):
@@ -2561,7 +2710,8 @@ def build_play(p):
                  f'{section_head("More use cases", "Workflows we can automate for you", accent="for you")}'
                  f'{lib_cards(slug, lib)}</div></section>')
     main = f"""
-{hero(p["title"], p["lead"], p["ref"], "Who we help", slug=slug, img=p["art"], alt=f'Isometric illustration for {p["nav"]}')}
+{hero(p["title"], p["lead"], p["ref"], "Who we help", slug=slug, img=p["art"], alt=f'Isometric illustration for {p["nav"]}',
+      second=demo_button(slug, p["demo"], p["ref"] + "-hero") if p.get("demo") else None)}
 {answer_first(p["question"])}
 <section class="section tone-lime"><div class="wrap narrow prose big">{body}</div>{moments}</section>
 <section class="section"><div class="wrap">{section_head("Where to start", "A recommended starting point", accent="starting point")}{ladder(slug, only=p["tiers"])}
@@ -2647,8 +2797,15 @@ def sample_block(u):
 </div></div></section>"""
 
 
+def demo_button(slug, case, location, label="Try the walkthrough", cls="btn btn-ghost"):
+    """A walkthrough button for pages that aren't the case's own page (homepage, industry pages). Works for a case
+    whose library wave isn't out yet, because the walkthrough itself is already live and noindex."""
+    assert (ROOT / "demo" / case / "index.html").exists(), f"no walkthrough demo/{case}/"
+    return walkthrough_link(slug, {"slug": case}, location, cls).replace("Open the walkthrough", e(label))
+
+
 def walkthrough_link(slug, c, location, cls="btn btn-ink"):
-    """The "Open the walkthrough" button: the only kind of inbound link to a case's noindex demo."""
+    """The "Open the walkthrough" button. Walkthroughs are noindex: link them one at a time, never the gallery."""
     href = rel(slug, f"demo/{c['slug']}/")
     return (f'<a class="{cls}" href="{href}" data-umami-event="demo_open" '
             f'data-umami-event-location="{e(location)}">Open the walkthrough</a>')
@@ -3769,12 +3926,45 @@ def build_data_trust():
   <h2>Ask us anything</h2><p>On request, we'll give you the list of providers that would handle your data, their
   audit reports, and a written description of how your system is set up. Email
   <a class="link" href="mailto:{EMAIL_GENERAL}">{EMAIL_GENERAL}</a>.</p>
+  <p><a class="link" href="{rel(slug, BUILD_SLUG)}">How we choose models, clouds and tools&nbsp;<span class="arrow" aria-hidden="true"></span></a></p>
   <p class="muted small">This page covers the AI systems we build for clients. For this website itself, see our
   <a class="link" href="{rel(slug, PRIVACY_SLUG)}">privacy notice</a>. Last updated 2026-11-04.</p>
 </div></section>
 <section class="section"><div class="wrap">{faq_html(t["faq"])}</div></section>
 {cta_band("trust-band")}"""
     return page(slug, t["title"], t["description"], main, ld=[faq_ld(t["faq"])], ref="trust")
+
+
+def build_how():
+    t, slug = BUILD, BUILD_SLUG
+    static = lambda items: "".join(f'<div class="card card-static"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in items)
+    layers = "".join(f'<tr><th scope="row">{e(a)}</th><td data-label="Options">{e(b)}</td>'
+                     f'<td data-label="What decides it">{e(c)}</td></tr>' for a, b, c in t["layers"])
+    setups = "".join(f'<div class="panel"><h3>{e(a)}</h3><p>{e(b)}</p><p><strong>{e(c)}</strong></p></div>'
+                     for a, b, c in t["setups"])
+    ticks = lambda items: "".join(f"<li><strong>{e(a)}.</strong> {e(b)}</li>" for a, b in items)
+    main = f"""
+{hero(t["h1"], t["lead"], "how", "How we build", slug=slug, accent=t["accent"], img="lab",
+      alt="Isometric illustration of a small AI studio workspace",
+      second=demo_button(slug, "quote-rfq-intake", "how-hero", "Try a walkthrough"))}
+<section class="section tone-lime"><div class="wrap">{section_head("Capabilities", "What we can build", accent="can build")}
+<div class="cards cards-problems">{static(t["can"])}</div></div></section>
+<section class="section"><div class="wrap">{section_head("Flexibility", "A choice at every layer", "The names are examples our team "
+    "has the background to work with, not a fixed list. If you run something else, ask.", accent="every layer")}
+<div class="layers-wrap"><table class="layers"><thead><tr><th scope="col">Layer</th><th scope="col">Options</th>
+<th scope="col">What decides it</th></tr></thead><tbody>{layers}</tbody></table></div></div></section>
+<section class="section tone-lime"><div class="wrap">{section_head("Same job, different setups", "One workflow, built three ways",
+    "Take order entry: orders arrive by email and end up in your ERP. These are illustrations, not client projects.",
+    accent="three ways")}
+<div class="sample sample-even">{setups}</div></div></section>
+<section class="section"><div class="wrap split">
+  <div><h2>How we choose</h2><ul class="ticks">{ticks(t["choose"])}</ul></div>
+  <div class="panel panel-lime"><h2>How we know it works</h2><ul class="ticks">{ticks(t["test"])}</ul></div>
+</div>
+<div class="wrap"><p class="more"><a class="link" href="{rel(slug, DATA_TRUST_SLUG)}">How we protect your data&nbsp;<span class="arrow" aria-hidden="true"></span></a></p></div></section>
+{faq_section(t["faq"])}
+{cta_band("how-band")}"""
+    return page(slug, t["title"], t["description"], main, ld=[faq_ld(t["faq"])], ref="how")
 
 
 def build_llms(pages):
@@ -3981,9 +4171,10 @@ def committed(path):
 
 def lastmods(pages):
     """Each page's lastmod: the committed sitemap's date if its HTML matches HEAD, otherwise today.
-    <script> blocks are ignored, so a tracking or form-script change doesn't re-date every page."""
+    <script> blocks and the shared footer are ignored, so a tracking change or a new footer link doesn't re-date
+    every page."""
     prev = dict(re.findall(r"<loc>(.*?)</loc>\s*<lastmod>(.*?)</lastmod>", committed("sitemap.xml") or ""))
-    strip = lambda h: re.sub(r"<script\b.*?</script>", "", h or "", flags=re.S)
+    strip = lambda h: re.sub(r"<(script|footer)\b.*?</\1>", "", h or "", flags=re.S)
     return {slug: prev.get(url(slug), TODAY) if strip(body) == strip(committed(f"{slug}index.html")) else TODAY
             for slug, body in pages}
 
@@ -4043,6 +4234,8 @@ def main():
              "Estimate how many hours a year one workflow takes, and how many an AI agent could give back.")]
     out += [(DATA_TRUST_SLUG, build_data_trust(), "Security and privacy",
              "How we protect client data in the AI systems we build: approved models, no training, people approve.")]
+    out += [(BUILD_SLUG, build_how(), "How we build",
+             "What we build, the models, clouds and tools we can work with, and how we test before go-live.")]
     out += [(PRIVACY_SLUG, build_privacy(), "Privacy", "What this website collects and why.")]
     if HUBSPOT_FORM_ID:
         out += [(BOOK_SLUG, build_book(), "Book a free discovery call", "Book a free discovery call.")]

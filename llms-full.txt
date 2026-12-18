@@ -20,7 +20,7 @@ URL: https://visionzlab.com/
 
 We build AI agents that handle paperwork, quotes, orders and follow-ups. Your team approves the decisions that matter.
 
-Book a free discovery call Watch the film 1:20
+Book a free discovery call Try a walkthrough Watch the film 1:20
 
 Where our team has worked
 
@@ -64,7 +64,7 @@ Pressure gauge 0-100 Two possible: PG-100-25, PG-100-40 Check
 
 For a person: Gauge face size is missing, so the line can't be matched.
 
-See how quote intake works
+See how quote intake works Try the walkthrough
 
 Captions are burned in. The narration, music and illustrations are AI-generated; the animation was built in code. The quote example uses invented data.
 
@@ -2996,7 +2996,7 @@ Who we help
 
 AI agents that turn emailed RFQs and purchase orders into draft quotes and entered orders, for your team to approve.
 
-Book a free discovery call
+Book a free discovery call Try the walkthrough
 
 The short answer
 
@@ -3080,7 +3080,7 @@ Who we help
 
 An AI first pass on every RFQ: it reads the drawings and models, lists the missing details and drafts the quote, and your estimator approves it.
 
-Book a free discovery call
+Book a free discovery call Try the walkthrough
 
 The short answer
 
@@ -3174,7 +3174,7 @@ Who we help
 
 AI agents that take submission, certificate and renewal paperwork off your brokers' desks.
 
-Book a free discovery call
+Book a free discovery call Try the walkthrough
 
 The short answer
 
@@ -3352,7 +3352,7 @@ Who we help
 
 An AI employee for the routine bookkeeping work — so your team spends its time on clients.
 
-Book a free discovery call
+Book a free discovery call Try the walkthrough
 
 The short answer
 
@@ -3476,7 +3476,7 @@ Who we help
 
 Practical AI for owner-run businesses — start small, keep control, grow from there.
 
-Book a free discovery call
+Book a free discovery call Try the walkthrough
 
 The short answer
 
@@ -3530,7 +3530,7 @@ Who we help
 
 Track renewals, organise document requests and prepare follow-ups for your team to review.
 
-Book a free discovery call
+Book a free discovery call Try the walkthrough
 
 The short answer
 
@@ -4660,6 +4660,8 @@ If we ever find a problem that affects your data, we tell you promptly, explain 
 
 On request, we'll give you the list of providers that would handle your data, their audit reports, and a written description of how your system is set up. Email hello@visionzlab.com.
 
+How we choose models, clouds and tools
+
 This page covers the AI systems we build for clients. For this website itself, see our privacy notice. Last updated 2026-11-04.
 
 ## Questions
@@ -4683,6 +4685,140 @@ Not on anything that matters. It proposes, a person approves, and every step is 
 Q: Can we keep everything in Canada?
 
 Where you need it, we choose services that process data in Canada, or run the system inside your own cloud account in a Canadian region.
+
+## Not sure where to start?
+
+Book a free discovery call. We'll look at your work together and tell you plainly where AI would help — and where it wouldn't.
+
+Book a free discovery call
+
+---
+
+# How we build
+
+URL: https://visionzlab.com/how-we-build/
+
+How we build
+
+# We build around your systems, not our favourite tools
+
+This page is for the person who asks how it works. We don't sell a platform, so every design starts with what you already run, what your data allows and what your team can look after.
+
+Book a free discovery call Try a walkthrough
+
+Capabilities
+
+## What we can build
+
+### Read messy documents
+
+PDFs, scans, phone photos, spreadsheets and emails turned into checked, structured data, with a link back to the source.
+
+### Answer from your own knowledge
+
+Search and answers over your policies, files and records. Each answer shows where it came from and respects who may see what.
+
+### Match and check
+
+Compare orders, invoices, statements and files against each other and against your rules, then list the exceptions.
+
+### Run multi-step work
+
+Agents that look things up, use your tools, draft the result and stop where a person needs to decide.
+
+### Connect systems
+
+APIs, webhooks, databases, shared mailboxes, file drops and exports, including older systems that were never built for AI.
+
+### Give people a place to approve
+
+Review steps in the tools your team already has open, or a small web app when the work needs one.
+
+Flexibility
+
+## A choice at every layer
+
+The names are examples our team has the background to work with, not a fixed list. If you run something else, ask.
+
+Layer Options What decides it
+
+AI models Commercial models from providers such as OpenAI, Anthropic, Google and Mistral, or open-weight models run privately. One system can use several. Accuracy on your samples, privacy, speed, running cost
+
+Workflow Low-code such as Microsoft Power Platform and Copilot Studio, agent frameworks such as LangGraph, durable workflow engines such as Temporal, or plain code. Who will look after it, and how complex the steps are
+
+Where it runs Your Microsoft 365 or Google Workspace, your Azure, AWS or Google Cloud account, or your own server. Where your data may live, and what you already pay for
+
+Connections An API where there is one. Otherwise a database view, a scheduled export and import, or a watched folder or mailbox. What your system allows, and how fresh the data must be
+
+Custom code Python, TypeScript, C#/.NET, Java or Go, with web screens where they're needed. What your own developers or IT provider can maintain
+
+Approvals and logs Email, chat, a spreadsheet, your existing system or a small review screen. Where your team already works, and what your auditors ask for
+
+Same job, different setups
+
+## One workflow, built three ways
+
+Take order entry: orders arrive by email and end up in your ERP. These are illustrations, not client projects.
+
+### Inside Microsoft 365
+
+Orders arrive in a shared mailbox. A low-code flow reads them, checks them against your price list and asks for approval in the tools your team already uses.
+
+Suits a team with an IT provider and no developers.
+
+### In your own cloud
+
+A small service in your cloud account reads the order, calls your ERP's API and shows exceptions on a review screen.
+
+Suits higher volume, or rules that change often.
+
+### Fully private
+
+An open-weight model runs on your own server or private cloud, and approved orders go to the ERP as an import file.
+
+Suits data that can't go to an outside AI provider.
+
+## How we choose
+
+- Start with what you own. If a tool you already pay for does the job, we use it.
+
+- Use the simplest thing that works. Some steps need an AI model. Many need a plain rule, which is cheaper and behaves the same way every time.
+
+- Let your samples pick the model. We compare options on your real examples, not on published benchmarks.
+
+- Keep the parts replaceable. We keep the model, the rules and the connections separate, so one can change without rebuilding the rest.
+
+- Build it to be handed over. You get the code, prompts, configuration and documentation, in your accounts.
+
+## How we know it works
+
+- Agree what good looks like. One success measure and a set of real examples with known answers.
+
+- Measure before go-live. We run the examples, show you what was right, wrong and unsure, and fix what matters.
+
+- Start with close review. Your team checks more at the beginning. Approval steps loosen only where your own results support it and you agree.
+
+- Re-test on change. A new model, prompt or rule is run against the same examples before it replaces the old one.
+
+How we protect your data
+
+## Questions
+
+Q: Which technology stack do you use?
+
+The one that fits. We work across the main AI model providers, the major clouds, Microsoft's low-code tools and custom code. The discovery call covers what you run today, and the Discovery Sprint ends with a written design you can show your IT team.
+
+Q: Are we locked in to one AI model or vendor?
+
+We design to avoid it. The model is a replaceable part, and the code, prompts and configuration are yours. Low-code tools do tie a flow to their platform, and we tell you that before you choose one.
+
+Q: What if our system has no API?
+
+There's often another way in, such as an export and import, a database view or a watched folder. If there's no safe way to connect, we say so before you spend money on a build.
+
+Q: Can our IT team or provider be involved?
+
+Please bring them. They can join the discovery call, review the design and the permissions, and take over the running if you want that.
 
 ## Not sure where to start?
 
