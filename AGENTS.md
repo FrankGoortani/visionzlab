@@ -47,6 +47,14 @@ Use cases (`USE_CASES`) and industry pages (`PLAYS`) are added continuously. Eac
 the same URL, so the two never compete in search. Link it from the industry page's `uses` and add a `FINDER` entry.
 Landings stay out of the footer and the featured list, and their analytics locations start with `lp-`.
 
+**Library pages** (added 2026-12-19): every live library page, browse page and index needs a title and a buyer question
+with its answer in `tools/library_seo.py`. The build fails and lists what is missing, so write a new wave's entries before
+raising `LIBRARY_RELEASED`. The build also fails on titles outside 15–65 characters and descriptions outside 70–160.
+Audit before deploying: `python3 -I ../_analytics/scripts/geo-audit.py https://visionzlab.com --brand VisionzLab --local .`
+
+**Links between Frank's sites** (Frank, 2026-12-19): goortani.com and architect.solutions link here. This site does not
+link to either of them, in text or in structured data.
+
 **`/how-we-build/`** (`BUILD`) is for technical readers: always a range of options per layer, never a house stack.
 
 Who we serve (`WHO_WE_SERVE`) and the pricing model (`PRICING_SUMMARY`, per-tier `priced`) are stated once and reused.

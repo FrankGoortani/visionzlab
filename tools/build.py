@@ -1463,6 +1463,7 @@ GUIDES = [
         "h1": "Keeping a person in the loop when an AI agent drafts",
         "accent": "in the loop",
         "published": "2026-11-01",
+        "updated": "2026-12-19",
         "description": "Let the agent draft and a person send. Where to put the approval step, what the reviewer "
                        "needs to see, and when it's safe to loosen it.",
         "lead": "Let the agent prepare and a person send. The agent puts its draft quote or email in a review "
@@ -1487,7 +1488,8 @@ GUIDES = [
             ("What the reviewer needs to see", [
                 "An approval is only useful if the reviewer can check the draft quickly. Show these next to it:",
             ], [
-                "The original request, so the draft can be compared with what the customer asked for.",
+                "The real recipients, final wording, links and attachments, exactly as they will go out.",
+              "The original request, so the draft can be compared with what the customer asked for.",
                 "What the agent matched and where it came from: the item, the price list, the past order.",
                 "What it wasn't sure about, flagged at the top rather than buried in the draft.",
                 "Anything that differs from your standard terms.",
@@ -1513,6 +1515,16 @@ GUIDES = [
             ]),
         ],
         "faq": [
+            ("What should a reviewer see before an AI agent sends an email?",
+             "The actual recipients, the final message, and every link and attachment, next to the original request. The "
+             "agent's own summary or a confidence score isn't enough, because it describes the message instead of "
+             "showing it."),
+            ("How do I stop an AI agent from sending emails without approval?",
+             "Don't give it permission to send. Let its account save drafts only, and let a person's account do the "
+             "sending. An instruction such as \"always ask first\" helps, but the permission is what enforces it."),
+            ("How do we keep approvals from getting lost in an inbox?",
+             "Put every draft in one queue with a named owner and a status, and remind the owner when one waits too "
+             "long. Record who approved which version, so a later edit needs a new approval."),
             ("Doesn't approving every draft cancel out the time saved?",
              "Checking a prepared draft against the original request is quicker than reading the request, looking "
              "everything up and typing the reply from scratch. The agent does the reading and matching; the "
@@ -1707,6 +1719,15 @@ FAQ_HOME = [
     ("What if AI isn't the right answer for our problem?",
      "Then we'll say so. Some work is better handled by a simple rules-based automation or by a person, and the "
      "discovery session is where we tell you which."),
+]
+
+FAQ_BOOK = [
+    ("What happens on the discovery call?",
+     "We talk for 60–90 minutes about the workflow taking up your team's time, where AI could help and where people "
+     "should stay in control. Afterwards you get a memo of up to one page on where we'd start, and why."),
+    ("Does the discovery call cost anything?",
+     "No. The call and the memo are free, and there's no obligation. If a Discovery Sprint makes sense, its fixed fee "
+     "is agreed before it starts."),
 ]
 
 FAQ_TOOLS = [
@@ -2033,6 +2054,7 @@ def page(slug, title, description, main, ld=None, ref="site", portrait=None, og_
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cg%20fill%3D%22%23E1FF3F%22%20stroke%3D%22%2316052D%22%20stroke-width%3D%223.5%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M38%2027%20Q49.22%2048.78%2071%2060%20Q49.22%2071.22%2038%2093%20Q26.78%2071.22%205%2060%20Q26.78%2048.78%2038%2027%20Z%22/%3E%3Cpath%20d%3D%22M79%209%20Q84.1%2018.9%2094%2024%20Q84.1%2029.1%2079%2039%20Q73.9%2029.1%2064%2024%20Q73.9%2018.9%2079%209%20Z%22/%3E%3C/g%3E%3C/svg%3E" />
     <link rel="apple-touch-icon" href="{SITE}/public/logo.png" />
     <link rel="preload" href="{rel(slug, "public/fonts/inter-latin.woff2")}" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="{rel(slug, "public/fonts/manrope-latin.woff2")}" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="{css}" />
     <script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@graph": graph}, indent=None)}</script>
   </head>
@@ -2324,7 +2346,8 @@ def rows(slug, items, *, heading="h3"):
 # film_progress (25/50/75/100); bookings carry ref home-film / home-film-end.
 FILM = {
     "src": "public/film/what-we-do.mp4",
-    "poster": "public/film/what-we-do-poster.jpg",
+    "poster": "public/film/what-we-do-poster.webp",  # shown on the page
+    "thumbnail": "public/film/what-we-do-poster.jpg",  # named in structured data
     "length": "1:20",
     "iso": "PT1M20S",
     "uploaded": "2026-12-03",
@@ -2353,7 +2376,7 @@ FILM = {
 
 def film_ld():
     return {"@type": "VideoObject", "name": FILM["name"], "description": FILM["description"],
-            "thumbnailUrl": f'{SITE}/{FILM["poster"]}', "contentUrl": f'{SITE}/{FILM["src"]}',
+            "thumbnailUrl": f'{SITE}/{FILM["thumbnail"]}', "contentUrl": f'{SITE}/{FILM["src"]}',
             "uploadDate": FILM["uploaded"], "duration": FILM["iso"], "inLanguage": "en",
             "transcript": " ".join(FILM["transcript"])}
 
@@ -2416,7 +2439,7 @@ def film(slug):
   <div class="film" data-film>
     <video src="{rel(slug, FILM["src"])}" poster="{rel(slug, FILM["poster"])}" preload="none" playsinline
       width="1920" height="1080" aria-label="{e(FILM["name"])}"></video>
-    <button class="film-play" type="button" aria-label="Play the film, {FILM["length"]}">
+    <button class="film-play" type="button" aria-label="What we do · {FILM["length"]}, play the film">
       <span class="film-tri" aria-hidden="true"></span><span>What we do · {FILM["length"]}</span></button>
     <div class="film-end" hidden>
       <p class="film-end-h">Find the one workflow <span class="hl">worth starting with.</span></p>
@@ -2626,6 +2649,12 @@ def check_questions():
     for x in USE_CASES + LANDINGS + PLAYS:
         q, a = x.get("question") or (None, None)
         assert q and q.endswith("?") and len(q) > 25 and a, f'{x["slug"]}: add "question": (buyer question, answer)'
+    import library_seo as seo  # the same rule for every live library page, browse page and index
+    missing = [f'CASES[{c["slug"]!r}]' for c in LIB["cases"] if c["own"] and c["slug"] not in seo.CASES]
+    missing += [f"HUBS[{k!r}]" for k in LIB["hubs"] if k not in seo.HUBS]
+    missing += [f"INDEXES[{k!r}]" for k in HUB_KINDS if k not in seo.INDEXES]
+    if missing:
+        raise SystemExit("add a title, question and answer in tools/library_seo.py for:\n  " + "\n  ".join(missing))
 
 
 def play_example(slug, x):
@@ -2994,10 +3023,23 @@ def hub_title(kind, fid):
     return f"AI for {v['name']}"
 
 
-def lib_title(c):
-    aud = LIB["vocab"]["industries"][c["ind"]]["audience"]
-    t = f"{c['title']} with AI for {aud}"
-    return t if len(t) <= 72 else f"{c['title']} with AI"
+def lib_seo(c):
+    """(title, question, answer) for a generated library page."""
+    import library_seo
+    return library_seo.CASES[c["slug"]]
+
+
+def lead_and_rule(text):
+    """Split a browse page's intro into what the agent does (the hero lead) and its last sentence, which always says
+    what stays with a person. Answer engines lift the first paragraph, so it stays short."""
+    cut = text.rindex(". ") + 1
+    return text[:cut], text[cut:].strip()
+
+
+def describe(text, lo=70, hi=158):
+    """Meta description: as many whole sentences as fit; shortened with an ellipsis only if none does."""
+    ends = [m.end() for m in re.finditer(r"[.?!](?= |$)", text) if lo <= m.end() <= hi]
+    return text[:ends[-1]] if ends else clip(text, hi)
 
 
 def clip(text, n=158):
@@ -3082,7 +3124,7 @@ def build_lib_case(c):
     slug = c["page"]
     ref = "ucl-" + c["slug"]
     ind = LIB["inds"][c["ind"]]
-    title = lib_title(c)
+    title, *qa = lib_seo(c)
     fl = c["flow"]
     flow = "".join(f"<li><strong>{e(h)}</strong>{e(t)}</li>" for h, t in
                    (("It starts with", fl["start"]), ("The AI agent", fl["agent"]),
@@ -3097,6 +3139,7 @@ def build_lib_case(c):
     nxt = "".join(f"<li>{e(x)}</li>" for x in c.get("next", []))
     main = f"""
 {hero(title, c["tagline"], ref, f"Use case · {ind['name']}", slug=slug, tone="lime")}
+{answer_first(qa)}
 <section class="section"><div class="wrap split">
   <div><h2>How it works</h2><ol class="steps">{flow}</ol></div>
   <div><h2>What the agent does, step by step</h2>{f'<ul class="ticks">{steps}</ul>' if steps else f'<p class="big">{e(fl["agent"])}</p>'}</div>
@@ -3113,16 +3156,19 @@ def build_lib_case(c):
 <section class="section"><div class="wrap">{section_head("Browse", "Related use cases", accent="use cases")}
 <div class="facets">{facet_chips(slug, c)}</div>{lib_cards(slug, related(c))}</div></section>
 {cta_band(ref + "-band")}"""
-    desc = clip(c["tagline"])
-    return page(slug, title, desc, main, ld=[service_ld(slug, title, desc)], ref=ref), title, desc
+    desc = describe(c["tagline"])
+    return page(slug, title, desc, main, ld=[service_ld(slug, title, desc), faq_ld([qa])], ref=ref), title, desc
 
 
 def build_hub(kind, fid):
+    import library_seo
     slug = hub_slug(kind, fid)
     v = LIB["vocab"][kind][fid]
     members = LIB["hubs"][(kind, fid)]
     title = hub_title(kind, fid)
     ref = f"hub-{kind}-{fid}"
+    lead, rule = lead_and_rule(v["intro"])
+    qa = library_seo.HUBS[(kind, fid)]
     # Other hubs that share the most use cases with this one: the cross-links between entry points.
     near = {}
     for c in members:
@@ -3133,18 +3179,30 @@ def build_hub(kind, fid):
     near = sorted(near, key=lambda x: -near[x])[:10]
     chips = "".join(f'<a class="facet" href="{rel(slug, hub_slug(k2, f2))}">{e(LIB["vocab"][k2][f2]["name"])}</a>' for k2, f2 in near)
     main = f"""
-{hero(title, v["intro"], ref, f"Use cases · {HUB_KINDS[kind][0]}", slug=slug, tone="lime", task=("#list", "See the use cases"))}
-<section class="section" id="list"><div class="wrap">{section_head(HUB_KINDS[kind][0], v["name"], intro=(
-    "Each one is a workflow where an AI agent does the reading, matching and drafting, and a person approves "
-    "anything that reaches a customer, a supplier or the books."))}{lib_cards(slug, members)}
+{hero(title, lead, ref, f"Use cases · {HUB_KINDS[kind][0]}", slug=slug, tone="lime", task=("#list", "See the use cases"))}
+<section class="section" id="list"><div class="wrap">{section_head(HUB_KINDS[kind][0], v["name"], intro=rule)}{lib_cards(slug, members)}
 {f'<div class="facets"><div class="facet-row"><span class="muted small">Related</span>{chips}</div></div>' if chips else ''}
 <p class="more"><a class="link" href="{rel(slug, 'use-cases/')}">All use cases&nbsp;<span class="arrow" aria-hidden="true"></span></a></p></div></section>
+{answer_first(qa)}
 {cta_band(ref + "-band")}"""
-    desc = clip(v["intro"])
-    return page(slug, title, desc, main, ref=ref), title, desc
+    desc = describe(v["intro"])
+    ld = [collection_ld(slug, title, [(c["page"], lib_name(c)) for c in members]), faq_ld([qa])]
+    return page(slug, title, desc, main, ld=ld, ref=ref), title, desc
+
+
+def lib_name(c):
+    return lib_seo(c)[0] if c["own"] else c["title"]
+
+
+def collection_ld(slug, name, items):
+    """CollectionPage listing the pages a browse page links to, in order."""
+    return {"@type": "CollectionPage", "@id": url(slug) + "#page", "url": url(slug), "name": name,
+            "isPartOf": {"@id": WEBSITE_ID}, "mainEntity": {"@type": "ItemList", "itemListElement": [
+                {"@type": "ListItem", "position": i + 1, "name": n, "url": url(s)} for i, (s, n) in enumerate(items)]}}
 
 
 def build_hub_index(kind):
+    import library_seo
     slug = f"use-cases/{kind}/"
     browse = HUB_KINDS[kind][1]
     items =[(hub_slug(k, f), LIB["vocab"][k][f]["name"], f'{len(m)} use cases. {clip(LIB["vocab"][k][f]["intro"], 120)}')
@@ -3154,14 +3212,22 @@ def build_hub_index(kind):
             if fid in LIB["inds"]:
                 items.append((target, LIB["inds"][fid]["name"], next(p["lead"] for p in PLAYS if p["slug"] == target)))
         items.sort(key=lambda x: x[1])
-    title = f"AI Use Cases {browse}"
+    # An industry with its own landing page has no hub, so its use cases are listed here.
+    by_industry = "".join(
+        f'<h2>{e(LIB["inds"][fid]["name"])} use cases</h2>'
+        f'{lib_cards(slug, [c for c in LIB["cases"] if c["ind"] == fid])}'
+        for fid in INDUSTRY_LANDING if fid in LIB["inds"]) if kind == "industries" else ""
+    qa = library_seo.INDEXES[kind]
+    title = f"AI Use Cases by {browse[3:].title().replace(" Of ", " of ")}"
     desc = f"Browse AI agent use cases {browse.lower()}: each page explains the workflow, what a person decides and what you end up with."
     main = f"""
 {hero(title, desc, "hubs-" + kind, "Use cases", slug=slug, tone="lime", task=("#list", "Browse"))}
-<section class="section" id="list"><div class="wrap">{rows(slug, items, heading="h2")}
+<section class="section" id="list"><div class="wrap">{rows(slug, items, heading="h2")}{by_industry}
 <p class="more"><a class="link" href="{rel(slug, 'use-cases/')}">All use cases&nbsp;<span class="arrow" aria-hidden="true"></span></a></p></div></section>
+{answer_first(qa)}
 {cta_band("hubs-" + kind + "-band")}"""
-    return page(slug, title, desc, main, ref="hubs-" + kind), title, desc
+    ld = [collection_ld(slug, title, [(s, n) for s, n, _ in items]), faq_ld([qa])]
+    return page(slug, title, desc, main, ld=ld, ref="hubs-" + kind), title, desc
 
 
 def browse_block(slug):
@@ -3600,10 +3666,11 @@ def build_book():
     <noscript><p>Email <a href="mailto:{EMAIL_SALES}">{EMAIL_SALES}</a> and we'll set up a time.</p></noscript>
   </div>
 </div></section>{calendar}
+{faq_section(FAQ_BOOK)}
 <script>
 {js}
 </script>"""
-    return page(slug, "Book a free discovery call", desc, main, ref="book")
+    return page(slug, "Book a free discovery call", desc, main, ld=[faq_ld(FAQ_BOOK)], ref="book")
 
 
 def page_title(slug):
@@ -4171,10 +4238,10 @@ def committed(path):
 
 def lastmods(pages):
     """Each page's lastmod: the committed sitemap's date if its HTML matches HEAD, otherwise today.
-    <script> blocks and the shared footer are ignored, so a tracking change or a new footer link doesn't re-date
-    every page."""
+    <script> blocks, font preloads and the shared footer are ignored, so a tracking change, a speed fix or a new
+    footer link doesn't re-date every page."""
     prev = dict(re.findall(r"<loc>(.*?)</loc>\s*<lastmod>(.*?)</lastmod>", committed("sitemap.xml") or ""))
-    strip = lambda h: re.sub(r"<(script|footer)\b.*?</\1>", "", h or "", flags=re.S)
+    strip = lambda h: re.sub(r"<(script|footer)\b.*?</\1>|\s*<link rel=\"preload\"[^>]*>", "", h or "", flags=re.S)
     return {slug: prev.get(url(slug), TODAY) if strip(body) == strip(committed(f"{slug}index.html")) else TODAY
             for slug, body in pages}
 
@@ -4205,8 +4272,8 @@ def build_redirect(from_slug, to_slug):
 
 def main():
     global TRACKER_JS, CONTACT_URL
-    check_questions()
     load_library()
+    check_questions()
     if HUBSPOT_FORM_ID:
         CONTACT_URL = url(BOOK_SLUG)
     TRACKER_JS = (TRACKER_JS.replace("__UMAMI_HOST__", UMAMI_HOST)
@@ -4254,6 +4321,15 @@ def main():
             if v in seen:
                 raise SystemExit(f"duplicate {tag!r} on {s_} and {seen[v]}: {v}")
             seen[v] = s_
+    limits = []  # the GEO audit's limits, so a long title fails here instead of on the live site
+    for s_, b, *_ in out:
+        for what, tag, end, lo, hi in (("title", "<title>", "</title>", 15, 65),
+                                       ("description", '<meta name="description" content="', '"', 70, 160)):
+            n = len(html.unescape(b.split(tag, 1)[1].split(end, 1)[0]))
+            if not lo <= n <= hi:
+                limits.append(f"  {s_ or '/'}: {what} is {n} characters, not {lo}-{hi}")
+    if limits:
+        raise SystemExit("titles or descriptions outside search limits:\n" + "\n".join(limits))
     lib_only = {s_ for s_, *_ in lib_pages}
     # The weekly analytics job (career/_analytics fetch-gsc) inspects these URLs for the rollout gates.
     wave_of = {ind: i + 1 for i, (_, inds_) in enumerate(LIBRARY_WAVES) for ind in inds_}
