@@ -9,7 +9,7 @@
   --line: #d9d5df;
   --stroke: 1px solid var(--line);
   --max: 1360px;
-  --display: Manrope, Inter, sans-serif;
+  --display: Manrope, "Manrope Fallback", Inter, sans-serif;
 }
 @font-face {
   font-family: Manrope;
@@ -25,6 +25,9 @@
 /* Arial scaled to Inter's metrics, so text doesn't reflow (and shift the hero) when Inter swaps in */
 @font-face { font-family: "Inter Fallback"; src: local("Arial"); size-adjust: 107.12%;
   ascent-override: 90.44%; descent-override: 22.52%; line-gap-override: 0%; }
+/* The same for headings, so a title keeps its line breaks when Manrope swaps in */
+@font-face { font-family: "Manrope Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"); font-weight: 200 800; size-adjust: 102.29%;
+  ascent-override: 104.22%; descent-override: 29.33%; line-gap-override: 0% }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 96px; }
 /* Focus ring: ink on light surfaces, lime on ink (.band). currentColor vanished on ink and lime. */
