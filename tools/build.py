@@ -3218,7 +3218,7 @@ def build_hub_index(kind):
         f'{lib_cards(slug, [c for c in LIB["cases"] if c["ind"] == fid])}'
         for fid in INDUSTRY_LANDING if fid in LIB["inds"]) if kind == "industries" else ""
     qa = library_seo.INDEXES[kind]
-    title = f"AI Use Cases by {browse[3:].title().replace(" Of ", " of ")}"
+    title = "AI Use Cases by " + browse[3:].title().replace(" Of ", " of ")
     desc = f"Browse AI agent use cases {browse.lower()}: each page explains the workflow, what a person decides and what you end up with."
     main = f"""
 {hero(title, desc, "hubs-" + kind, "Use cases", slug=slug, tone="lime", task=("#list", "Browse"))}

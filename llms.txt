@@ -56,7 +56,7 @@ Pricing: The first discovery call is free. The Discovery Sprint is a fixed fee a
 - [AI Use Cases by Industry](https://visionzlab.com/use-cases/industries/): Browse AI agent use cases by industry: each page explains the workflow, what a person decides and what you end up with.
 - [AI Use Cases by Business Area](https://visionzlab.com/use-cases/functions/): Browse AI agent use cases by business area: each page explains the workflow, what a person decides and what you end up with.
 - [AI Use Cases by Skill](https://visionzlab.com/use-cases/skills/): Browse AI agent use cases by skill: each page explains the workflow, what a person decides and what you end up with.
-- [AI Use Cases by Type Of Work](https://visionzlab.com/use-cases/tasks/): Browse AI agent use cases by type of work: each page explains the workflow, what a person decides and what you end up with.
+- [AI Use Cases by Type of Work](https://visionzlab.com/use-cases/tasks/): Browse AI agent use cases by type of work: each page explains the workflow, what a person decides and what you end up with.
 - [AI Use Cases in Finance and accounting](https://visionzlab.com/use-cases/functions/finance/): Finance teams spend their days moving numbers between invoices, statements and the ledger.
 - [AI Use Cases in Sales and quoting](https://visionzlab.com/use-cases/functions/sales/): Quoting and order work starts with messy requests: emails, PDFs, spreadsheets and phone notes.
 - [AI Use Cases in Customer service](https://visionzlab.com/use-cases/functions/service/): Customer messages arrive through inboxes, portals, chat and the phone, and each one needs the right owner and a sensible reply.
