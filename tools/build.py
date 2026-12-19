@@ -47,9 +47,10 @@ HUBSPOT_MEETINGS_URL = "https://meetings-na3.hubspot.com/frank-goortani"
 LEGAL_NAME = "VisionZone One Consulting Inc."
 
 # Illustrations (generated in the site's isometric line-art style). Missing files fall back to computer.webp.
-# An optional fourth item is a smaller copy for phones, (path, width), offered through srcset.
+# Any further items are smaller copies, (path, width) from narrowest up, offered through srcset.
 ART = {
-    "machine": ("public/art/workflow-machine.webp", 1448, 1086, ("public/art/workflow-machine-800.webp", 800)),
+    "machine": ("public/art/workflow-machine.webp", 1448, 1086, ("public/art/workflow-machine-660.webp", 660),
+                ("public/art/workflow-machine-800.webp", 800)),
     "hero": ("public/art/hero-agents.webp", 1200, 800, ("public/art/hero-agents-800.webp", 800)),
     "sprint": ("public/art/sprint.webp", 900, 900),
     "lab": ("public/art/lab.webp", 900, 900),
@@ -506,6 +507,68 @@ PLAYS = [
                  "information security plan tax preparers are expected to keep.")],
         "demo": "acct-year-end-chase",
         "ref": "play-c",
+    },
+    {
+        "slug": "for/real-estate-brokerages/",
+        "question": ("What office work can AI take off a real estate brokerage's staff?",
+                     "The first pass on paperwork: checking deal packages against your checklist, reading condition "
+                     "dates into one calendar, drafting listing entries and sorting agent requests. Your staff and "
+                     "broker of record confirm, submit and sign off."),
+        "art": "employee",
+        "nav": "Real Estate Brokerages",
+        "title": "AI for Real Estate Brokerage Offices",
+        "h1": "Still sending deal packages back to agents?",
+        "accent": "back to agents?",
+        "description": "Incomplete deal packages, condition dates, listing paperwork: see how AI does the first pass "
+                       "for a brokerage office, and your people sign off.",
+        "lead": "We take the checking, chasing and re-keying off your office, so agents get faster answers and your "
+                "broker of record reviews complete files.",
+        "demo": "re-deal-check",
+        "checklist": {
+            "title": "Deal package check",
+            "client": "Sample deal · residential purchase · 3 of 6 ready",
+            "cols": ("On your checklist", "In the package"),
+            "rows": [("Purchase agreement", "Ready", "ok"), ("Buyer representation form", "Ready", "ok"),
+                     ("Deposit receipt", "Ready", "ok"), ("Financing waiver", "Not due yet", "info"),
+                     ("Amendment", "Initials missing", "check"), ("Client ID record", "Missing", "check")],
+            "flag": "The closing date differs between the agreement and the amendment. Ask the agent which is right.",
+        },
+        "example": {
+            "title": "One long PDF in. A checked deal file out.",
+            "accent": "checked deal file out.",
+            "in": ("What the agent sends", "Subject: new deal!!\n\nHi, firm deal attached.\nEverything is in the one "
+                   "PDF.\nThe amendment is at the back.\n\n- deal docs FINAL.pdf"),
+            "rules": ("What your office already has", ["Your deal checklist", "Your required forms and fields",
+                      "Your file names and folders"]),
+            "out": ("What your team gets to check", [("Agreement", "Split and named", "ok"),
+                    ("Deposit receipt", "Split and named", "ok"), ("Amendment", "Initials missing", "check"),
+                    ("Client ID record", "Not in the package", "check")],
+                    "A note to the agent is drafted with the two open items. Your staff read it, change it and send it."),
+        },
+        "problems": [
+            ("re-deal-check", "Deal packages come back two or three times",
+             "Every package is checked against your list the first time, with the missing-items note drafted."),
+            ("re-status-watch", "Condition dates live in people's heads",
+             "Dates are read from offers, waivers and amendments into one calendar, with reminders drafted."),
+            ("re-listing-draft", "Listing paperwork gets typed twice",
+             "The listing entry is drafted from the signed paperwork and the gaps are listed. The agent submits it."),
+            ("re-agent-request-desk", "Agent requests arrive from everywhere",
+             "Forms, emails and texts land in one log, go to the right person and get a drafted reply."),
+            ("re-design-request", "Marketing requests arrive half complete",
+             "Missing details are asked for up front, and the first draft follows your templates and brand rules."),
+            ("re-commission-statement", "Commission statements wait for month-end",
+             "Statements and co-op invoices are drafted when a deal closes. Accounting settles what doesn't match."),
+        ],
+        "people": ["The broker of record's review and sign-off", "Interpreting the agreement and advising clients",
+                   "Submitting to the board, with their own account", "Trust money: the system never touches it"],
+        "faq": [("Our franchise or back-office system already does some of this. Do we need you?", "Maybe not. If a tool "
+                 "you already pay for does the job, keep it. We look at what still gets done by hand around it, and "
+                 "tell you on the discovery call if there isn't enough left to be worth a build."),
+                ("Does it submit listings or deals on its own?", "No. It prepares drafts and lists what's missing. Your "
+                 "agents and staff submit with their own accounts, and the broker of record signs off."),
+                ("Where do our clients' documents go?", "Only to accounts and AI services you approve before we start, "
+                 "and they're never used to train an AI model. Where you need it, data is processed in Canada.")],
+        "ref": "play-real-estate",
     },
     {
         "slug": "for/small-business/",
@@ -1674,6 +1737,7 @@ FINDER = {
                                      "tax"],
     "use-cases/acct-year-end-chase/": ["year-end", "year end", "tax season", "tax document", "client document",
                                        "missing document"],
+    "for/real-estate-brokerages/": ["real estate", "realt", "brokerage", "listing", "mls", "deal package", "commission"],
     "for/mortgage-brokers/": ["mortgage", "lender", "pre-approval", "preapproval", "refinanc"],
     "use-cases/order-entry/": ["order", "purchase order", "po", "erp", "re-key", "rekey", "retyp", "re-typ",
                                "re-enter", "typing", "copying", "data entry", "sales order"],
@@ -1808,8 +1872,8 @@ def art(slug, key, alt="", eager=False):
     if not (ROOT / path).exists():
         path, w, h, small = "public/computer.webp", 640, 540, []
     load = 'fetchpriority="high"' if eager else 'loading="lazy"'
-    srcset = (f' srcset="{rel(slug, small[0][0])} {small[0][1]}w, {rel(slug, path)} {w}w"'
-              ' sizes="(max-width: 860px) 100vw, 50vw"' if small else "")
+    copies = ", ".join(f"{rel(slug, p)} {pw}w" for p, pw in [*small, (path, w)])
+    srcset = f' srcset="{copies}" sizes="(max-width: 860px) calc(100vw - 40px), 50vw"' if small else ""
     return (f'<img src="{rel(slug, path)}"{srcset} alt="{e(alt)}" width="{w}" height="{h}" {load} '
             'decoding="async" />')
 
@@ -1856,6 +1920,7 @@ OG_HEADLINES = {
     "for/machine-shops/": "AI quoting for|machine shops and fabricators",
     "for/insurance-brokers/": "AI for|insurance brokers",
     "for/accountants-bookkeepers/": "AI for accountants|and bookkeepers",
+    "for/real-estate-brokerages/": "AI for real estate|brokerage offices",
     "for/small-business/": "AI for|small businesses",
     "for/mortgage-brokers/": "AI for|mortgage brokers",
     "instead-of-hiring/": "Before you hire,|look at the work",
@@ -2683,14 +2748,14 @@ def build_problem_play(p):
     cards = "".join(
         f'<div class="card"><h3>{e(t)}</h3><p>{e(d)}</p><div class="card-links">'
         f'{demo_button(slug, case, f"{ref}-{case}", cls="btn btn-sm btn-ink")}'
-        f'<a class="link" href="{rel(slug, pages[case])}">How it works</a></div></div>'
+        + (f'<a class="link" href="{rel(slug, pages[case])}">How it works</a>' if case in pages else "") + '</div></div>'
         for case, t, d in p["problems"])
     shown = {case for case, *_ in p["problems"]}
     rest = [c for c in LIB["cases"] if facet_link("industries", c["ind"], c) == slug and c["slug"] not in shown]
     more = ", ".join(f'<a class="link" href="{rel(slug, c["page"])}">{e(c["title"])}</a>' for c in rest)
     more = f'<p class="more">Also in the library: {more}</p>' if rest else ""
     people = "".join(f"<li>{e(x)}</li>" for x in p["people"])
-    fig = checklist_figure(next(u for u in LANDINGS if u["slug"] == p["visual"])["checklist"])
+    fig = checklist_figure(p.get("checklist") or next(u for u in LANDINGS if u["slug"] == p["checklist_from"])["checklist"])
     main = f"""
 {hero(p["h1"], p["lead"], ref, "For " + p["nav"].replace("&", "and").lower(), slug=slug, accent=p["accent"],
       visual=fig, second=demo_button(slug, p["demo"], ref + "-hero"))}
@@ -2878,13 +2943,14 @@ def build_use_case(u):
 
 
 def checklist_figure(k):
-    """Hero visual for a landing: a labelled concept checklist with invented data."""
+    """Hero visual for a landing or industry page: a labelled concept checklist with invented data."""
+    cols = k.get("cols", ("On last year's file", "This year"))
     rows_ = "".join(f'<tr><td>{e(item)}</td><td><span class="st st-{tone}">{e(status)}</span></td></tr>'
                     for item, status, tone in k["rows"])
     return f"""<div class="frame hero-demo-frame"><figure class="hero-demo">
   <figcaption class="hero-demo-top"><span class="tag">{e(k["title"])}</span><span class="demo-pill">Concept example · invented data</span></figcaption>
   <p class="muted small">{e(k["client"])}</p>
-  <div class="tbl"><table><thead><tr><th scope="col">On last year's file</th><th scope="col">This year</th></tr></thead>
+  <div class="tbl"><table><thead><tr><th scope="col">{e(cols[0])}</th><th scope="col">{e(cols[1])}</th></tr></thead>
   <tbody>{rows_}</tbody></table></div>
   <p class="hero-demo-flag"><strong>For a person:</strong> {e(k["flag"])}</p>
 </figure></div>"""
@@ -2931,7 +2997,7 @@ HUB_KINDS = {"industries": ("Industry", "By industry"), "functions": ("Business 
              "skills": ("What the AI does", "By skill"), "tasks": ("Type of work", "By type of work")}
 HUB_MIN = 3  # a hub needs at least this many use cases, or it isn't built (no thin pages)
 # Industries that already have a hand-written "Who we help" page: that page is their landing, not a second hub.
-INDUSTRY_LANDING = {"insurance": "for/insurance-brokers/", "accounting": "for/accountants-bookkeepers/",
+INDUSTRY_LANDING = {"real_estate": "for/real-estate-brokerages/", "insurance": "for/insurance-brokers/", "accounting": "for/accountants-bookkeepers/",
                     "manufacturing": "for/machine-shops/", "distribution": "for/distributors-manufacturers/"}
 PREFIX_LANDING = {"mtg-": "for/mortgage-brokers/"}
 NO_INDUSTRY_HUB = {"core"}  # the nine site use cases are the featured list on /use-cases/

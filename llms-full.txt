@@ -144,6 +144,10 @@ AI agents that take submission, certificate and renewal paperwork off your broke
 
 An AI employee for the routine bookkeeping work — so your team spends its time on clients.
 
+### Real Estate Brokerages
+
+We take the checking, chasing and re-keying off your office, so agents get faster answers and your broker of record reviews complete files.
+
 ### Small Business
 
 Practical AI for owner-run businesses — start small, keep control, grow from there.
@@ -3457,6 +3461,160 @@ A client's receipts and bank statement come in. The assistant matches receipts t
 Q: Can you check our firm's security too?
 
 Yes. Accounting firms hold exactly the data attackers want. Our Security Review checks email and sign-in, cloud settings, client portals and backups, and gives you a plain-English fix list. In the US it also helps you prepare the written information security plan tax preparers are expected to keep.
+
+## Not sure where to start?
+
+Book a free discovery call. We'll look at your work together and tell you plainly where AI would help — and where it wouldn't.
+
+Book a free discovery call
+
+---
+
+# AI for Real Estate Brokerage Offices
+
+URL: https://visionzlab.com/for/real-estate-brokerages/
+
+For real estate brokerages
+
+# Still sending deal packages back to agents?
+
+We take the checking, chasing and re-keying off your office, so agents get faster answers and your broker of record reviews complete files.
+
+Book a free discovery call Try the walkthrough
+
+Deal package check Concept example · invented data
+
+Sample deal · residential purchase · 3 of 6 ready
+
+On your checklist In the package
+
+Purchase agreement Ready
+
+Buyer representation form Ready
+
+Deposit receipt Ready
+
+Financing waiver Not due yet
+
+Amendment Initials missing
+
+Client ID record Missing
+
+For a person: The closing date differs between the agreement and the amendment. Ask the agent which is right.
+
+Concept example · invented data
+
+## One long PDF in. A checked deal file out.
+
+What the agent sends
+
+Subject: new deal!! Hi, firm deal attached. Everything is in the one PDF. The amendment is at the back. - deal docs FINAL.pdf
+
+What your office already has
+
+- Your deal checklist
+
+- Your required forms and fields
+
+- Your file names and folders
+
+What your team gets to check
+
+Document Status
+
+Agreement Ready Split and named
+
+Deposit receipt Ready Split and named
+
+Amendment Check Initials missing
+
+Client ID record Check Not in the package
+
+A note to the agent is drafted with the two open items. Your staff read it, change it and send it.
+
+Sound familiar?
+
+## Pick the one that costs you the most time
+
+Each walkthrough takes you from the first document to the finished work, with invented data. No sign-up.
+
+### Deal packages come back two or three times
+
+Every package is checked against your list the first time, with the missing-items note drafted.
+
+Try the walkthrough
+
+### Condition dates live in people's heads
+
+Dates are read from offers, waivers and amendments into one calendar, with reminders drafted.
+
+Try the walkthrough
+
+### Listing paperwork gets typed twice
+
+The listing entry is drafted from the signed paperwork and the gaps are listed. The agent submits it.
+
+Try the walkthrough
+
+### Agent requests arrive from everywhere
+
+Forms, emails and texts land in one log, go to the right person and get a drafted reply.
+
+Try the walkthrough
+
+### Marketing requests arrive half complete
+
+Missing details are asked for up front, and the first draft follows your templates and brand rules.
+
+Try the walkthrough
+
+### Commission statements wait for month-end
+
+Statements and co-op invoices are drafted when a deal closes. Accounting settles what doesn't match.
+
+Try the walkthrough
+
+## What stays with your people
+
+- The broker of record's review and sign-off
+
+- Interpreting the agreement and advising clients
+
+- Submitting to the board, with their own account
+
+- Trust money: the system never touches it
+
+How we protect client data
+
+## How to start
+
+- Now: click through a walkthrough.
+
+- Free: a discovery call, then a memo of up to one page on where we'd start, and why.
+
+- Then, if it makes sense: a paid Discovery Sprint. A working prototype on your own documents in 2–4 weeks, and a clear go/no-go.
+
+Book a free discovery call
+
+The short answer
+
+## What office work can AI take off a real estate brokerage's staff?
+
+The first pass on paperwork: checking deal packages against your checklist, reading condition dates into one calendar, drafting listing entries and sorting agent requests. Your staff and broker of record confirm, submit and sign off.
+
+## Questions
+
+Q: Our franchise or back-office system already does some of this. Do we need you?
+
+Maybe not. If a tool you already pay for does the job, keep it. We look at what still gets done by hand around it, and tell you on the discovery call if there isn't enough left to be worth a build.
+
+Q: Does it submit listings or deals on its own?
+
+No. It prepares drafts and lists what's missing. Your agents and staff submit with their own accounts, and the broker of record signs off.
+
+Q: Where do our clients' documents go?
+
+Only to accounts and AI services you approve before we start, and they're never used to train an AI model. Where you need it, data is processed in Canada.
 
 ## Not sure where to start?
 
