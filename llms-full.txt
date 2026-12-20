@@ -3010,7 +3010,7 @@ Mostly for the reading and re-keying. Agents read emailed RFQs and purchase orde
 
 Requests arrive as emails, PDFs and spreadsheets. Someone reads each one, looks up part numbers and pricing, re-keys it into the ERP, and chases what's missing. When volume spikes, quotes go out late and orders wait.
 
-We build agents that do the reading and the re-keying: they match items to your catalogue, draft the quote or the order, and flag anything unusual. Your inside sales and customer service teams approve every quote and every order before it goes anywhere.
+We build agents that do the reading and the re-keying: they match items to your catalogue, draft the quote or the order, and flag anything unusual. Your inside sales and customer service teams approve the decisions that matter, such as what goes to a customer.
 
 Most engagements start with a discovery sprint on one workflow, usually quotes or order entry, using your real documents.
 
@@ -4058,7 +4058,7 @@ What we build runs on your accounts and tools, with the permissions you set. You
 
 ### We use it ourselves
 
-We run AI assistants in our own day-to-day work, and a person approves everything that goes out.
+We run AI assistants in our own day-to-day work, and our team approves the decisions that matter.
 
 ## Questions
 

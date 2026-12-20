@@ -398,7 +398,7 @@ PLAYS = [
             "and orders wait.",
             "We build agents that do the reading and the re-keying: they match items to your catalogue, draft the "
             "quote or the order, and flag anything unusual. Your inside sales and customer service teams approve "
-            "every quote and every order before it goes anywhere.",
+            "the decisions that matter, such as what goes to a customer.",
             "Most engagements start with a discovery sprint on one workflow, usually quotes or order entry, using "
             "your real documents.",
         ],
@@ -1187,8 +1187,8 @@ TRUST = [
      "a working prototype, a costed build plan and a clear go/no-go — before you commit to anything bigger."),
     ("Built on your accounts", "What we build runs on your accounts and tools, with the permissions you set. "
      "You own it."),
-    ("We use it ourselves", "We run AI assistants in our own day-to-day work, and a person approves everything "
-     "that goes out."),
+    ("We use it ourselves", "We run AI assistants in our own day-to-day work, and our team approves the decisions "
+     "that matter."),
 ]
 FAQ_EXPERIENCE = [
     ("Is this VisionzLab's client work?", "No. It's our team's background, from roles held at other companies. "

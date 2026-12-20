@@ -60,7 +60,7 @@ FUNCTIONS = {
         intro="Marketing teams turn briefs, listings and product details into copy, campaign reports and "
               "announcements. An AI agent drafts from your templates and brand rules, checks each request is "
               "complete, and pulls campaign numbers into one report with anomalies flagged. Your marketers edit the "
-              "words, decide the message and approve everything before it is published or sent."),
+              "words, decide the message and approve what is published or sent."),
     "leadership": dict(
         name="Leadership and reporting",
         intro="Leaders need a clear weekly or monthly picture without someone rebuilding it by hand. An AI agent "
@@ -286,7 +286,7 @@ INDUSTRY_SEO = {
         audience="small and mid-sized businesses",
         intro="Most businesses share the same paperwork: quotes, orders, invoices, a busy inbox and the monthly "
               "report. An AI agent reads what arrives, checks it against your records and drafts the next step, from "
-              "a quote to a variance commentary. Your team approves every price, reply and number, and the agent "
+              "a quote to a variance commentary. Your team approves the decisions that matter, and the agent "
               "marks what it isn't sure of."),
     "knowledge": dict(
         audience="growing teams",
@@ -311,7 +311,7 @@ INDUSTRY_SEO = {
         intro="Brokerage desks juggle carrier notices, applications, renewals, certificates and commission "
               "statements. An AI agent reads each document, keeps pending lists and renewal calendars, checks files "
               "for completeness and drafts the paperwork and outreach. All insurance and mortgage advice comes from "
-              "the licensed broker, advisor or agent, who approves everything sent."),
+              "the licensed broker, advisor or agent, who approves what is sent."),
     "manufacturing": dict(
         audience="manufacturers and machine shops",
         intro="Job shops and fabricators live on RFQs, customer POs, work orders and shipping paperwork. An AI agent "
