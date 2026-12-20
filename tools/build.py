@@ -3578,7 +3578,7 @@ def build_person(m):
     slug, name, role, photo = m["slug"], m["name"], m["role"], m["photo"]
     canonical = url(slug)
     person = {"@type": "Person", "@id": canonical + "#person", "name": name, "jobTitle": role,
-              "email": f"mailto:{m['email']}", "worksFor": {"@id": ORG_ID},
+              "email": f"mailto:{m['email']}", "affiliation": {"@id": ORG_ID},
               "image": f"{SITE}/public/team/{photo}.jpg", "url": canonical}
     profile = {"@type": "ProfilePage", "@id": canonical + "#page", "url": canonical, "name": f"{name}, {role}",
                "mainEntity": {"@id": person["@id"]}}
