@@ -64,6 +64,10 @@ ART = {
 EMAIL_GENERAL = "hello@visionzlab.com"  # alias on frank@ (Workspace, 2026-11-01): no extra mailbox
 EMAIL_FRANK = "frank@visionzlab.com"
 EMAIL_SALES = "asal@visionzlab.com"
+EMAIL_OUTREACH = "asal@getvisionzlab.com"  # alias of EMAIL_SALES, used for first emails to new leads
+# Lets someone who got a first email confirm the sender on our own site (Frank, 2026-12-21).
+OUTREACH_NOTE = (f'Our first email to you may come from {EMAIL_OUTREACH}. That address is ours. To check, write to '
+                 f'<a class="link" href="mailto:{EMAIL_GENERAL}">{EMAIL_GENERAL}</a>.')
 
 # Brand search: "visionzlab" is one word that Google readily "corrects" to "vision lab". These spellings tell it
 # (WebSite + Organization alternateName) that the variants all mean this site, so a brand query resolves here.
@@ -3526,6 +3530,7 @@ def build_about():
   the United States, online or on site.</p></div>
   <div><h2>Who you'll talk to</h2><p class="big">Every engagement starts with our business development lead, and
   every build is led by our founder.</p>
+  <p>{OUTREACH_NOTE}</p>
   <div class="actions"><a class="btn btn-ink" href="{rel(slug, ASAL['slug'])}">Meet our VP of Business Development&nbsp;<span class="arrow" aria-hidden="true"></span></a>
   <a class="btn" href="{rel(slug, FRANK['slug'])}">Meet our founder&nbsp;<span class="arrow" aria-hidden="true"></span></a></div></div>
 </div></section>
@@ -3716,6 +3721,7 @@ def build_book():
       <li>Where AI could help and where people should stay in control</li>
       <li>Whether a Discovery Sprint is a useful next step</li></ul>
     <p>Prefer email? <a class="link" href="mailto:{EMAIL_SALES}">{EMAIL_SALES}</a></p>
+    <p class="muted small">{OUTREACH_NOTE}</p>
   </div>
   <div class="panel book-form">
     <div class="book-who">
