@@ -2892,6 +2892,8 @@ Your staff
 
 - Pass every tax question to the client's accountant
 
+See one real AI run, mistakes included
+
 ## What the agent does
 
 - Reads your client list and last year's files
@@ -4993,6 +4995,126 @@ There's often another way in, such as an export and import, a database view or a
 Q: Can our IT team or provider be involved?
 
 Please bring them. They can join the discovery call, review the design and the permissions, and take over the running if you want that.
+
+## Not sure where to start?
+
+Book a free discovery call. We'll look at your work together and tell you plainly where AI would help — and where it wouldn't.
+
+Book a free discovery call
+
+---
+
+# An AI Year-End Document Check, Mistakes Included
+
+URL: https://visionzlab.com/proof/year-end-document-check/
+
+Invented client, real AI output
+
+# One real AI run on an invented client file
+
+We gave an AI model a small set of year-end documents and asked it to find what was missing and draft the reminder. Here is what it wrote, and what had to change.
+
+Book a free discovery call How the workflow works
+
+The test
+
+## What we gave it
+
+### The file
+
+Last year's list, the firm's rules and 12 client files. The company, the accounting firm and every name and amount are invented.
+
+### The traps
+
+A statement with the wrong month inside, a tax form for the wrong year, a loan account closed in March and a photo too blurred to read.
+
+### The run
+
+We wrote the answer key first, then ran the same task three times. This is the first run, chosen before we read any of them.
+
+The output
+
+## What it found, item by item
+
+Shortened from the AI's own table. The statuses are unchanged.
+
+Document Status What the AI reported
+
+Bank statements, 12 months Partial November is missing. The file named "november" holds the October statement.
+
+Line of credit statements Received The account closed on 31 March, so no later statements are needed.
+
+T4 Summary Missing The file sent is for 2024. There is no 2025 summary.
+
+Walk-in cooler lease Received The term covers all of 2025.
+
+Insurance invoice Missing The client wrote "same as last year", which is not a document.
+
+Delivery van log Partial October to December is missing.
+
+Inventory count Ask a person Counted on 28 December. A large delivery on 30 December was not counted.
+
+GST/HST returns Received All four are listed as filed, but the file shows dates only. It asked whether that is enough.
+
+New oven invoice Ask a person The photo is blurred. The date and the full total can't be read.
+
+Second van lease Missing Mentioned in the client's email. No agreement was sent.
+
+The client also asked a tax question about the oven. The AI listed it for the accountant and did not answer it.
+
+The mistakes
+
+## Two lines we had to correct
+
+Both were in the draft reminder to the client. An AI assistant made these corrections, not an accountant.
+
+### It said something was done that wasn't
+
+The AI wrote: We've passed your question about the oven to our accountant, [name].
+
+Corrected: Your question about the oven is one for our accountant, [name].
+
+Nobody had passed it on yet.
+
+### It asked for something nobody had decided to ask for
+
+The AI wrote: Invoice or delivery note for the 30 December stock delivery
+
+Corrected: Line removed until the accountant decides.
+
+The AI had marked this as a question for the accountant, then put it in the client's reminder anyway.
+
+Sample scorecard
+
+## What this shows, and what it doesn't
+
+A sprint on your own workflow can be scored the same way.
+
+Measure Result What it doesn't show
+
+Items given the right status 10 of 10 in this run One small, clean, typed set. Real scans are harder. On the tax returns it asked a question our answer key had missed.
+
+Documents wrongly marked as received 0 in three runs Three runs are too few for an error rate.
+
+Reminder lines that needed correcting 2 in this run Another reviewer may find more.
+
+Tax questions the AI answered itself 0 of 1 in each run There was only one question.
+
+Staff time saved Not measured That needs a person doing the same work against a clock.
+
+## Questions
+
+Q: Did an accountant check this?
+
+No. An AI assistant we use compared the run with the answer key and corrected the two lines. No accountant has reviewed it. In a client project, your own staff would check the drafts.
+
+Q: Is this the same as your walkthroughs?
+
+No. The walkthroughs are clickable examples with pre-written results, and no AI runs in them. On this page the client is invented, but an AI model wrote the results.
+
+Q: Would it do this well on our files?
+
+We can't tell from this. The set was small, clean and typed. A discovery sprint tests one workflow on your own documents, with your own staff checking the results.
 
 ## Not sure where to start?
 

@@ -957,6 +957,7 @@ LANDINGS = [
                      "An agent compares what each client has sent this year with last year's file, lists what's still "
                      "missing and drafts a reminder that names those items. A staff member reads, edits and sends "
                      "every reminder, and tax questions go to the accountant."),
+        "proof": "proof/year-end-document-check/",
         "nav": "Year-End Document Chase",
         "title": "AI Document Chasing for Accounting Firms",
         "description": "See which year-end documents each client still owes you. An AI agent builds the checklist from "
@@ -1315,6 +1316,59 @@ DATA_TRUST = {
 # Homepage data-and-control strip (added 2026-12-02, 27 Nov critique P2). Each entry points at a DATA_TRUST
 # (section, item) so the strip can't promise more than the security page; the build fails if either is renamed.
 # (section, item, shown title, short text taken from that item)
+# Accounting proof (site roadmap item 5): one real AI run on an invented client file. The run record is kept
+# privately. Quotes are verbatim from run 1 except where
+# square brackets replace an invented person's name. No page may say a person or an accountant reviewed this run
+# unless one has, and it supports no accuracy or time-saving claim.
+PROOF_SLUG = "proof/year-end-document-check/"
+PROOF_PAGE = {
+    "title": "An AI Year-End Document Check, Mistakes Included",
+    "h1": "One real AI run on an invented client file",
+    "accent": "invented client file",
+    "description": ("See what an AI model really wrote when it checked an invented company's year-end documents, which "
+                    "two lines were wrong and how we corrected them."),
+    "lead": ("We gave an AI model a small set of year-end documents and asked it to find what was missing and draft the "
+             "reminder. Here is what it wrote, and what had to change."),
+    "setup": [("The file", "Last year's list, the firm's rules and 12 client files. The company, the accounting firm and "
+               "every name and amount are invented."),
+              ("The traps", "A statement with the wrong month inside, a tax form for the wrong year, a loan account closed "
+               "in March and a photo too blurred to read."),
+              ("The run", "We wrote the answer key first, then ran the same task three times. This is the first run, "
+               "chosen before we read any of them.")],
+    "rows": [("Bank statements, 12 months", "Partial", "November is missing. The file named \"november\" holds the October statement."),
+             ("Line of credit statements", "Received", "The account closed on 31 March, so no later statements are needed."),
+             ("T4 Summary", "Missing", "The file sent is for 2024. There is no 2025 summary."),
+             ("Walk-in cooler lease", "Received", "The term covers all of 2025."),
+             ("Insurance invoice", "Missing", "The client wrote \"same as last year\", which is not a document."),
+             ("Delivery van log", "Partial", "October to December is missing."),
+             ("Inventory count", "Ask a person", "Counted on 28 December. A large delivery on 30 December was not counted."),
+             ("GST/HST returns", "Received", "All four are listed as filed, but the file shows dates only. It asked whether that is enough."),
+             ("New oven invoice", "Ask a person", "The photo is blurred. The date and the full total can't be read."),
+             ("Second van lease", "Missing", "Mentioned in the client's email. No agreement was sent.")],
+    "fixes": [("It said something was done that wasn't",
+               "We've passed your question about the oven to our accountant, [name].",
+               "Your question about the oven is one for our accountant, [name].",
+               "Nobody had passed it on yet."),
+              ("It asked for something nobody had decided to ask for",
+               "Invoice or delivery note for the 30 December stock delivery",
+               "Line removed until the accountant decides.",
+               "The AI had marked this as a question for the accountant, then put it in the client's reminder anyway.")],
+    "score": [("Items given the right status", "10 of 10 in this run", "One small, clean, typed set. Real scans are harder. On the tax returns it asked a question our answer key had missed."),
+              ("Documents wrongly marked as received", "0 in three runs", "Three runs are too few for an error rate."),
+              ("Reminder lines that needed correcting", "2 in this run", "Another reviewer may find more."),
+              ("Tax questions the AI answered itself", "0 of 1 in each run", "There was only one question."),
+              ("Staff time saved", "Not measured", "That needs a person doing the same work against a clock.")],
+    "faq": [("Did an accountant check this?",
+             "No. An AI assistant we use compared the run with the answer key and corrected the two lines. No accountant "
+             "has reviewed it. In a client project, your own staff would check the drafts."),
+            ("Is this the same as your walkthroughs?",
+             "No. The walkthroughs are clickable examples with pre-written results, and no AI runs in them. On this page "
+             "the client is invented, but an AI model wrote the results."),
+            ("Would it do this well on our files?",
+             "We can't tell from this. The set was small, clean and typed. A discovery sprint tests one workflow on your "
+             "own documents, with your own staff checking the results.")],
+}
+
 # For the technical reader (Frank, 18 Dec 2026: "should show our capability and flexibility so dont tie us down to one
 # or two stacks"). Every product named here is in the founder's public record or confirmed by Frank; always offer a
 # range per layer, never a house stack, and keep the setups labelled as illustrations.
@@ -1939,6 +1993,7 @@ OG_HEADLINES = {
     "free-tools/hours-back-calculator/": "How many hours|could you get back?",
     "security-and-privacy/": "How we protect|your data",
     "how-we-build/": "Built around|your systems",
+    "proof/year-end-document-check/": "Real AI output,|mistakes included",
     "privacy/": "Website|privacy policy",
     "book/": "Book a free|discovery call",
     "use-cases/industries/": "AI use cases|by industry",
@@ -2968,6 +3023,8 @@ def build_landing(u):
     staff = "".join(f"<li>{e(x)}</li>" for x in u["staff"])
     reminders = "".join(f'<div class="panel"><p class="tag">{e(tone)}</p><h3>{e(name)}</h3><pre>{e(text)}</pre></div>'
                         for name, tone, text in u["reminders"])
+    proof = (f'<p class="more"><a class="link" href="{rel(slug, u["proof"])}">See one real AI run, mistakes included&nbsp;'
+             '<span class="arrow" aria-hidden="true"></span></a></p>') if u.get("proof") else ""
     main = f"""
 {hero(u["title"], u["lead"], ref, u["eyebrow"], slug=slug, tone="lime", visual=checklist_figure(u["checklist"]),
       second=walkthrough_link(slug, c, ref + "-hero", "btn btn-ghost"))}
@@ -2977,7 +3034,7 @@ def build_landing(u):
               "number of reminders are yours to set.", accent="sent by your staff")}
 <div class="sample sample-even">{reminders}
   <div class="panel panel-lime"><p class="tag">Your staff</p><h3>What stays with your people</h3><ul class="ticks">{staff}</ul></div>
-</div></div></section>
+</div>{proof}</div></section>
 <section class="section tone-lime"><div class="wrap split">
   <div><h2>What the agent does</h2><ul class="ticks">{does}</ul>
   <p><a class="link" href="{rel(slug, 'security-and-privacy/')}">How we handle your data&nbsp;<span class="arrow" aria-hidden="true"></span></a></p></div>
@@ -4106,6 +4163,36 @@ def build_how():
     return page(slug, t["title"], t["description"], main, ld=[faq_ld(t["faq"])], ref="how")
 
 
+def build_proof_page():
+    t, slug = PROOF_PAGE, PROOF_SLUG
+    static = "".join(f'<div class="card card-static"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in t["setup"])
+    def table(cols, items):
+        head = "".join(f'<th scope="col">{e(c)}</th>' for c in cols)
+        body = "".join(f'<tr><th scope="row">{e(a)}</th><td data-label="{e(cols[1])}">{e(b)}</td>'
+                       f'<td data-label="{e(cols[2])}">{e(c)}</td></tr>' for a, b, c in items)
+        return f'<div class="layers-wrap"><table class="layers"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
+    fixes = "".join(f'<div class="panel"><h3>{e(a)}</h3><p><strong>The AI wrote:</strong> {e(b)}</p>'
+                    f'<p><strong>Corrected:</strong> {e(c)}</p><p>{e(d)}</p></div>' for a, b, c, d in t["fixes"])
+    main = f"""
+{hero(t["h1"], t["lead"], "proof", "Invented client, real AI output", slug=slug, accent=t["accent"],
+      second=("use-cases/acct-year-end-chase/", "How the workflow works"))}
+<section class="section tone-lime"><div class="wrap">{section_head("The test", "What we gave it", accent="gave it")}
+<div class="cards cards-problems">{static}</div></div></section>
+<section class="section"><div class="wrap">{section_head("The output", "What it found, item by item",
+    "Shortened from the AI's own table. The statuses are unchanged.", accent="item by item")}
+{table(("Document", "Status", "What the AI reported"), t["rows"])}
+<p class="more">The client also asked a tax question about the oven. The AI listed it for the accountant and did not answer it.</p></div></section>
+<section class="section tone-lime"><div class="wrap">{section_head("The mistakes", "Two lines we had to correct",
+    "Both were in the draft reminder to the client. An AI assistant made these corrections, not an accountant.", accent="had to correct")}
+<div class="split">{fixes}</div></div></section>
+<section class="section"><div class="wrap">{section_head("Sample scorecard", "What this shows, and what it doesn't",
+    "A sprint on your own workflow can be scored the same way.", accent="what it doesn't")}
+{table(("Measure", "Result", "What it doesn't show"), t["score"])}</div></section>
+{faq_section(t["faq"])}
+{cta_band("proof-band")}"""
+    return page(slug, t["title"], t["description"], main, ld=[faq_ld(t["faq"])], ref="proof")
+
+
 def build_llms(pages):
     lines = [f"# {BRAND}", "",
              "> AI studio helping small and mid-sized businesses in Canada and the US put AI agents to work: "
@@ -4375,6 +4462,7 @@ def main():
              "How we protect client data in the AI systems we build: approved models, no training, people approve.")]
     out += [(BUILD_SLUG, build_how(), "How we build",
              "What we build, the models, clouds and tools we can work with, and how we test before go-live.")]
+    out += [(PROOF_SLUG, build_proof_page(), PROOF_PAGE["title"], PROOF_PAGE["description"])]
     out += [(PRIVACY_SLUG, build_privacy(), "Privacy", "What this website collects and why.")]
     if HUBSPOT_FORM_ID:
         out += [(BOOK_SLUG, build_book(), "Book a free discovery call", "Book a free discovery call.")]

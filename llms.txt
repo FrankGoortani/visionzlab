@@ -52,6 +52,7 @@ Pricing: The first discovery call is free. The Discovery Sprint is a fixed fee a
 - [Hours-back calculator](https://visionzlab.com/free-tools/hours-back-calculator/): Estimate how many hours a year one workflow takes, and how many an AI agent could give back.
 - [Security and privacy](https://visionzlab.com/security-and-privacy/): How we protect client data in the AI systems we build: approved models, no training, people approve.
 - [How we build](https://visionzlab.com/how-we-build/): What we build, the models, clouds and tools we can work with, and how we test before go-live.
+- [An AI Year-End Document Check, Mistakes Included](https://visionzlab.com/proof/year-end-document-check/): See what an AI model really wrote when it checked an invented company's year-end documents, which two lines were wrong and how we corrected them.
 - [Privacy](https://visionzlab.com/privacy/): What this website collects and why.
 - [Book a free discovery call](https://visionzlab.com/book/): Book a free discovery call.
 - [AI Use Cases by Industry](https://visionzlab.com/use-cases/industries/): Browse AI agent use cases by industry: each page explains the workflow, what a person decides and what you end up with.
