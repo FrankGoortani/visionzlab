@@ -1436,6 +1436,8 @@ Distributors, manufacturers and brokers whose inside sales team re-keys requests
 
 Your team checks and approves every quote before it is sent. The agent prepares; it never commits to a price or a delivery date on its own.
 
+Guide: Human Approval for AI Agents: Emails and Quotes
+
 What it looks like
 
 ## A concept example
@@ -1623,6 +1625,8 @@ Customer service and order desk teams who re-key purchase orders and chase misma
 ## What stays with your people
 
 Your team handles every exception and approves anything outside the rules. Clean orders can be held for approval or released automatically — your choice.
+
+Guide: Human Approval for AI Agents: Emails and Quotes
 
 What it looks like
 
@@ -1992,6 +1996,8 @@ Teams working out of a shared inbox — sales, service, orders, claims or admin 
 
 Your team reads and sends every reply, or approves which simple ones can go automatically.
 
+Guide: Human Approval for AI Agents: Emails and Quotes
+
 ## Try the concept walkthrough
 
 A clickable walkthrough of this workflow with invented data and pre-written results. Nothing in it is connected to a real system, no AI runs, and nothing you add is uploaded.
@@ -2137,6 +2143,8 @@ Brokers, agents and service firms whose revenue depends on renewals and fast fol
 ## What stays with your people
 
 You decide who is contacted and what is said. The agent reminds and drafts; advice and recommendations stay with you.
+
+Guide: Human Approval for AI Agents: Emails and Quotes
 
 ## Try the concept walkthrough
 
@@ -4162,7 +4170,7 @@ A plain decision guide for small businesses: when rules-based automation is enou
 
 ### Keeping a person in the loop
 
-Let the agent draft and a person send. Where to put the approval step, what the reviewer needs to see, and when it's safe to loosen it.
+Should an AI agent email customers itself, or only draft? What needs a person's approval, what the reviewer must see, and what to record.
 
 ### AI quoting for machine shops
 
@@ -4268,7 +4276,7 @@ A plain decision guide for small businesses: when rules-based automation is enou
 
 ### Keeping a person in the loop
 
-Let the agent draft and a person send. Where to put the approval step, what the reviewer needs to see, and when it's safe to loosen it.
+Should an AI agent email customers itself, or only draft? What needs a person's approval, what the reviewer must see, and what to record.
 
 ### AI quoting for machine shops
 
@@ -4354,7 +4362,7 @@ Eight questions to ask before you hire an AI automation company or consultant, t
 
 ### Keeping a person in the loop
 
-Let the agent draft and a person send. Where to put the approval step, what the reviewer needs to see, and when it's safe to loosen it.
+Should an AI agent email customers itself, or only draft? What needs a person's approval, what the reviewer must see, and what to record.
 
 ### AI quoting for machine shops
 
@@ -4372,7 +4380,7 @@ Book a free discovery call
 
 ---
 
-# Human Approval for AI-Drafted Quotes and Emails
+# Human Approval for AI Agents: Emails and Quotes
 
 URL: https://visionzlab.com/guides/human-approval-for-ai-agents/
 
@@ -4384,13 +4392,17 @@ Let the agent prepare and a person send. The agent puts its draft quote or email
 
 Book a free discovery call
 
-Published 2026-11-01 by VisionzLab · Updated 2026-12-19
+Published 2026-11-01 by VisionzLab · Updated 2026-12-26
 
 ## The rule: the agent drafts, a person sends
 
 The simplest safe design gives the agent permission to create drafts and nothing more. It can read the request, look up your catalogue, prices and history, and write the quote or reply. Sending, committing a price, promising a date or changing a customer record stays with your team.
 
 Enforce this with permissions as well as instructions. If the agent's account can only save drafts, a bad prompt or an odd email can't make it send anything.
+
+## Should an AI agent email customers, or only draft?
+
+Start with drafts only, for every customer-facing message. Let the agent send by itself only for a type of message you have named, where the approval record shows people rarely change the draft and a wrong one would be cheap to put right. A receipt confirmation can get there. A price, a promise or a reply to a complaint should keep its approval step.
 
 ## Where to put the approval step
 
@@ -4420,6 +4432,34 @@ An approval is only useful if the reviewer can check the draft quickly. Show the
 
 - Approve, edit or reject in one step, with a short reason when they reject.
 
+## Human review requirements for AI-drafted quotes
+
+A quote commits you to a price, so give it a stricter check than an email. This applies whether the agent works in your ERP, your CRM or a shared mailbox. Before a quote goes out, a person confirms:
+
+- The customer, the items and the quantities match the request, including any substitute the agent chose.
+
+- The price comes from the current price list or the customer's agreement, and the source is shown.
+
+- Any discount is within the limit that reviewer is allowed to approve. Above it, a manager decides.
+
+- Delivery dates, freight, tax and payment terms are ones you can keep.
+
+- The version approved is the version sent. Any later change goes back for approval.
+
+## What to record for each approval
+
+A reliable record answers one question later: who approved exactly what? Keep one line per version, in a spreadsheet, your CRM or the approval tool itself, with:
+
+- The original request, and when it arrived.
+
+- The version number and the full text or file the reviewer saw.
+
+- Who approved, edited or rejected it, and when.
+
+- What they changed, with a short reason.
+
+- When it was sent, from which account and to whom.
+
 ## Building it with the tools you already have
 
 You rarely need new software for the review step. Drafts can sit in a shared mailbox's drafts folder, quotes can be saved in your ERP or CRM with a draft status, and a short message in Teams or Slack can point the reviewer to each one. What matters is that every draft, approval, edit and rejection is recorded.
@@ -4439,6 +4479,10 @@ Use the approval record to decide. For each type of work, track how often drafts
 - Nobody can say which work the agent is allowed to release on its own.
 
 ## Questions
+
+Q: Should AI agents be allowed to email customers, or only draft messages for approval?
+
+Only draft, to begin with. Let an agent send by itself later for low-risk message types you have named, once your approval record shows its drafts rarely need changes. Keep a person on prices, promises and complaints.
 
 Q: What should a reviewer see before an AI agent sends an email?
 
@@ -4463,6 +4507,34 @@ Only if you decide it should, within limits you set, for low-risk work where its
 Q: What should be logged?
 
 The incoming request, the agent's draft, who approved or changed it, what they changed, and when it was sent. That record is how you find problems and decide when to loosen the rules.
+
+Use cases
+
+## Where this approval step is used
+
+Use case
+
+### Quote & RFQ Intake
+
+An AI agent that reads incoming RFQs, matches items to your catalogue and drafts quotes for your team to review.
+
+Use case
+
+### Order Entry & Exceptions
+
+An AI agent that enters purchase orders from email and PDF, and flags the ones that need a person.
+
+Use case
+
+### Inbox Triage
+
+An AI agent that sorts incoming messages, routes them using agreed rules and drafts replies for review.
+
+Use case
+
+### Renewals & Follow-up
+
+An AI agent that tracks renewal dates in your records and prepares follow-ups for your team to approve.
 
 Keep reading
 
@@ -4634,7 +4706,7 @@ A plain decision guide for small businesses: when rules-based automation is enou
 
 ### Keeping a person in the loop
 
-Let the agent draft and a person send. Where to put the approval step, what the reviewer needs to see, and when it's safe to loosen it.
+Should an AI agent email customers itself, or only draft? What needs a person's approval, what the reviewer must see, and what to record.
 
 ### Hours-back calculator
 

@@ -6,7 +6,7 @@
     <atom:link href="https://visionzlab.com/guides/feed.xml" rel="self" type="application/rss+xml" />
     <description>Plain-English guides on where AI agents and automation fit in a small or mid-sized business.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:00:00 +0000</lastBuildDate>
     <item>
       <title>AI Quoting for Machine Shops: A 2026 Field Guide</title>
       <link>https://visionzlab.com/guides/ai-quoting-for-machine-shops/</link>
@@ -15,11 +15,11 @@
       <description>What AI quoting tools for CNC and fabrication shops do today, what they cost, where they fall short on messy RFQs, and how to test one on your own work.</description>
     </item>
     <item>
-      <title>Human Approval for AI-Drafted Quotes and Emails</title>
+      <title>Human Approval for AI Agents: Emails and Quotes</title>
       <link>https://visionzlab.com/guides/human-approval-for-ai-agents/</link>
       <guid isPermaLink="true">https://visionzlab.com/guides/human-approval-for-ai-agents/</guid>
       <pubDate>Sun, 01 Nov 2026 12:00:00 +0000</pubDate>
-      <description>Let the agent draft and a person send. Where to put the approval step, what the reviewer needs to see, and when it&#x27;s safe to loosen it.</description>
+      <description>Should an AI agent email customers itself, or only draft? What needs a person&#x27;s approval, what the reviewer must see, and what to record.</description>
     </item>
     <item>
       <title>How to Choose an AI Automation Partner</title>

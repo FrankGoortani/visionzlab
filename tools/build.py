@@ -52,14 +52,14 @@ ART = {
     "machine": ("public/art/workflow-machine.webp", 1448, 1086, ("public/art/workflow-machine-660.webp", 660),
                 ("public/art/workflow-machine-800.webp", 800)),
     "hero": ("public/art/hero-agents.webp", 1200, 800, ("public/art/hero-agents-800.webp", 800)),
-    "sprint": ("public/art/sprint.webp", 900, 900),
-    "lab": ("public/art/lab.webp", 900, 900),
-    "teach": ("public/art/tier-teach.webp", 900, 900),
-    "setup": ("public/art/tier-setup.webp", 900, 900),
-    "build": ("public/art/tier-build.webp", 900, 900),
-    "employee": ("public/art/tier-employee.webp", 900, 900),
-    "team": ("public/art/tier-team.webp", 900, 900),
-    "security": ("public/art/security.webp", 900, 900),
+    "sprint": ("public/art/sprint.webp", 900, 900, ("public/art/sprint-660.webp", 660)),
+    "lab": ("public/art/lab.webp", 900, 900, ("public/art/lab-660.webp", 660)),
+    "teach": ("public/art/tier-teach.webp", 900, 900, ("public/art/tier-teach-660.webp", 660)),
+    "setup": ("public/art/tier-setup.webp", 900, 900, ("public/art/tier-setup-660.webp", 660)),
+    "build": ("public/art/tier-build.webp", 900, 900, ("public/art/tier-build-660.webp", 660)),
+    "employee": ("public/art/tier-employee.webp", 900, 900, ("public/art/tier-employee-660.webp", 660)),
+    "team": ("public/art/tier-team.webp", 900, 900, ("public/art/tier-team-660.webp", 660)),
+    "security": ("public/art/security.webp", 900, 900, ("public/art/security-660.webp", 660)),
 }
 EMAIL_GENERAL = "hello@visionzlab.com"  # alias on frank@ (Workspace, 2026-11-01): no extra mailbox
 EMAIL_FRANK = "frank@visionzlab.com"
@@ -656,6 +656,7 @@ PLAYS = [
 USE_CASES = [
     {
         "slug": "use-cases/quote-rfq-intake/",
+        "guide": "guides/human-approval-for-ai-agents/",
         "question": ('Can AI read RFQs and supplier quotes and draft the quote for our sales team?',
                      'Yes. An intake agent reads requests from email, PDFs and spreadsheets, matches the items to your catalogue, applies your pricing rules and drafts the quote. A salesperson reviews and sends it.'),
         "nav": "Quote & RFQ Intake",
@@ -703,6 +704,7 @@ USE_CASES = [
     },
     {
         "slug": "use-cases/order-entry/",
+        "guide": "guides/human-approval-for-ai-agents/",
         "question": ('How can a distributor stop retyping customer orders from email into the ERP?',
                      "An order-entry agent reads each emailed or PDF purchase order, enters it in the ERP as a draft, checks it against the quote, price list and stock, and sends anything that doesn't match to a person. Your team approves instead of re-keying."),
         "nav": "Order Entry & Exceptions",
@@ -792,6 +794,7 @@ USE_CASES = [
     },
     {
         "slug": "use-cases/inbox-triage/",
+        "guide": "guides/human-approval-for-ai-agents/",
         "question": ('Can AI sort a shared inbox and draft replies for my team?',
                      "Yes. An inbox agent reads incoming messages, sorts them by type and urgency, routes each one to the right person and drafts a reply from your templates and past answers. Urgent messages are flagged straight away, and your team reviews replies before they're sent."),
         "nav": "Inbox Triage",
@@ -816,6 +819,7 @@ USE_CASES = [
     },
     {
         "slug": "use-cases/renewals-follow-up/",
+        "guide": "guides/human-approval-for-ai-agents/",
         "question": ('How can AI help us stay on top of renewals and client follow-ups?',
                      'A renewals agent tracks renewal and maturity dates in your client records, prepares outreach at the right time with what the client needs to gather, and reminds your team when a lead goes quiet. Your team approves every message.'),
         "nav": "Renewals & Follow-up",
@@ -1580,13 +1584,15 @@ GUIDES = [
     {
         "slug": "guides/human-approval-for-ai-agents/",
         "nav": "Keeping a person in the loop",
-        "title": "Human Approval for AI-Drafted Quotes and Emails",
+        "title": "Human Approval for AI Agents: Emails and Quotes",
         "h1": "Keeping a person in the loop when an AI agent drafts",
         "accent": "in the loop",
         "published": "2026-11-01",
-        "updated": "2026-12-19",
-        "description": "Let the agent draft and a person send. Where to put the approval step, what the reviewer "
-                       "needs to see, and when it's safe to loosen it.",
+        "updated": "2026-12-26",
+        "uses": ["use-cases/inbox-triage/", "use-cases/quote-rfq-intake/", "use-cases/order-entry/",
+                 "use-cases/renewals-follow-up/"],
+        "description": "Should an AI agent email customers itself, or only draft? What needs a person's approval, what the "
+                       "reviewer must see, and what to record.",
         "lead": "Let the agent prepare and a person send. The agent puts its draft quote or email in a review "
                 "queue, and nothing reaches a customer until someone with authority approves it.",
         "sections": [
@@ -1596,6 +1602,12 @@ GUIDES = [
                 "committing a price, promising a date or changing a customer record stays with your team.",
                 "Enforce this with permissions as well as instructions. If the agent's account can only save "
                 "drafts, a bad prompt or an odd email can't make it send anything.",
+            ], []),
+            ("Should an AI agent email customers, or only draft?", [
+                "Start with drafts only, for every customer-facing message. Let the agent send by itself only for a type "
+                "of message you have named, where the approval record shows people rarely change the draft and a wrong "
+                "one would be cheap to put right. A receipt confirmation can get there. A price, a promise or a reply to "
+                "a complaint should keep its approval step.",
             ], []),
             ("Where to put the approval step", [
                 "Approve everything at first. As your team learns where the agent is reliable, keep the approval "
@@ -1615,6 +1627,26 @@ GUIDES = [
                 "What it wasn't sure about, flagged at the top rather than buried in the draft.",
                 "Anything that differs from your standard terms.",
                 "Approve, edit or reject in one step, with a short reason when they reject.",
+            ]),
+            ("Human review requirements for AI-drafted quotes", [
+                "A quote commits you to a price, so give it a stricter check than an email. This applies whether the "
+                "agent works in your ERP, your CRM or a shared mailbox. Before a quote goes out, a person confirms:",
+            ], [
+                "The customer, the items and the quantities match the request, including any substitute the agent chose.",
+                "The price comes from the current price list or the customer's agreement, and the source is shown.",
+                "Any discount is within the limit that reviewer is allowed to approve. Above it, a manager decides.",
+                "Delivery dates, freight, tax and payment terms are ones you can keep.",
+                "The version approved is the version sent. Any later change goes back for approval.",
+            ]),
+            ("What to record for each approval", [
+                "A reliable record answers one question later: who approved exactly what? Keep one line per version, in "
+                "a spreadsheet, your CRM or the approval tool itself, with:",
+            ], [
+                "The original request, and when it arrived.",
+                "The version number and the full text or file the reviewer saw.",
+                "Who approved, edited or rejected it, and when.",
+                "What they changed, with a short reason.",
+                "When it was sent, from which account and to whom.",
             ]),
             ("Building it with the tools you already have", [
                 "You rarely need new software for the review step. Drafts can sit in a shared mailbox's drafts "
@@ -1636,6 +1668,9 @@ GUIDES = [
             ]),
         ],
         "faq": [
+            ("Should AI agents be allowed to email customers, or only draft messages for approval?",
+             "Only draft, to begin with. Let an agent send by itself later for low-risk message types you have named, once "
+             "your approval record shows its drafts rarely need changes. Keep a person on prices, promises and complaints."),
             ("What should a reviewer see before an AI agent sends an email?",
              "The actual recipients, the final message, and every link and attachment, next to the original request. The "
              "agent's own summary or a confidence score isn't enough, because it describes the message instead of "
@@ -2981,6 +3016,15 @@ def walkthrough_block(slug):
 </div></section>"""
 
 
+def guide_link(slug, u):
+    """Text link from a use case to the guide named in its "guide" field."""
+    if not u.get("guide"):
+        return ""
+    g = next(x for x in GUIDES if x["slug"] == u["guide"])
+    return (f'<p><a class="link" href="{rel(slug, g["slug"])}">Guide: {e(g["title"])}&nbsp;'
+            '<span class="arrow" aria-hidden="true"></span></a></p>')
+
+
 def build_use_case(u):
     slug = u["slug"]
     does = "".join(f"<li>{e(x)}</li>" for x in u["does"])
@@ -2991,7 +3035,7 @@ def build_use_case(u):
 {answer_first(u["question"])}{posting_block(slug, u)}
 <section class="section"><div class="wrap split">
   <div><h2>Who it's for</h2><p class="big">{e(u["for"])}</p><h2>What the agent does</h2><ul class="ticks">{does}</ul></div>
-  <div class="panel panel-lime"><h2>What stays with your people</h2><p class="big">{e(u["people"])}</p></div>
+  <div class="panel panel-lime"><h2>What stays with your people</h2><p class="big">{e(u["people"])}</p>{guide_link(slug, u)}</div>
 </div></section>{sample_block(u)}{walkthrough_block(slug)}
 <section class="section tone-lime"><div class="wrap">{section_head("How to get it", "Pick the level of help that fits", accent="that fits")}{ladder(slug, only=u["tiers"])}</div></section>
 {faq_section(u["faq"])}
@@ -4040,6 +4084,12 @@ def build_guide(g):
         cls = "ticks flags" if head.lower().startswith("red flag") else "ticks"
         ul = f'<ul class="{cls}">{"".join(f"<li>{e(b)}</li>" for b in bullets)}</ul>' if bullets else ""
         body.append(f"<h2>{e(head)}</h2>{ps}{ul}")
+    uses = ""
+    if g.get("uses"):
+        assert set(g["uses"]) <= {u["slug"] for u in LANDINGS + USE_CASES}, f'unknown use case in {slug}: {g["uses"]}'
+        uses = (f'<section class="section"><div class="wrap">'
+                f'{section_head("Use cases", "Where this approval step is used", accent="approval step")}'
+                f'{use_case_cards(slug, only=g["uses"])}</div></section>')
     others = [x for x in GUIDES if x["slug"] != slug]
     more = rows(slug, [(x["slug"], x["nav"], x["description"]) for x in others] +
                 [(CALC_SLUG, "Hours-back calculator", "Estimate what one workflow costs a year, and what could come back.")])
@@ -4050,7 +4100,7 @@ def build_guide(g):
       f' · Updated {g["updated"]}' if g.get("updated") else ""}</p>
   {"".join(body)}
 </div></section>
-<section class="section tone-paper"><div class="wrap">{faq_html(g["faq"])}</div></section>
+<section class="section tone-paper"><div class="wrap">{faq_html(g["faq"])}</div></section>{uses}
 <section class="section tone-lime"><div class="wrap">{section_head("Keep reading", "More guides and tools", accent="and tools")}{more}</div></section>
 {cta_band(ref + "-band")}"""
     return page(slug, g["title"], g["description"], main, ld=[article_ld(g), faq_ld(g["faq"])], ref=ref,
