@@ -796,7 +796,7 @@ Yes. Integration with what you already run is the point.
 
 Q: What happens after handover?
 
-You own it. If you'd rather we keep it running, see AI Employee.
+You own your data and everything specific to your business, and you can keep using the system for good. If you'd rather we keep it running, see AI Employee.
 
 All services
 
@@ -4064,7 +4064,7 @@ The Discovery Sprint takes one workflow and two to four weeks, and ends with a w
 
 ### Built on your accounts
 
-What we build runs on your accounts and tools, with the permissions you set. You own it.
+What we build runs on your accounts and tools, with the permissions you set. You own your data and everything specific to your business, and you can keep using the system for good.
 
 04
 
@@ -5058,7 +5058,7 @@ The one that fits. We work across the main AI model providers, the major clouds,
 
 Q: Are we locked in to one AI model or vendor?
 
-We design to avoid it. The model is a replaceable part, and the code, prompts and configuration are yours. Low-code tools do tie a flow to their platform, and we tell you that before you choose one.
+We design to avoid it. The model is a replaceable part, and the system runs in your accounts, and you can keep using it for good, with or without us. Low-code tools do tie a flow to their platform, and we tell you that before you choose one.
 
 Q: What if our system has no API?
 

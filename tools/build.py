@@ -226,7 +226,7 @@ TIERS = [
         "faq": [
             ("How long does a build take?", "Most first builds take 4–12 weeks depending on scope and integrations."),
             ("Do you work with our existing systems?", "Yes. Integration with what you already run is the point."),
-            ("What happens after handover?", "You own it. If you'd rather we keep it running, see AI Employee."),
+            ("What happens after handover?", "You own your data and everything specific to your business, and you can keep using the system for good. If you'd rather we keep it running, see AI Employee."),
         ],
     },
     {
@@ -1104,7 +1104,7 @@ FRANK = {
     "email": EMAIL_FRANK,
     "photo": "frank",
     "description": "Frank Goortani founded VisionzLab and leads the technical side of every engagement. "
-                   "Two decades as an architect at Uber, TD Bank and Canada Life.",
+                   "Solution architect and technical lead at Uber, TD Bank and Canada Life.",
     "bio": ["Frank founded VisionzLab and leads the technical side of every engagement: what gets built, how "
             "it's built, and the agents themselves.",
             "He has spent more than twenty years designing and building software for startups and large "
@@ -1195,7 +1195,7 @@ TRUST = [
     ("Proof on your own work first", "The Discovery Sprint takes one workflow and two to four weeks, and ends with "
      "a working prototype, a costed build plan and a clear go/no-go — before you commit to anything bigger."),
     ("Built on your accounts", "What we build runs on your accounts and tools, with the permissions you set. "
-     "You own it."),
+     "You own your data and everything specific to your business, and you can keep using the system for good."),
     ("We use it ourselves", "We run AI assistants in our own day-to-day work, and our team approves the decisions "
      "that matter."),
 ]
@@ -1443,7 +1443,7 @@ BUILD = {
          "clouds, Microsoft's low-code tools and custom code. The discovery call covers what you run today, and the "
          "Discovery Sprint ends with a written design you can show your IT team."),
         ("Are we locked in to one AI model or vendor?", "We design to avoid it. The model is a replaceable part, and "
-         "the code, prompts and configuration are yours. Low-code tools do tie a flow to their platform, and we tell "
+         "the system runs in your accounts, and you can keep using it for good, with or without us. Low-code tools do tie a flow to their platform, and we tell "
          "you that before you choose one."),
         ("What if our system has no API?", "There's often another way in, such as an export and import, a database "
          "view or a watched folder. If there's no safe way to connect, we say so before you spend money on a build."),

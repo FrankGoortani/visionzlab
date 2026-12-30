@@ -41,7 +41,7 @@ Pricing: The first discovery call is free. The Discovery Sprint is a fixed fee a
 - [Hiring for Order Entry, AR or an Engineer? Try This](https://visionzlab.com/instead-of-hiring/): Hiring for order entry, AR, data entry or an engineer? See which parts of the role an AI agent can take on, and which really need a person, before you hire.
 - [About](https://visionzlab.com/about/): Who we are and how we work.
 - [Our team's experience](https://visionzlab.com/experience/): What our team built at other companies, and how we earn trust before we have case studies of our own.
-- [Frank Goortani, Founder & Technical Principal](https://visionzlab.com/team/frank-goortani/): Frank Goortani founded VisionzLab and leads the technical side of every engagement. Two decades as an architect at Uber, TD Bank and Canada Life.
+- [Frank Goortani, Founder & Technical Principal](https://visionzlab.com/team/frank-goortani/): Frank Goortani founded VisionzLab and leads the technical side of every engagement. Solution architect and technical lead at Uber, TD Bank and Canada Life.
 - [Asal Matin, VP Business Development](https://visionzlab.com/team/asal-matin/): Asal Matin is VP Business Development at VisionzLab, the first point of contact for new clients.
 - [Guides](https://visionzlab.com/guides/): Plain-English guides on where AI agents and automation fit.
 - [How to Choose an AI Automation Partner](https://visionzlab.com/guides/choose-an-ai-automation-partner/): Eight questions to ask before you hire an AI automation company or consultant, the red flags to watch for, and how to keep the first project small.
