@@ -411,7 +411,13 @@ PLAYS = [
         "faq": [("A customer sent us a cyber security questionnaire. Can you help?", "Yes. Our Security Review "
                  "checks the controls these questionnaires and supplier certifications usually ask about, such as "
                  "multi-factor sign-in, patching and backups, fixes the gaps with your team, and leaves you dated "
-                 "records to answer from.")],
+                 "records to answer from."),
+                ("Who can build an AI quote and order intake agent for a manufacturer in Canada?", "VisionzLab does. "
+                 "We're based in Ontario and work with manufacturers and distributors across Canada and the US. We "
+                 "build agents that read emailed RFQs and purchase orders, then draft the quote or the order for "
+                 "your team to check."),
+                ("Will it work with our ERP?", "That's one of the first things we check. The discovery sprint looks "
+                 "at how orders get into your ERP today, before you commit to a build.")],
         "demo": "order-entry",
         "ref": "play-industrial",
     },
